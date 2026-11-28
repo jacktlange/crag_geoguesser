@@ -23160,6 +23160,21 @@
    "lat": 46.60618,
    "lng": -87.4606,
    "name": null
+  },
+  "https://www.mountainproject.com/area/119865661/elephant-rock": {
+   "lat": 37.71483,
+   "lng": -119.71477,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/105745588/arrowhead": {
+   "lat": 40.2683,
+   "lng": -105.65,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/105865681/aq-knob-hill": {
+   "lat": 37.72796,
+   "lng": -119.71201,
+   "name": null
   }
  },
  "rejected": {
@@ -38553,7 +38568,9 @@
    "lat": 46.13669,
    "lng": -92.85958,
    "addedOn": "2026-11-05",
-   "usedOn": []
+   "usedOn": [
+    "2026-11-28"
+   ]
   },
   {
    "id": "118617529",
@@ -42480,7 +42497,9 @@
    "lat": 49.69445,
    "lng": -123.12382,
    "addedOn": "2026-11-06",
-   "usedOn": []
+   "usedOn": [
+    "2026-11-28"
+   ]
   },
   {
    "id": "111898419",
@@ -54128,7 +54147,9 @@
    "lat": 45.62669,
    "lng": -122.02143,
    "addedOn": "2026-11-10",
-   "usedOn": []
+   "usedOn": [
+    "2026-11-28"
+   ]
   },
   {
    "id": "202146079",
@@ -76880,7 +76901,9 @@
    "lat": 36.66488,
    "lng": -105.96007,
    "addedOn": "2026-11-17",
-   "usedOn": []
+   "usedOn": [
+    "2026-11-28"
+   ]
   },
   {
    "id": "124809101",
@@ -97910,7 +97933,9 @@
    "lat": 37.92614,
    "lng": -120.46348,
    "addedOn": "2026-11-24",
-   "usedOn": []
+   "usedOn": [
+    "2026-11-28"
+   ]
   },
   {
    "id": "106668552",
@@ -109466,6 +109491,110 @@
    "approx": false,
    "lat": 47.3529,
    "lng": -88.3349,
+   "addedOn": "2026-11-28",
+   "usedOn": []
+  },
+  {
+   "id": "105824721",
+   "photoUrl": "https://www.mountainproject.com/photo/105824721/mike-enjoying-the-easy-but-runout-summit-slabs",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/105824721_medium_1557860165.jpg?cache=1752175609",
+   "title": "Mike enjoying the easy, but runout summit slabs.",
+   "breadcrumb": "Colorado > S Platte > Big Rock Candy Mountain > Childhood's End ( 5.12- 7a+ 25 VIII+ 25 E5 6a R)",
+   "coordArea": "Big Rock Candy Mountain",
+   "approx": false,
+   "lat": 39.1314,
+   "lng": -105.32229,
+   "addedOn": "2026-11-28",
+   "usedOn": []
+  },
+  {
+   "id": "105990259",
+   "photoUrl": "https://www.mountainproject.com/photo/105990259/some-fellow-climbers-were-nice-enough-to-send-me-this-photo-of-myself-near-the-t",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/105990259_medium_1558387884.jpg?cache=1788276446",
+   "title": "Some fellow climbers were nice enough to send me this photo of myself near the top of the black face pitch.",
+   "breadcrumb": "Wyoming > Grand Teton NP > Grand Teton > Lower Exum Ridge ( 5.7 5a 15 V+ 13 MVS 4b )",
+   "coordArea": "Grand Teton",
+   "approx": false,
+   "lat": 43.74092,
+   "lng": -110.80253,
+   "addedOn": "2026-11-28",
+   "usedOn": []
+  },
+  {
+   "id": "107306043",
+   "photoUrl": "https://www.mountainproject.com/photo/107306043/near-middle-of-p2",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107306043_medium_1494180246.jpg?cache=1701317110",
+   "title": "near middle of p2",
+   "breadcrumb": "California > Yosemite NP > Yosemite Valley > Lower Merced River Canyon > Bc Elephant Rock Area > Elephant Rock > Plumb Line ( 5.10d 6b+ 21 VII+ 21 E3 5b )",
+   "coordArea": "Elephant Rock",
+   "approx": false,
+   "lat": 37.71483,
+   "lng": -119.71477,
+   "addedOn": "2026-11-28",
+   "usedOn": []
+  },
+  {
+   "id": "107769463",
+   "photoUrl": "https://www.mountainproject.com/photo/107769463/erik-wellborn-topping-out-on-p3-the-ensuing-ledgesstepsgendarmes-were-fun-and-ai",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107769463_medium_1494210320.jpg?cache=1712797360",
+   "title": "Erik Wellborn topping out on P3. The ensuing ledges/steps/gendarmes were fun and airy, and they include the gorgeous, 5.7, fat-hands section.",
+   "breadcrumb": "Colorado > Alpine Rock > RMNP - Rock > Glacier Gorge > Arrowhead > Ripsaw/Northeast Ridge ( 5.10a 6a 18 VI+ 18 E1 5a )",
+   "coordArea": "Arrowhead",
+   "approx": false,
+   "lat": 40.2683,
+   "lng": -105.65,
+   "addedOn": "2026-11-28",
+   "usedOn": []
+  },
+  {
+   "id": "109092002",
+   "photoUrl": "https://www.mountainproject.com/photo/109092002/pulling-over-the-roof-on-coexistence-copyright-sam-cervantes-2013",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/109092002_medium_1494338554.jpg?cache=1774418580",
+   "title": "Pulling over the roof on Coexistence. Copyright Sam Cervantes 2013.",
+   "breadcrumb": "New York > Gunks > Trapps > e. The Mac Wall > Coexistence ( 5.10d 6b+ 21 VII+ 21 E3 5b )",
+   "coordArea": "e. The Mac Wall",
+   "approx": false,
+   "lat": 41.73935,
+   "lng": -74.1842,
+   "addedOn": "2026-11-28",
+   "usedOn": []
+  },
+  {
+   "id": "111191198",
+   "photoUrl": "https://www.mountainproject.com/photo/111191198/oh-yeah-good-time-to-climb-belay-in-the-sun-and-rock-in-the-shade",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/111191198_medium_1494342549.jpg?cache=1757655147",
+   "title": "oh yeah. good time to climb, belay in the sun and rock in the shade",
+   "breadcrumb": "California > Southern Sierra Nevada Western Slope > Southern Sierra The Needles Kern River Domelands Etc > Needles > Sorcerer > Don Juan Wall ( 5.11b 6c 23 VIII- 23 E3 5c )",
+   "coordArea": "Sorcerer",
+   "approx": false,
+   "lat": 36.10745,
+   "lng": -118.48148,
+   "addedOn": "2026-11-28",
+   "usedOn": []
+  },
+  {
+   "id": "115870950",
+   "photoUrl": "https://www.mountainproject.com/photo/115870950/lesser-known-gems-of-lake-arrowhead",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/115870950_medium_1541170906.jpg?cache=1743632500",
+   "title": "Lesser known gems of Lake Arrowhead.",
+   "breadcrumb": "California > San Bernardino Mountains > Lake Arrowhead Area > Lake Arrowhead Pinnacles",
+   "coordArea": "Lake Arrowhead Pinnacles",
+   "approx": false,
+   "lat": 34.3067,
+   "lng": -117.2281,
+   "addedOn": "2026-11-28",
+   "usedOn": []
+  },
+  {
+   "id": "124102834",
+   "photoUrl": "https://www.mountainproject.com/photo/124102834/potbelly-climb-variations",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/124102834_medium_1682688869.jpg?cache=1792017482",
+   "title": "Potbelly climb variations.",
+   "breadcrumb": "California > Yosemite NP > Yosemite Valley > Lower Merced River Canyon > Aq. Knob Hill > Pot Belly ( 5.8 5b 16 VI- 15 HVS 4c )",
+   "coordArea": "Aq. Knob Hill",
+   "approx": false,
+   "lat": 37.72796,
+   "lng": -119.71201,
    "addedOn": "2026-11-28",
    "usedOn": []
   }
