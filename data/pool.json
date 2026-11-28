@@ -23485,6 +23485,26 @@
    "lat": 41.73836,
    "lng": -74.18537,
    "name": null
+  },
+  "https://www.mountainproject.com/area/105739569/middle-bell-tower": {
+   "lat": 40.56225,
+   "lng": -111.76512,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/108851610/riglos": {
+   "lat": 42.34857,
+   "lng": -0.72758,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/105730062/balanced-rock-wall": {
+   "lat": 43.41436,
+   "lng": -89.72501,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/111852435/a-7-boulder": {
+   "lat": 39.9889,
+   "lng": -105.29091,
+   "name": null
   }
  },
  "rejected": {
@@ -111291,6 +111311,84 @@
    "approx": false,
    "lat": 41.73836,
    "lng": -74.18537,
+   "addedOn": "2026-11-28",
+   "usedOn": []
+  },
+  {
+   "id": "105821135",
+   "photoUrl": "https://www.mountainproject.com/photo/105821135/climbin-with-mike-and-dave-on-arm-and-hammer-right-after-the-aid11-section",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/105821135_medium_1557859791.jpg?cache=1791491978",
+   "title": "climbin with mike and dave on arm and hammer right after the aid/.11 section",
+   "breadcrumb": "Utah > Wasatch Range > Central Wasatch > Bells Canyon > Middle Bell Tower > Arm & Hammer ( 5.10b 6a+ 19 VII- 19 E2 5b )",
+   "coordArea": "Middle Bell Tower",
+   "approx": false,
+   "lat": 40.56225,
+   "lng": -111.76512,
+   "addedOn": "2026-11-28",
+   "usedOn": []
+  },
+  {
+   "id": "106351022",
+   "photoUrl": "https://www.mountainproject.com/photo/106351022/leading-the-altar",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106351022_medium_1494100599.jpg?cache=1702919141",
+   "title": "Leading the Altar",
+   "breadcrumb": "Arizona > Southern Arizona > Dry Canyon",
+   "coordArea": "Dry Canyon",
+   "approx": false,
+   "lat": 31.79011,
+   "lng": -110.39865,
+   "addedOn": "2026-11-28",
+   "usedOn": []
+  },
+  {
+   "id": "107185282",
+   "photoUrl": "https://www.mountainproject.com/photo/107185282/las-torres-del-paine-from-the-mirador",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107185282_medium_1494171909.jpg?cache=1742061070",
+   "title": "las torres del paine from the mirador",
+   "breadcrumb": "International > S America > Chile > Magallanes Y Antartica Chilena Region Xii > Torres del Paine NP",
+   "coordArea": "Torres del Paine NP",
+   "approx": false,
+   "lat": -50.9489,
+   "lng": -72.9918,
+   "addedOn": "2026-11-28",
+   "usedOn": []
+  },
+  {
+   "id": "109186328",
+   "photoUrl": "https://www.mountainproject.com/photo/109186328/bienvenidos-a-riglos",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/109186328_medium_1494341027.jpg?cache=1701318547",
+   "title": "Bienvenidos a Riglos.",
+   "breadcrumb": "International > Europe > Spain > Aragon > Riglos",
+   "coordArea": "Riglos",
+   "approx": false,
+   "lat": 42.34857,
+   "lng": -0.72758,
+   "addedOn": "2026-11-28",
+   "usedOn": []
+  },
+  {
+   "id": "113521401",
+   "photoUrl": "https://www.mountainproject.com/photo/113521401/kyle-harding-hucks-a-lap-on-basswood-chimney-during-a-quick-sans-cord-romp-up-ba",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/113521401_medium_1504024454.jpg?cache=1784655067",
+   "title": "Kyle Harding hucks a lap on Basswood Chimney during a quick sans cord romp up Balanced Rock Ridge.",
+   "breadcrumb": "Wisconsin > Baraboo Range > Devil's Lake > East Bluff 06 Balanced Rock > Balanced Rock Wall > Basswood Chimney ( 5.2 3 8 II 8 D 2c )",
+   "coordArea": "Balanced Rock Wall",
+   "approx": false,
+   "lat": 43.41436,
+   "lng": -89.72501,
+   "addedOn": "2026-11-28",
+   "usedOn": []
+  },
+  {
+   "id": "114397972",
+   "photoUrl": "https://www.mountainproject.com/photo/114397972/fun-footwork",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/114397972_medium_1527100462.jpg?cache=1717963963",
+   "title": "Fun Footwork.",
+   "breadcrumb": "Colorado > Boulder > Flatirons > North > Satellite Boulders > A-7 Boulder > A7 -V1 ( V1-2 5 )",
+   "coordArea": "A-7 Boulder",
+   "approx": false,
+   "lat": 39.9889,
+   "lng": -105.29091,
    "addedOn": "2026-11-28",
    "usedOn": []
   }
