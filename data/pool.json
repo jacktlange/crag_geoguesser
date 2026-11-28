@@ -23175,6 +23175,26 @@
    "lat": 37.72796,
    "lng": -119.71201,
    "name": null
+  },
+  "https://www.mountainproject.com/area/106507510/seein-elle-boulder": {
+   "lat": 43.01212,
+   "lng": -90.12177,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/105708964/new-mexico": {
+   "lat": 34.56089,
+   "lng": -105.95199,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/111903073/gerstle-cove": {
+   "lat": 38.56402,
+   "lng": -123.32488,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/109928429/aasgard-sentinel": {
+   "lat": 47.48452,
+   "lng": -120.82275,
+   "name": null
   }
  },
  "rejected": {
@@ -109595,6 +109615,84 @@
    "approx": false,
    "lat": 37.72796,
    "lng": -119.71201,
+   "addedOn": "2026-11-28",
+   "usedOn": []
+  },
+  {
+   "id": "106710760",
+   "photoUrl": "https://www.mountainproject.com/photo/106710760/luke-on-an-fa-i-think-he-called-it-childs-play-march-2010",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106710760_medium_1494134260.jpg?cache=1776264252",
+   "title": "Luke on an FA, I think he called it \"Child's Play\". March 2010.",
+   "breadcrumb": "Wisconsin > South > Governor Dodge SP > Cox Hollow > Box Canyon Boulders > 1. Seein' Elle Boulder",
+   "coordArea": "1. Seein' Elle Boulder",
+   "approx": false,
+   "lat": 43.01212,
+   "lng": -90.12177,
+   "addedOn": "2026-11-28",
+   "usedOn": []
+  },
+  {
+   "id": "106749553",
+   "photoUrl": "https://www.mountainproject.com/photo/106749553/anonymous",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106749553_medium_1494137684.jpg?cache=1772384898",
+   "title": ".",
+   "breadcrumb": "New Mexico",
+   "coordArea": "New Mexico",
+   "approx": false,
+   "lat": 34.56089,
+   "lng": -105.95199,
+   "addedOn": "2026-11-28",
+   "usedOn": []
+  },
+  {
+   "id": "115688877",
+   "photoUrl": "https://www.mountainproject.com/photo/115688877/once-the-sun-blankets-the-walls-this-is-a-great-place-to-hide",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/115688877_medium_1540845721.jpg?cache=1795460886",
+   "title": "Once the sun blankets the walls, this is a great place to hide.",
+   "breadcrumb": "Utah > Southeast Utah > San Juan County > Indian Creek > Way Rambo > Closed Course ( 5.8 5b 16 VI- 15 HVS 4c )",
+   "coordArea": "Way Rambo",
+   "approx": false,
+   "lat": 38.03679,
+   "lng": -109.5774,
+   "addedOn": "2026-11-28",
+   "usedOn": []
+  },
+  {
+   "id": "116987455",
+   "photoUrl": "https://www.mountainproject.com/photo/116987455/emerald-urchin-at-gerstle-cove",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/116987455_medium_1558189376.jpg?cache=1641574561",
+   "title": "Emerald Urchin @ Gerstle Cove",
+   "breadcrumb": "California > San Francisco Bay Area > Wine Countrynortheast Bay > Salt Point SP > Gerstle Cove > Emerald Urchin ( V5 6C )",
+   "coordArea": "Gerstle Cove",
+   "approx": false,
+   "lat": 38.56402,
+   "lng": -123.32488,
+   "addedOn": "2026-11-28",
+   "usedOn": []
+  },
+  {
+   "id": "120411105",
+   "photoUrl": "https://www.mountainproject.com/photo/120411105/fa-day",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/120411105_medium_1616254344.jpg?cache=1665437083",
+   "title": "FA day",
+   "breadcrumb": "Oklahoma > Quartz Mountain > 11. Cedar Valley > Stray Cats Wall > Onward ( 5.13 8a 29 X- 30 E7 6c )",
+   "coordArea": "Stray Cats Wall",
+   "approx": false,
+   "lat": 34.89958,
+   "lng": -99.3302,
+   "addedOn": "2026-11-28",
+   "usedOn": []
+  },
+  {
+   "id": "124609309",
+   "photoUrl": "https://www.mountainproject.com/photo/124609309/unknown-climber-on-upper-pitches-of-acid-baby",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/124609309_medium_1689646646.jpg?cache=1786076115",
+   "title": "Unknown climber on upper pitches of Acid Baby.",
+   "breadcrumb": "Washington > Central East Cascades Wenatchee Leavenworth > Stuart Enchantments > Aasgard Sentinel > Acid Baby ( 5.10+ 6b+ 21 VII+ 20 E3 5b )",
+   "coordArea": "Aasgard Sentinel",
+   "approx": false,
+   "lat": 47.48452,
+   "lng": -120.82275,
    "addedOn": "2026-11-28",
    "usedOn": []
   }
