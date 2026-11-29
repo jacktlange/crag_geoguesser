@@ -33667,7 +33667,9 @@
    "lat": 43.8907,
    "lng": -103.45832,
    "addedOn": "2026-11-03",
-   "usedOn": []
+   "usedOn": [
+    "2026-11-29"
+   ]
   },
   {
    "id": "203133677",
@@ -71528,7 +71530,9 @@
    "lat": 31.92961,
    "lng": -109.96997,
    "addedOn": "2026-11-14",
-   "usedOn": []
+   "usedOn": [
+    "2026-11-29"
+   ]
   },
   {
    "id": "116100309",
@@ -77769,7 +77773,9 @@
    "lat": 36.35458,
    "lng": -105.73357,
    "addedOn": "2026-11-17",
-   "usedOn": []
+   "usedOn": [
+    "2026-11-29"
+   ]
   },
   {
    "id": "203009734",
@@ -92629,7 +92635,9 @@
    "lat": 48.78732,
    "lng": -115.29611,
    "addedOn": "2026-11-22",
-   "usedOn": []
+   "usedOn": [
+    "2026-11-29"
+   ]
   },
   {
    "id": "107822518",
@@ -96665,7 +96673,9 @@
    "lat": 34.34823,
    "lng": -117.94542,
    "addedOn": "2026-11-23",
-   "usedOn": []
+   "usedOn": [
+    "2026-11-29"
+   ]
   },
   {
    "id": "112878615",
@@ -113124,6 +113134,110 @@
    "approx": false,
    "lat": 34.95669,
    "lng": -82.79059,
+   "addedOn": "2026-11-29",
+   "usedOn": []
+  },
+  {
+   "id": "105806933",
+   "photoUrl": "https://www.mountainproject.com/photo/105806933/mount-goode-seen-from-hurd-peak",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/105806933_medium_1557858201.jpg?cache=1744249951",
+   "title": "Mount Goode seen from Hurd Peak",
+   "breadcrumb": "California > High Sierra > 08 Bishop Pass Evolution > Mt Goode",
+   "coordArea": "Mt Goode",
+   "approx": false,
+   "lat": 37.12309,
+   "lng": -118.568,
+   "addedOn": "2026-11-29",
+   "usedOn": []
+  },
+  {
+   "id": "107555656",
+   "photoUrl": "https://www.mountainproject.com/photo/107555656/mount-baden-powell",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107555656_medium_1494196869.jpg?cache=1767958278",
+   "title": "Mount Baden-Powell",
+   "breadcrumb": "California > Los Angeles Basin > Angeles National Forest",
+   "coordArea": "Angeles National Forest",
+   "approx": false,
+   "lat": 34.34823,
+   "lng": -117.94542,
+   "addedOn": "2026-11-29",
+   "usedOn": []
+  },
+  {
+   "id": "108077008",
+   "photoUrl": "https://www.mountainproject.com/photo/108077008/mildred-falls-from-the-approach-trail-eagle-peak-area",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/108077008_medium_1494261505.jpg?cache=1739557600",
+   "title": "Mildred Falls from the approach trail, Eagle Peak Area",
+   "breadcrumb": "California > San Diego County > S San Diego County > Eagle Peak",
+   "coordArea": "Eagle Peak",
+   "approx": false,
+   "lat": 32.98227,
+   "lng": -116.70788,
+   "addedOn": "2026-11-29",
+   "usedOn": []
+  },
+  {
+   "id": "108838167",
+   "photoUrl": "https://www.mountainproject.com/photo/108838167/overview-of-central-section-of-duncans-ridge",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/108838167_medium_1494297642_topo.jpg?cache=1746569461",
+   "title": "Overview of \"central\" section of Duncan's Ridge.",
+   "breadcrumb": "Colorado > Ft Collins > Horsetooth Reservoir > Duncan's Ridge",
+   "coordArea": "Duncan's Ridge",
+   "approx": false,
+   "lat": 40.53352,
+   "lng": -105.14488,
+   "addedOn": "2026-11-29",
+   "usedOn": []
+  },
+  {
+   "id": "111836334",
+   "photoUrl": "https://www.mountainproject.com/photo/111836334/bellygood-ledge-which-traverses-from-the-top-of-the-grand-wall-route-to-the-tree",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/111836334_medium_1494307029.jpg?cache=1702071760",
+   "title": "Bellygood Ledge, which traverses from the top of the Grand Wall route to the trees on the right (climbers') side of the wall. This ledge traverse is exposed enough that I wouldn't want to do this without a rope.",
+   "breadcrumb": "International > N America > Canada > British Columbia > Squamish > Stawamus Chief > Grand Wall Area > Grand Wall ( 5.11a 6c 22 VII+ 22 E3 5c A0)",
+   "coordArea": "Grand Wall Area",
+   "approx": false,
+   "lat": 49.68218,
+   "lng": -123.14797,
+   "addedOn": "2026-11-29",
+   "usedOn": []
+  },
+  {
+   "id": "112112978",
+   "photoUrl": "https://www.mountainproject.com/photo/112112978/route-overlay-minor-dihedral-and-grassy-goat-trail-descent",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/112112978_medium_1494321858.jpg?cache=1767207497",
+   "title": "Route Overlay Minor Dihedral and Grassy Goat Trail descent",
+   "breadcrumb": "Wyoming > Wind River Range > Deep Lake Area > Haystack Mountain > Minor Dihedral ( 5.9 5c 17 VI 17 HVS 5a )",
+   "coordArea": "Haystack Mountain",
+   "approx": false,
+   "lat": 42.73004,
+   "lng": -109.17068,
+   "addedOn": "2026-11-29",
+   "usedOn": []
+  },
+  {
+   "id": "114018949",
+   "photoUrl": "https://www.mountainproject.com/photo/114018949/washington-column-and-north-dome-under-a-supermoon",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/114018949_medium_1516238334.jpg?cache=1725155286",
+   "title": "Washington Column and North Dome under a supermoon",
+   "breadcrumb": "California",
+   "coordArea": "California",
+   "approx": false,
+   "lat": 37.74358,
+   "lng": -119.58098,
+   "addedOn": "2026-11-29",
+   "usedOn": []
+  },
+  {
+   "id": "119315515",
+   "photoUrl": "https://www.mountainproject.com/photo/119315515/coming-up-the-final-section-of-p6",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/119315515_medium_1596387719.jpg?cache=1736186183",
+   "title": "Coming up the final section of P6",
+   "breadcrumb": "Washington > Northwest Region > Darrington And Mountain Loop Hwy > Glacier Peak Wilderness > Vesper Peak > Ragged Edge ( 5.7 5a 15 V+ 13 MVS 4b )",
+   "coordArea": "Vesper Peak",
+   "approx": false,
+   "lat": 48.01293,
+   "lng": -121.51801,
    "addedOn": "2026-11-29",
    "usedOn": []
   }
