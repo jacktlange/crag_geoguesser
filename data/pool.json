@@ -24584,7 +24584,8 @@
   "105918584": "filtered: ice, mixed, or snow route (grade or area)",
   "111631054": "filtered: looks like a map, topo, or drawing (caption)",
   "107026363": "filtered: ice, mixed, or snow route (grade or area)",
-  "125603760": "filtered: ice, mixed, or snow route (grade or area)"
+  "125603760": "filtered: ice, mixed, or snow route (grade or area)",
+  "113858809": "filtered: ice, mixed, or snow route (grade or area)"
  },
  "photos": [
   {
@@ -114873,6 +114874,84 @@
    "approx": false,
    "lat": 31.92093,
    "lng": -106.045,
+   "addedOn": "2026-11-29",
+   "usedOn": []
+  },
+  {
+   "id": "2200320",
+   "photoUrl": "https://www.mountainproject.com/photo/2200320/the-bomber-lilac-fatcam",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/2200320_medium_1557851707.jpg?cache=1773711940",
+   "title": "The Bomber Lilac FatCam!!",
+   "breadcrumb": "Utah > Southeast Utah > San Juan County > Indian Creek > Supercrack Buttress > Supercrack of the Des… ( 5.10 6b 20 VII- 19 E2 5b )",
+   "coordArea": "Supercrack Buttress",
+   "approx": false,
+   "lat": 38.03635,
+   "lng": -109.54551,
+   "addedOn": "2026-11-29",
+   "usedOn": []
+  },
+  {
+   "id": "105883067",
+   "photoUrl": "https://www.mountainproject.com/photo/105883067/patterns-in-sandstone-photo-by-blitzo",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/105883067_medium_1557937177.jpg?cache=1790102899",
+   "title": "Patterns in sandstone. <br> Photo by Blitzo.",
+   "breadcrumb": "Nevada > Southern Nevada > Red Rocks",
+   "coordArea": "Red Rocks",
+   "approx": false,
+   "lat": 36.13128,
+   "lng": -115.42451,
+   "addedOn": "2026-11-29",
+   "usedOn": []
+  },
+  {
+   "id": "105982273",
+   "photoUrl": "https://www.mountainproject.com/photo/105982273/rock-point-spire-photo-todd-gordon",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/105982273_medium_1558386822.jpg?cache=1769253029",
+   "title": "Rock Point Spire.  Photo; Todd Gordon.",
+   "breadcrumb": "Arizona > Northern Arizona > Navajolands > Central Reservation Climbs > Rock Point Spire, N Face ( 5.9 5c 17 VI 17 HVS 5a A3)",
+   "coordArea": "Central Reservation Climbs",
+   "approx": false,
+   "lat": 36.14052,
+   "lng": -110.41849,
+   "addedOn": "2026-11-29",
+   "usedOn": []
+  },
+  {
+   "id": "106126927",
+   "photoUrl": "https://www.mountainproject.com/photo/106126927/kurt-johnson-heading-back-down-from-the-summit-of-bugaboo-spire-photo-by-chad-be",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106126927_medium_1558651811.jpg?cache=1772934488",
+   "title": "Kurt Johnson heading back down from the summit of Bugaboo Spire. Photo by Chad Benett.",
+   "breadcrumb": "International > N America > Canada > British Columbia > Columbia-Shushwap > Bugaboos",
+   "coordArea": "Bugaboos",
+   "approx": false,
+   "lat": 50.7491,
+   "lng": -116.78048,
+   "addedOn": "2026-11-29",
+   "usedOn": []
+  },
+  {
+   "id": "106365192",
+   "photoUrl": "https://www.mountainproject.com/photo/106365192/pucahrica-ridge-at-sunset",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106365192_medium_1494102045.jpg?cache=1701315657",
+   "title": "Pucahrica ridge at sunset.",
+   "breadcrumb": "International > S America > Peru > Cordillera Blanca",
+   "coordArea": "Cordillera Blanca",
+   "approx": false,
+   "lat": -9.35156,
+   "lng": -77.40971,
+   "addedOn": "2026-11-29",
+   "usedOn": []
+  },
+  {
+   "id": "116806373",
+   "photoUrl": "https://www.mountainproject.com/photo/116806373/exit-moves-on-the-broach",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/116806373_medium_1556574661.jpg?cache=1786572207",
+   "title": "Exit moves on The Broach",
+   "breadcrumb": "N Carolina > Northern Mountains Region > Ship Rock > Main Tier > Broach ( 5.11c 6c+ 24 VIII- 24 E4 6a )",
+   "coordArea": "Main Tier",
+   "approx": false,
+   "lat": 36.099,
+   "lng": -81.7815,
    "addedOn": "2026-11-29",
    "usedOn": []
   }
