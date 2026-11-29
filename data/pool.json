@@ -23760,6 +23760,21 @@
    "lat": 44.0447,
    "lng": -71.3618,
    "name": null
+  },
+  "https://www.mountainproject.com/area/105730104/two-pines-buttress": {
+   "lat": 43.41367,
+   "lng": -89.7134,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/109317671/main-slab": {
+   "lat": 44.2027,
+   "lng": -71.40884,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/108214198/boognish-tower": {
+   "lat": 38.57066,
+   "lng": -109.66948,
+   "name": null
   }
  },
  "rejected": {
@@ -113031,6 +113046,84 @@
    "approx": false,
    "lat": 44.0447,
    "lng": -71.3618,
+   "addedOn": "2026-11-29",
+   "usedOn": []
+  },
+  {
+   "id": "107877407",
+   "photoUrl": "https://www.mountainproject.com/photo/107877407/daniel-sans-crainte-on-thoroughfare-nov-2012",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107877407_medium_1494247989.jpg?cache=1637093576",
+   "title": "Daniel Sans Crainte on Thoroughfare. Nov 2012.",
+   "breadcrumb": "Wisconsin > Baraboo Range > Devil's Lake > East Bluff 04 East Rampart > Two Pines Buttress > Thoroughfare ( 5.11a 6c 22 VII+ 22 E3 5c )",
+   "coordArea": "Two Pines Buttress",
+   "approx": false,
+   "lat": 43.41367,
+   "lng": -89.7134,
+   "addedOn": "2026-11-29",
+   "usedOn": []
+  },
+  {
+   "id": "109715238",
+   "photoUrl": "https://www.mountainproject.com/photo/109715238/sunrise-from-the-bank-campground",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/109715238_medium_1494360702.jpg?cache=1758834492",
+   "title": "Sunrise from The Bank campground.",
+   "breadcrumb": "Colorado > Canon City > Shelf Rd > Bank",
+   "coordArea": "Bank",
+   "approx": false,
+   "lat": 38.63274,
+   "lng": -105.23046,
+   "addedOn": "2026-11-29",
+   "usedOn": []
+  },
+  {
+   "id": "112229054",
+   "photoUrl": "https://www.mountainproject.com/photo/112229054/photo3-rw-on-quotrampledgequot-after-the-p3-traverse-of-cinema-gully",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/112229054_medium_1494327740.jpg?cache=1761445404",
+   "title": "Photo#3 - RW on &quot;ramp/ledge&quot; after the P3 traverse of Cinema Gully",
+   "breadcrumb": "New Hampshire > WM: Crawford Notch > Mt Willard > 03. Main Slab > Standard Route - Left… ( 5.7 5a 15 V+ 13 MVS 4b R)",
+   "coordArea": "03. Main Slab",
+   "approx": false,
+   "lat": 44.2027,
+   "lng": -71.40884,
+   "addedOn": "2026-11-29",
+   "usedOn": []
+  },
+  {
+   "id": "114612726",
+   "photoUrl": "https://www.mountainproject.com/photo/114612726/chandler-looking-not-so-chill-on-p4",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/114612726_medium_1532156277.jpg?cache=1782803851",
+   "title": "Chandler looking not so chill on P4",
+   "breadcrumb": "Washington > Central West Cascades Seattle > Skykomish Valley > Index > Lookout Point Area > Lookout Point > (a) W Side > (E) The Velvet > And Say ( 5.11 6c+ 23 VIII- 23 E4 5c )",
+   "coordArea": "(E) The Velvet",
+   "approx": false,
+   "lat": 47.82514,
+   "lng": -121.55905,
+   "addedOn": "2026-11-29",
+   "usedOn": []
+  },
+  {
+   "id": "118637464",
+   "photoUrl": "https://www.mountainproject.com/photo/118637464/smaller-tower-in-the-middle",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/118637464_medium_1583870180.jpg?cache=1774058736",
+   "title": "Smaller Tower in the Middle",
+   "breadcrumb": "Utah > Southeast Utah > Grand County > Potash Rd > Day Canyon > Left Side (shady) > Boognish Tower > Boognish Tower ( 5.10 6b 20 VII- 19 E2 5b PG13)",
+   "coordArea": "Boognish Tower",
+   "approx": false,
+   "lat": 38.57066,
+   "lng": -109.66948,
+   "addedOn": "2026-11-29",
+   "usedOn": []
+  },
+  {
+   "id": "118849974",
+   "photoUrl": "https://www.mountainproject.com/photo/118849974/anna-marie-on-flakey",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/118849974_medium_1589072684.jpg?cache=1780518292",
+   "title": "Anna Marie on Flakey",
+   "breadcrumb": "S Carolina > Big Rock Mountain > Main Wall > Flakey ( 5.8 5b 16 VI- 15 HVS 4c )",
+   "coordArea": "Main Wall",
+   "approx": false,
+   "lat": 34.95669,
+   "lng": -82.79059,
    "addedOn": "2026-11-29",
    "usedOn": []
   }
