@@ -23505,6 +23505,21 @@
    "lat": 39.9889,
    "lng": -105.29091,
    "name": null
+  },
+  "https://www.mountainproject.com/area/111503404/ram-rock": {
+   "lat": 38.42937,
+   "lng": -123.11571,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/106058690/east-gate-buttress": {
+   "lat": 40.57387,
+   "lng": -111.75163,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/120168305/i-dream-of-the-ocean-area": {
+   "lat": 39.64508,
+   "lng": -79.82252,
+   "name": null
   }
  },
  "rejected": {
@@ -23970,7 +23985,8 @@
   "200585584": "filtered: ice, mixed, or snow route (grade or area)",
   "125666396": "filtered: ice, mixed, or snow route (grade or area)",
   "127311887": "filtered: ice, mixed, or snow route (grade or area)",
-  "123619395": "filtered: ice, mixed, or snow route (grade or area)"
+  "123619395": "filtered: ice, mixed, or snow route (grade or area)",
+  "113582230": "filtered: looks like a map, topo, or drawing (caption)"
  },
  "photos": [
   {
@@ -111389,6 +111405,84 @@
    "approx": false,
    "lat": 39.9889,
    "lng": -105.29091,
+   "addedOn": "2026-11-28",
+   "usedOn": []
+  },
+  {
+   "id": "1204775",
+   "photoUrl": "https://www.mountainproject.com/photo/1204775/short-shorts-are-our-friend",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/1204775_medium_1557527913.jpg?cache=1785799187",
+   "title": "Short shorts are our friend.",
+   "breadcrumb": "Colorado > Boulder > Flatirons > North > Third Flatiron > Friday's Folly ( 5.7 5a 15 V+ 13 MVS 4b )",
+   "coordArea": "Third Flatiron",
+   "approx": false,
+   "lat": 39.9874,
+   "lng": -105.29196,
+   "addedOn": "2026-11-28",
+   "usedOn": []
+  },
+  {
+   "id": "106745345",
+   "photoUrl": "https://www.mountainproject.com/photo/106745345/unknown-climber-cruxin-on-leav-taken-from-p5-of-eagle-dance",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106745345_medium_1494137366.jpg?cache=1794843305",
+   "title": "Unknown climber cruxin on Leav.  Taken from P5 of Eagle Dance.",
+   "breadcrumb": "Nevada > Southern Nevada > Red Rocks > Oak Creek Canyon > Eagle Wall > Levitation 29 ( 5.11b/c 6c+ 23 VIII- 24 E4 6a )",
+   "coordArea": "Eagle Wall",
+   "approx": false,
+   "lat": 36.10438,
+   "lng": -115.49498,
+   "addedOn": "2026-11-28",
+   "usedOn": []
+  },
+  {
+   "id": "112548442",
+   "photoUrl": "https://www.mountainproject.com/photo/112548442/the-entire-route",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/112548442_medium_1494312071.jpg?cache=1795157860",
+   "title": "The entire route",
+   "breadcrumb": "California > Joshua Tree NP > Pinto Basin > Jumbo Rock Area > Jumbo Rock West > Conan's Corridor > Right Crack ( 5.8 5b 16 VI- 15 HVS 4c )",
+   "coordArea": "Conan's Corridor",
+   "approx": false,
+   "lat": 33.9952,
+   "lng": -116.0682,
+   "addedOn": "2026-11-28",
+   "usedOn": []
+  },
+  {
+   "id": "118075680",
+   "photoUrl": "https://www.mountainproject.com/photo/118075680/crux-move-gorgeous-location",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/118075680_medium_1574382886.jpg?cache=1717190485",
+   "title": "Crux move, gorgeous location",
+   "breadcrumb": "California > San Francisco Bay Area > Wine Countrynortheast Bay > Sonoma Coast SP > Goat Rock > Sunset Boulders > Ram Rock > Pelican Arete ( 5.10a 6a 18 VI+ 18 E1 5a V1- 5- )",
+   "coordArea": "Ram Rock",
+   "approx": false,
+   "lat": 38.42937,
+   "lng": -123.11571,
+   "addedOn": "2026-11-28",
+   "usedOn": []
+  },
+  {
+   "id": "119332462",
+   "photoUrl": "https://www.mountainproject.com/photo/119332462/passing-the-second-bolt-on-p3",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/119332462_medium_1596636228.jpg?cache=1732381955",
+   "title": "Passing the second bolt on P3",
+   "breadcrumb": "Utah > Wasatch Range > Central Wasatch > Little Cottonwood Canyon > Gate Buttress > E Gate Buttress > Ripping Wall ( 5.10c 6b 20 VII 20 E2 5b )",
+   "coordArea": "E Gate Buttress",
+   "approx": false,
+   "lat": 40.57387,
+   "lng": -111.75163,
+   "addedOn": "2026-11-28",
+   "usedOn": []
+  },
+  {
+   "id": "120168323",
+   "photoUrl": "https://www.mountainproject.com/photo/120168323/beginning-of-the-crux-sequence-which-ends-at-the-next-visibly-chalked-hold",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/120168323_medium_1610164244.jpg?cache=1782059011",
+   "title": "Beginning of the crux sequence, which ends at the next visibly chalked hold.",
+   "breadcrumb": "W Virginia > Northern WV > Coopers Rock State Forest > Rhododendron Trail Areas > I Dream Of The Ocean Area > I Dream of the Ocean ( V8- 7B )",
+   "coordArea": "I Dream Of The Ocean Area",
+   "approx": false,
+   "lat": 39.64508,
+   "lng": -79.82252,
    "addedOn": "2026-11-28",
    "usedOn": []
   }
