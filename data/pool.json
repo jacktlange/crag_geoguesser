@@ -24425,6 +24425,16 @@
    "lat": 38.21697,
    "lng": -86.5641,
    "name": null
+  },
+  "https://www.mountainproject.com/area/106065590/private-pizza-wall": {
+   "lat": 39.11181,
+   "lng": -110.6764,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/105836783/the-watchtower": {
+   "lat": 40.4462,
+   "lng": -111.6958,
+   "name": null
   }
  },
  "rejected": {
@@ -24909,7 +24919,8 @@
   "200608188": "filtered: looks like a map, topo, or drawing (caption)",
   "119482011": "filtered: looks like a map, topo, or drawing (caption)",
   "127395114": "filtered: ice, mixed, or snow route (grade or area)",
-  "121911030": "filtered: ice, mixed, or snow route (grade or area)"
+  "121911030": "filtered: ice, mixed, or snow route (grade or area)",
+  "118690627": "filtered: ice, mixed, or snow route (grade or area)"
  },
  "photos": [
   {
@@ -116641,6 +116652,84 @@
    "approx": false,
    "lat": 40.58109,
    "lng": -79.98124,
+   "addedOn": "2026-11-30",
+   "usedOn": []
+  },
+  {
+   "id": "108773287",
+   "photoUrl": "https://www.mountainproject.com/photo/108773287/private-pizza-wall-from-the-parking-lot",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/108773287_medium_1494295752_topo.jpg?cache=1762981990",
+   "title": "Private Pizza Wall from the parking lot",
+   "breadcrumb": "Utah > S Central Utah > San Rafael Swell > San Rafael Swell North > Buckhorn Wash > Lower Buckhorn > Private Pizza Wall",
+   "coordArea": "Private Pizza Wall",
+   "approx": false,
+   "lat": 39.11181,
+   "lng": -110.6764,
+   "addedOn": "2026-11-30",
+   "usedOn": []
+  },
+  {
+   "id": "109311913",
+   "photoUrl": "https://www.mountainproject.com/photo/109311913/joshua-reinig-in-the-clouds-high-on-crux-pitch-8-the-calm-before-the-storm",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/109311913_medium_1494346247.jpg?cache=1727370000",
+   "title": "Joshua Reinig in the clouds high on crux pitch 8: the calm before the storm...",
+   "breadcrumb": "California > High Sierra > 14 Whitney Surrounding Peaks > Lone Pine Peak > Bastille Buttress - B… ( 5.10d 6b+ 21 VII+ 21 E3 5b A0)",
+   "coordArea": "Lone Pine Peak",
+   "approx": false,
+   "lat": 36.5616,
+   "lng": -118.2251,
+   "addedOn": "2026-11-30",
+   "usedOn": []
+  },
+  {
+   "id": "115147298",
+   "photoUrl": "https://www.mountainproject.com/photo/115147298/jonathan-siegrist-on-the-first-ascent-of-corner-joint",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/115147298_medium_1535686380.jpg?cache=1787254432",
+   "title": "Jonathan Siegrist on the first ascent of \"Corner Joint\".",
+   "breadcrumb": "Colorado > Estes Park Valley > Co Hwy 7 Tributaries > Crags > Woodstone Half Half And Slot Rock > Woodstone > Corner Joint ( 5.11+ 7a 24 VIII 24 E4 6a )",
+   "coordArea": "Woodstone",
+   "approx": false,
+   "lat": 40.30619,
+   "lng": -105.52353,
+   "addedOn": "2026-11-30",
+   "usedOn": []
+  },
+  {
+   "id": "116354850",
+   "photoUrl": "https://www.mountainproject.com/photo/116354850/sometimes-there-are-snakes-in-the-holds",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/116354850_medium_1547247429.jpg?cache=1702073230",
+   "title": "Sometimes there are snakes in the holds.",
+   "breadcrumb": "International > N America > Mexico > Nuevo Leon > El Potrero Chico > La Selva Jungle Wall > Las Chimuelas ( 5.9 5c 17 VI 17 HVS 5a )",
+   "coordArea": "La Selva Jungle Wall",
+   "approx": false,
+   "lat": 25.94838,
+   "lng": -100.47698,
+   "addedOn": "2026-11-30",
+   "usedOn": []
+  },
+  {
+   "id": "117085807",
+   "photoUrl": "https://www.mountainproject.com/photo/117085807/in-the-business-section-on-a-warm-fall-day",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/117085807_medium_1559964780.jpg?cache=1787200565",
+   "title": "In the business section on a warm fall day!",
+   "breadcrumb": "New Hampshire > Rumney > Hinterlands > Giant Man ( 5.12b 7b 26 VIII+ 26 E5 6b )",
+   "coordArea": "Hinterlands",
+   "approx": false,
+   "lat": 43.80505,
+   "lng": -71.84309,
+   "addedOn": "2026-11-30",
+   "usedOn": []
+  },
+  {
+   "id": "124260382",
+   "photoUrl": "https://www.mountainproject.com/photo/124260382/abi-kenison-resting-on-the-horizontal-hand-jam",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/124260382_medium_1684880042.jpg?cache=1786089997",
+   "title": "Abi Kenison resting on the horizontal hand jam",
+   "breadcrumb": "Utah > Wasatch Range > Southern Wasatch > American Fork Canyon > Watchtower > Step Right Up ( 5.12a 7a+ 25 VIII+ 25 E5 6a )",
+   "coordArea": "Watchtower",
+   "approx": false,
+   "lat": 40.4462,
+   "lng": -111.6958,
    "addedOn": "2026-11-30",
    "usedOn": []
   }
