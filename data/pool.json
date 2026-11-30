@@ -24105,6 +24105,16 @@
    "lat": 31.92093,
    "lng": -106.045,
    "name": null
+  },
+  "https://www.mountainproject.com/area/110556740/main-area": {
+   "lat": 40.20116,
+   "lng": -105.58766,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/111280967/viaduc-des-fauvettes": {
+   "lat": 48.67892,
+   "lng": 2.15267,
+   "name": null
   }
  },
  "rejected": {
@@ -114952,6 +114962,71 @@
    "approx": false,
    "lat": 36.099,
    "lng": -81.7815,
+   "addedOn": "2026-11-29",
+   "usedOn": []
+  },
+  {
+   "id": "107805753",
+   "photoUrl": "https://www.mountainproject.com/photo/107805753/south-face-right-route-follows-the-vertical-right-facing-corner-system-highlight",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107805753_medium_1494212452.jpg?cache=1701317686",
+   "title": "South Face, Right <br> Route follows the vertical, right-facing corner system highlighted by the sun, dead center in photo. Joins the East Ridge at the top of the steeper ramp (which is itself left of the lower-angle \"sidewalk in the sky\" pitch.",
+   "breadcrumb": "Wyoming > Wind River Range > Cirque Of The Towers > Wolfs Head > S Face, Right ( 5.10a 6a 18 VI+ 18 E1 5a )",
+   "coordArea": "Wolfs Head",
+   "approx": false,
+   "lat": 42.7802,
+   "lng": -109.233,
+   "addedOn": "2026-11-29",
+   "usedOn": []
+  },
+  {
+   "id": "112315408",
+   "photoUrl": "https://www.mountainproject.com/photo/112315408/photo-tyler-casey",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/112315408_medium_1494297973.jpg?cache=1793029128",
+   "title": "Photo: Tyler Casey.",
+   "breadcrumb": "Colorado > Alpine Rock > RMNP - Rock > Wild Basin Bouldering > Main Area > Hamburglar ( V8 7B )",
+   "coordArea": "Main Area",
+   "approx": false,
+   "lat": 40.20116,
+   "lng": -105.58766,
+   "addedOn": "2026-11-29",
+   "usedOn": []
+  },
+  {
+   "id": "115376573",
+   "photoUrl": "https://www.mountainproject.com/photo/115376573/new-climb-no-name-yet-6a-b-viaduc-des-fauvettes",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/115376573_medium_1538385405.jpg?cache=1755157391",
+   "title": "New Climb (no name yet), 6a-b, Viaduc des Fauvettes",
+   "breadcrumb": "International > Europe > France > 01 Centre > Viaduc des Fauvettes",
+   "coordArea": "Viaduc des Fauvettes",
+   "approx": false,
+   "lat": 48.67892,
+   "lng": 2.15267,
+   "addedOn": "2026-11-29",
+   "usedOn": []
+  },
+  {
+   "id": "121240645",
+   "photoUrl": "https://www.mountainproject.com/photo/121240645/approaching-chasm-lake",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/121240645_medium_1630621760.jpg?cache=1729058563",
+   "title": "Approaching Chasm Lake.",
+   "breadcrumb": "Colorado > Alpine Rock > RMNP - Rock > Long's Peak",
+   "coordArea": "Long's Peak",
+   "approx": false,
+   "lat": 40.25459,
+   "lng": -105.61602,
+   "addedOn": "2026-11-29",
+   "usedOn": []
+  },
+  {
+   "id": "125814017",
+   "photoUrl": "https://www.mountainproject.com/photo/125814017/view-from-gbl-on-a-cold-frosty-day-a-truly-majestic-place-if-you-know-the-front-",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/125814017_medium_1710617233.jpg?cache=1757779220",
+   "title": "View from GBL on a cold, frosty day. A truly majestic place. If you know The Front Porch and the Flying Buttress, it's hard not to be filled with happiness looking up at it.",
+   "breadcrumb": "Arizona > Central Arizona > *Prescott Area > Granite Mountain",
+   "coordArea": "Granite Mountain",
+   "approx": false,
+   "lat": 34.62899,
+   "lng": -112.56647,
    "addedOn": "2026-11-29",
    "usedOn": []
   }
