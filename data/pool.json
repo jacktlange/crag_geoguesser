@@ -24435,6 +24435,21 @@
    "lat": 40.4462,
    "lng": -111.6958,
    "name": null
+  },
+  "https://www.mountainproject.com/area/105744909/sentinel-spire": {
+   "lat": 39.10295,
+   "lng": -108.72594,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/114966515/south-face": {
+   "lat": 36.54045,
+   "lng": -118.76417,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/106163257/birds-nest": {
+   "lat": 38.98789,
+   "lng": -77.24715,
+   "name": null
   }
  },
  "rejected": {
@@ -24920,7 +24935,8 @@
   "119482011": "filtered: looks like a map, topo, or drawing (caption)",
   "127395114": "filtered: ice, mixed, or snow route (grade or area)",
   "121911030": "filtered: ice, mixed, or snow route (grade or area)",
-  "118690627": "filtered: ice, mixed, or snow route (grade or area)"
+  "118690627": "filtered: ice, mixed, or snow route (grade or area)",
+  "125121005": "filtered: looks like a map, topo, or drawing (caption)"
  },
  "photos": [
   {
@@ -26474,7 +26490,9 @@
    "lat": 37.74685,
    "lng": -119.5336,
    "addedOn": "2026-10-31",
-   "usedOn": []
+   "usedOn": [
+    "2026-11-30"
+   ]
   },
   {
    "id": "119937812",
@@ -31902,7 +31920,9 @@
    "lat": 39.93107,
    "lng": -105.29096,
    "addedOn": "2026-11-03",
-   "usedOn": []
+   "usedOn": [
+    "2026-11-30"
+   ]
   },
   {
    "id": "111789646",
@@ -37850,7 +37870,9 @@
    "lat": 37.88163,
    "lng": -119.41232,
    "addedOn": "2026-11-05",
-   "usedOn": []
+   "usedOn": [
+    "2026-11-30"
+   ]
   },
   {
    "id": "105869569",
@@ -105824,7 +105846,9 @@
    "lat": 41.03508,
    "lng": -73.84833,
    "addedOn": "2026-11-26",
-   "usedOn": []
+   "usedOn": [
+    "2026-11-30"
+   ]
   },
   {
    "id": "204306109",
@@ -115756,7 +115780,9 @@
    "lat": 34.90404,
    "lng": -111.7493,
    "addedOn": "2026-11-30",
-   "usedOn": []
+   "usedOn": [
+    "2026-11-30"
+   ]
   },
   {
    "id": "124887839",
@@ -116730,6 +116756,97 @@
    "approx": false,
    "lat": 40.4462,
    "lng": -111.6958,
+   "addedOn": "2026-11-30",
+   "usedOn": []
+  },
+  {
+   "id": "108242121",
+   "photoUrl": "https://www.mountainproject.com/photo/108242121/shyla-and-jay-starting-up-the-second-pitch",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/108242121_medium_1494271434.jpg?cache=1793043335",
+   "title": "Shyla and Jay Starting up the Second Pitch.",
+   "breadcrumb": "New Hampshire > Rumney > Jimmy Cliff > Lady & the Tramp ( 5.4 4a 12 IV 10 VD 3c )",
+   "coordArea": "Jimmy Cliff",
+   "approx": false,
+   "lat": 43.80417,
+   "lng": -71.84037,
+   "addedOn": "2026-11-30",
+   "usedOn": []
+  },
+  {
+   "id": "113887212",
+   "photoUrl": "https://www.mountainproject.com/photo/113887212/will-f-cruising-the-thin-hands-section-in-his-sweet-desert-modified-helmet-5-sun",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/113887212_medium_1512023863.jpg?cache=1703272766",
+   "title": "Will F. cruising the thin hands section in his sweet, desert modified helmet (+5 sun protection).",
+   "breadcrumb": "Colorado > Grand Junction Area > Colorado National Monument > Sentinel Spire > Medicine Man ( 5.12a 7a+ 25 VIII+ 25 E5 6a )",
+   "coordArea": "Sentinel Spire",
+   "approx": false,
+   "lat": 39.10295,
+   "lng": -108.72594,
+   "addedOn": "2026-11-30",
+   "usedOn": []
+  },
+  {
+   "id": "119513223",
+   "photoUrl": "https://www.mountainproject.com/photo/119513223/a-lovely-climb-jungle-ledge-seen-below",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/119513223_medium_1599451900.jpg?cache=1768922755",
+   "title": "A lovely climb. Jungle ledge seen below.",
+   "breadcrumb": "California > Sequoia Kings Canyon Np > Moro Rock (SEKI) > S Face > S Face ( 5.8 5b 16 VI- 15 HVS 4c )",
+   "coordArea": "S Face",
+   "approx": false,
+   "lat": 36.54045,
+   "lng": -118.76417,
+   "addedOn": "2026-11-30",
+   "usedOn": []
+  },
+  {
+   "id": "121871139",
+   "photoUrl": "https://www.mountainproject.com/photo/121871139/climber-leading-the-hallow-flake",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/121871139_medium_1642361453.jpg?cache=1786984829",
+   "title": "Climber leading the hallow flake",
+   "breadcrumb": "California > Yosemite NP > Yosemite Valley > Valley N Side > B. El Capitan > 2. Southwest Face > Salathé Wall ( 5.9 5c 17 VI 17 HVS 5a C2)",
+   "coordArea": "2. Southwest Face",
+   "approx": false,
+   "lat": 37.73051,
+   "lng": -119.63828,
+   "addedOn": "2026-11-30",
+   "usedOn": []
+  },
+  {
+   "id": "123054431",
+   "photoUrl": "https://www.mountainproject.com/photo/123054431/starting-from-right-eagles-nest-59-fair-square-511d512a-birds-nest-57-plumb-line",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/123054431_medium_1663101603_topo.jpg?cache=1763138586",
+   "title": "Starting from Right: <br> Eagle's Nest (5.9-) <br> Fair Square (5.11d/5.12a) <br> Bird's Nest (5.7) <br> Plumb Line (5.12b) <br> Two-Lane Highway (5.10a) <br> One-Lane Highway (5.10c) <br> Shoulder of the Road (5.9) <br> The Mans Route (5.8) <br> Z-Slash (5.11c/d) <br> Armb",
+   "breadcrumb": "Virginia > Dc Northern Va Region > Great Falls > Bird's Nest",
+   "coordArea": "Bird's Nest",
+   "approx": false,
+   "lat": 38.98789,
+   "lng": -77.24715,
+   "addedOn": "2026-11-30",
+   "usedOn": []
+  },
+  {
+   "id": "125381860",
+   "photoUrl": "https://www.mountainproject.com/photo/125381860/added-some-emergency-supplies-to-the-stash-obviously-leave-some-for-the-next-per",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/125381860_medium_1700705881.jpg?cache=1792978544",
+   "title": "Added some emergency supplies to the stash. Obviously leave some for the next person, but if you need it, take it.",
+   "breadcrumb": "Nevada > Southern Nevada > Red Rocks > Black Velvet Canyon > Black Velvet Wall > Epinephrine ( 5.9 5c 17 VI 17 HVS 5a )",
+   "coordArea": "Black Velvet Wall",
+   "approx": false,
+   "lat": 36.03518,
+   "lng": -115.46652,
+   "addedOn": "2026-11-30",
+   "usedOn": []
+  },
+  {
+   "id": "126325586",
+   "photoUrl": "https://www.mountainproject.com/photo/126325586/arrrgggg",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/126325586_medium_1717907704.jpg?cache=1786060683",
+   "title": "Arrrgggg!",
+   "breadcrumb": "California > High Sierra > 14 Whitney Surrounding Peaks > Keeler Needle > Keelhaul ( 5.13c 8a+ 30 X- 31 E7 7a )",
+   "coordArea": "Keeler Needle",
+   "approx": false,
+   "lat": 36.5755,
+   "lng": -118.2916,
    "addedOn": "2026-11-30",
    "usedOn": []
   }

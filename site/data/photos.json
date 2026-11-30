@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T08:51:06+00:00",
+ "generated": "2026-11-30T19:00:19+00:00",
  "photos": [
   {
    "id": "105799424",
@@ -2145,6 +2145,17 @@
    "approx": false,
    "lat": 41.7475,
    "lng": -74.1756
+  },
+  {
+   "id": "106522830",
+   "photoUrl": "https://www.mountainproject.com/photo/106522830/on-top-after-climbing-the-regular-nw-face-photo-by-scott-bennett",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106522830_medium_1494116863.jpg?cache=1780527367",
+   "title": "On top after climbing the Regular NW Face <br> Photo by Scott Bennett",
+   "breadcrumb": "California > Yosemite NP > Yosemite Valley > Valley S Side > D. Half Dome > 1. Northwest Face > Regular Northwest Fac… ( 5.9 5c 17 VI 17 HVS 5a C1)",
+   "coordArea": "1. Northwest Face",
+   "approx": false,
+   "lat": 37.74685,
+   "lng": -119.5336
   },
   {
    "id": "106531885",
@@ -5403,17 +5414,6 @@
    "lng": -118.30511
   },
   {
-   "id": "109348333",
-   "photoUrl": "https://www.mountainproject.com/photo/109348333/heather-leads-hop-on-pop-the-crux-seems-to-be-getting-off-the-ground",
-   "imageUrl": "https://mountainproject.com/assets/photos/climb/109348333_medium_1494347588.jpg?cache=1701318603",
-   "title": "Heather leads \"Hop on Pop\". The crux seems to be getting off the ground",
-   "breadcrumb": "Oregon > Central Oregon > Smith Rock > (h) The Peanut > Hop on Pop ( 5.8 5b 16 VI- 15 HVS 4c )",
-   "coordArea": "(h) The Peanut",
-   "approx": false,
-   "lat": 44.36688,
-   "lng": -121.14447
-  },
-  {
    "id": "109356547",
    "photoUrl": "https://www.mountainproject.com/photo/109356547/reed-valley-the-inferno-fa-escape-from-the-lemming-ranch-510b",
    "imageUrl": "https://mountainproject.com/assets/photos/climb/109356547_medium_1494347853.jpg?cache=1701318606",
@@ -5566,6 +5566,17 @@
    "approx": false,
    "lat": 39.9706,
    "lng": -105.28729
+  },
+  {
+   "id": "109667157",
+   "photoUrl": "https://www.mountainproject.com/photo/109667157/resonated-1014",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/109667157_medium_1494359478.jpg?cache=1762972549",
+   "title": "Resonated, 10/14.",
+   "breadcrumb": "Colorado > Boulder > Eldorado Canyon SP > Eldorado Canyon Bouldering > Water Rock > Resonated ( V8 7B )",
+   "coordArea": "Water Rock",
+   "approx": false,
+   "lat": 39.93107,
+   "lng": -105.29096
   },
   {
    "id": "109668055",
@@ -6545,17 +6556,6 @@
    "approx": false,
    "lat": 35.83139,
    "lng": -81.90257
-  },
-  {
-   "id": "111684985",
-   "photoUrl": "https://www.mountainproject.com/photo/111684985/minarets-ritter-and-banner-seen-in-winter-from-the-minaret-road",
-   "imageUrl": "https://mountainproject.com/assets/photos/climb/111684985_medium_1494299925.jpg?cache=1702071656",
-   "title": "Minarets, Ritter and Banner seen in winter from the Minaret Road.",
-   "breadcrumb": "California > High Sierra > 04 - Ritter & Minarets",
-   "coordArea": "04 - Ritter & Minarets",
-   "approx": false,
-   "lat": 37.65117,
-   "lng": -119.03721
   },
   {
    "id": "111696510",
@@ -9143,6 +9143,17 @@
    "lng": -119.59695
   },
   {
+   "id": "118161372",
+   "photoUrl": "https://www.mountainproject.com/photo/118161372/kole-decou-cranks-out-of-the-alcove-to-start-the-third-pitch",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/118161372_medium_1576779018.jpg?cache=1576784889",
+   "title": "Kole DeCou cranks out of the alcove to start the third pitch.",
+   "breadcrumb": "Arizona > Northern Arizona > Sedona Area > Sedona > Midgley Bridge Area > Lily Flower Tower > Left Chimney ( 5.9+ 5c 17 VI 17 E1 5a PG13)",
+   "coordArea": "Lily Flower Tower",
+   "approx": false,
+   "lat": 34.90404,
+   "lng": -111.7493
+  },
+  {
    "id": "118172149",
    "photoUrl": "https://www.mountainproject.com/photo/118172149/crux-pitch",
    "imageUrl": "https://mountainproject.com/assets/photos/climb/118172149_medium_1577072163.jpg?cache=1716948035",
@@ -9878,17 +9889,6 @@
    "approx": false,
    "lat": 44.55716,
    "lng": -72.79385
-  },
-  {
-   "id": "119679820",
-   "photoUrl": "https://www.mountainproject.com/photo/119679820/climber-on-galens-10-under-the-first-roof",
-   "imageUrl": "https://mountainproject.com/assets/photos/climb/119679820_medium_1601857057.jpg?cache=1601861281",
-   "title": "Climber on Galen's 10 under the first roof",
-   "breadcrumb": "Virginia > Shenandoah Nw Va Region > Elizabeth Furnace > Talking Headwall > Galen's 10 ( 5.10a 6a 18 VI+ 18 E1 5a )",
-   "coordArea": "Talking Headwall",
-   "approx": false,
-   "lat": 38.9466,
-   "lng": -78.3022
   },
   {
    "id": "119694512",
@@ -12278,6 +12278,17 @@
    "lng": -72.85755
   },
   {
+   "id": "125029401",
+   "photoUrl": "https://www.mountainproject.com/photo/125029401/top-ropes-on-pasture-ized-left-and-eddie-muenster-right-on-the-south-side-of-wes",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/125029401_medium_1696113599.jpg?cache=1786080282",
+   "title": "Top-ropes on Pasture-ized (left) and Eddie Muenster (right), on the south side of West Cottage Dome, in The Wind Tunnel.",
+   "breadcrumb": "California > Yosemite NP > Tuolumne Meadows > DAFF Area > Wind Tunnel",
+   "coordArea": "Wind Tunnel",
+   "approx": false,
+   "lat": 37.88163,
+   "lng": -119.41232
+  },
+  {
    "id": "125068107",
    "photoUrl": "https://www.mountainproject.com/photo/125068107/looking-at-the-start-of-p1",
    "imageUrl": "https://mountainproject.com/assets/photos/climb/125068107_medium_1696658411_topo.jpg?cache=1786080589",
@@ -12496,17 +12507,6 @@
    "approx": false,
    "lat": 35.1294,
    "lng": -111.59711
-  },
-  {
-   "id": "125460471",
-   "photoUrl": "https://www.mountainproject.com/photo/125460471/blue",
-   "imageUrl": "https://mountainproject.com/assets/photos/climb/125460471_medium_1702254277.jpg?cache=1786064455",
-   "title": "Blue",
-   "breadcrumb": "Iowa > Backbone SP > Bouldering > East Lake Trail East Gate > B. Yerba Mate Wall > Shared Laughter ( V2-3 5+ )",
-   "coordArea": "B. Yerba Mate Wall",
-   "approx": false,
-   "lat": 42.61633,
-   "lng": -91.55842
   },
   {
    "id": "125472931",
@@ -15633,17 +15633,6 @@
    "lng": -116.14452
   },
   {
-   "id": "204234233",
-   "photoUrl": "https://www.mountainproject.com/photo/204234233/beautiful-huecos-and-fun-movement",
-   "imageUrl": "https://mountainproject.com/assets/photos/climb/204234233_medium_1794719790.jpg?cache=1794719809",
-   "title": "beautiful huecos and fun movement",
-   "breadcrumb": "Colorado > Boulder > Flatirons > Central > Dinosaur Rock > Tracks are for Kids ( 5.10b 6a+ 19 VII- 19 E2 5b )",
-   "coordArea": "Dinosaur Rock",
-   "approx": false,
-   "lat": 39.9734,
-   "lng": -105.2875
-  },
-  {
    "id": "204234274",
    "photoUrl": "https://www.mountainproject.com/photo/204234274/after-the-crux-overhang-the-slab-is-also-exciting-beware-of-crumbly-footholds-of",
    "imageUrl": "https://mountainproject.com/assets/photos/climb/204234274_medium_1794720271.jpg?cache=1794720334",
@@ -16236,6 +16225,17 @@
    "approx": false,
    "lat": 34.01487,
    "lng": -116.16443
+  },
+  {
+   "id": "204305981",
+   "photoUrl": "https://www.mountainproject.com/photo/204305981/irvington-woods",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/204305981_medium_1795724179.jpg?cache=1795724184",
+   "title": "Irvington Woods",
+   "breadcrumb": "New York > Irvington Woods",
+   "coordArea": "Irvington Woods",
+   "approx": false,
+   "lat": 41.03508,
+   "lng": -73.84833
   },
   {
    "id": "204306325",
