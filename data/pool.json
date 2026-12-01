@@ -24675,6 +24675,21 @@
    "lat": 41.52263,
    "lng": -73.48665,
    "name": null
+  },
+  "https://www.mountainproject.com/area/106137261/iliniza-norte": {
+   "lat": -0.65008,
+   "lng": -78.72196,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/112042161/mount-hitchcock": {
+   "lat": 36.55876,
+   "lng": -118.31357,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/107787036/suicide-point": {
+   "lat": 42.79979,
+   "lng": -108.9392,
+   "name": null
   }
  },
  "rejected": {
@@ -118374,6 +118389,84 @@
    "approx": false,
    "lat": 41.52263,
    "lng": -73.48665,
+   "addedOn": "2026-11-30",
+   "usedOn": []
+  },
+  {
+   "id": "105853592",
+   "photoUrl": "https://www.mountainproject.com/photo/105853592/judy-nehls-on-her-1st-climb-ever-on-p5-of-7-visiting-from-wi-just-kinda-a-cool-a",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/105853592_medium_1557863766.jpg?cache=1752931607",
+   "title": "Judy Nehls, on her 1st climb ever, on P5 of 7, visiting from WI. Just kinda a cool angle I've not noticed before.... <br>  <br> Photo by Regina Crosby (my sister), with permission.",
+   "breadcrumb": "Colorado > Boulder > Flatirons > North > First Flatiron > Direct Route ( 5.6 4c 14 V 12 S 4b R)",
+   "coordArea": "First Flatiron",
+   "approx": false,
+   "lat": 39.9908,
+   "lng": -105.2928,
+   "addedOn": "2026-11-30",
+   "usedOn": []
+  },
+  {
+   "id": "106142432",
+   "photoUrl": "https://www.mountainproject.com/photo/106142432/gendarmes-on-illiniza-nortes-normal-route-cotopaxi-can-be-seen-in-the-distance",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106142432_medium_1559058468.jpg?cache=1725039286",
+   "title": "Gendarmes on Illiniza Norte's Normal Route. Cotopaxi can be seen in the distance.",
+   "breadcrumb": "International > S America > Ecuador > Iliniza Norte > Normal Route ( 3rd 1- 1 I 1 M 1a Easy Snow)",
+   "coordArea": "Iliniza Norte",
+   "approx": false,
+   "lat": -0.65008,
+   "lng": -78.72196,
+   "addedOn": "2026-11-30",
+   "usedOn": []
+  },
+  {
+   "id": "106558701",
+   "photoUrl": "https://www.mountainproject.com/photo/106558701/two-variations-for-finishing-the-south-ridge-ivan-has-close-up-pictures-of-the-5",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106558701_medium_1494120232.jpg?cache=1701315976",
+   "title": "Two variations for finishing the South Ridge. Ivan has close up pictures of the 5.9 finger crack on the left face.",
+   "breadcrumb": "Colorado > Alpine Rock > RMNP - Rock > Notchtop > Direct S Ridge ( 5.9 5c 17 VI 17 HVS 5a )",
+   "coordArea": "Notchtop",
+   "approx": false,
+   "lat": 40.3186,
+   "lng": -105.694,
+   "addedOn": "2026-11-30",
+   "usedOn": []
+  },
+  {
+   "id": "112042252",
+   "photoUrl": "https://www.mountainproject.com/photo/112042252/mt-hitchcock",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/112042252_medium_1494318000.jpg?cache=1779857617",
+   "title": "Mt. Hitchcock",
+   "breadcrumb": "California > High Sierra > 14 Whitney Surrounding Peaks > Mt Hitchcock",
+   "coordArea": "Mt Hitchcock",
+   "approx": false,
+   "lat": 36.55876,
+   "lng": -118.31357,
+   "addedOn": "2026-11-30",
+   "usedOn": []
+  },
+  {
+   "id": "115177962",
+   "photoUrl": "https://www.mountainproject.com/photo/115177962/wind-drinker",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/115177962_medium_1536409328.jpg?cache=1787113909",
+   "title": "Wind drinker",
+   "breadcrumb": "Wyoming > Lander Area > Suicide Point > Wind Drinker ( 5.12b 7b 26 VIII+ 26 E5 6b )",
+   "coordArea": "Suicide Point",
+   "approx": false,
+   "lat": 42.79979,
+   "lng": -108.9392,
+   "addedOn": "2026-11-30",
+   "usedOn": []
+  },
+  {
+   "id": "116564707",
+   "photoUrl": "https://www.mountainproject.com/photo/116564707/getting-into-the-crux-pc-mathias-deming",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/116564707_medium_1551211352.jpg?cache=1692308117",
+   "title": "Getting into the crux, pc: Mathias Deming",
+   "breadcrumb": "Maine > -Acadia NP > The Precipice Aka The South Wall > Recollections of Paci… ( 5.9 5c 17 VI 17 HVS 5a )",
+   "coordArea": "The Precipice Aka The South Wall",
+   "approx": false,
+   "lat": 44.34691,
+   "lng": -68.19013,
    "addedOn": "2026-11-30",
    "usedOn": []
   }
