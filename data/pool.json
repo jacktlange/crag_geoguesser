@@ -24690,6 +24690,16 @@
    "lat": 42.79979,
    "lng": -108.9392,
    "name": null
+  },
+  "https://www.mountainproject.com/area/106705146/emj-wall": {
+   "lat": 37.50467,
+   "lng": -88.68928,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/106757056/the-western-wing-alcove": {
+   "lat": 44.0338,
+   "lng": -71.4019,
+   "name": null
   }
  },
  "rejected": {
@@ -31688,7 +31698,9 @@
    "lat": 39.03651,
    "lng": -77.00834,
    "addedOn": "2026-11-02",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-01"
+   ]
   },
   {
    "id": "107890911",
@@ -51263,7 +51275,9 @@
    "lat": 40.4029,
    "lng": -105.5188,
    "addedOn": "2026-11-08",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-01"
+   ]
   },
   {
    "id": "108628776",
@@ -52201,7 +52215,9 @@
    "lat": 39.88153,
    "lng": -81.03069,
    "addedOn": "2026-11-08",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-01"
+   ]
   },
   {
    "id": "123322164",
@@ -80504,7 +80520,9 @@
    "lat": 40.2567,
    "lng": -105.63834,
    "addedOn": "2026-11-17",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-01"
+   ]
   },
   {
    "id": "106067274",
@@ -87682,7 +87700,7 @@
   {
    "id": "204261319",
    "photoUrl": "https://www.mountainproject.com/photo/204261319/nick-ebanks-with-the-beta-break",
-   "imageUrl": "https://mountainproject.com/assets/photos/climb/204261319_medium_1795135380.jpg?cache=1795135384",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/204261319_medium_1795135380.jpg?cache=1795270106",
    "title": "Nick Ebanks with the beta break",
    "breadcrumb": "W Virginia > The New River Gorge Region > New River Gorge Proper > Bridge Area > 2 Bridge Buttress > Tree Route ( 5.10a 6a 18 VI+ 18 E1 5a )",
    "coordArea": "2 Bridge Buttress",
@@ -87690,7 +87708,9 @@
    "lat": 38.07178,
    "lng": -81.08006,
    "addedOn": "2026-11-20",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-01"
+   ]
   },
   {
    "id": "118149966",
@@ -118468,6 +118488,97 @@
    "lat": 44.34691,
    "lng": -68.19013,
    "addedOn": "2026-11-30",
+   "usedOn": []
+  },
+  {
+   "id": "1200742",
+   "photoUrl": "https://www.mountainproject.com/photo/1200742/sara-reeder-following-between-the-sheets",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/1200742_medium_1557524494.jpg?cache=1726608959",
+   "title": "Sara Reeder following Between The Sheets.",
+   "breadcrumb": "Colorado > Estes Park Valley > Lumpy Ridge > Bookmark > Between The Sheets ( 5.11+ 7a 24 VIII 24 E4 6a )",
+   "coordArea": "Bookmark",
+   "approx": false,
+   "lat": 40.40613,
+   "lng": -105.53571,
+   "addedOn": "2026-12-01",
+   "usedOn": []
+  },
+  {
+   "id": "107514715",
+   "photoUrl": "https://www.mountainproject.com/photo/107514715/sizing-up-this-beast",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107514715_medium_1494194559.jpg?cache=1745249541",
+   "title": "Sizing up this beast.",
+   "breadcrumb": "Colorado > Boulder > Eldorado Canyon SP > Supremacy Rock > Web ( 5.13b 8a 29 IX+ 30 E7 6c )",
+   "coordArea": "Supremacy Rock",
+   "approx": false,
+   "lat": 39.9306,
+   "lng": -105.29107,
+   "addedOn": "2026-12-01",
+   "usedOn": []
+  },
+  {
+   "id": "107864880",
+   "photoUrl": "https://www.mountainproject.com/photo/107864880/tree-in-the-wash-headed-to-warpaintmoby-dick-september-2012",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107864880_medium_1494247130.jpg?cache=1731380974",
+   "title": "Tree in the wash headed to Warpaint/Moby Dick.  September 2012.",
+   "breadcrumb": "Arizona > Southern Arizona > Cochise Stronghold > W Stronghold",
+   "coordArea": "W Stronghold",
+   "approx": false,
+   "lat": 31.9299,
+   "lng": -110.0095,
+   "addedOn": "2026-12-01",
+   "usedOn": []
+  },
+  {
+   "id": "114471479",
+   "photoUrl": "https://www.mountainproject.com/photo/114471479/keith-kubiesa-using-alternative-movement-on-chimichonga",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/114471479_medium_1528736868.jpg?cache=1741898010",
+   "title": "Keith Kubiesa using alternative movement on Chimichonga",
+   "breadcrumb": "Illinois > Jackson Falls > A. N Canyon > B. E.M.J. Wall > Chimichonga ( 5.8+ 5b 16 VI- 15 HVS 4c )",
+   "coordArea": "B. E.M.J. Wall",
+   "approx": false,
+   "lat": 37.50467,
+   "lng": -88.68928,
+   "addedOn": "2026-12-01",
+   "usedOn": []
+  },
+  {
+   "id": "115171327",
+   "photoUrl": "https://www.mountainproject.com/photo/115171327/sadie-on-route",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/115171327_medium_1536183722.jpg?cache=1764656887",
+   "title": "Sadie on route!",
+   "breadcrumb": "Minnesota > N Shore Rock > Tettegouche Sp North Shore > Palisade Head > Poseidon Adventure ( 5.11d 7a 24 VIII 25 E5 6a PG13)",
+   "coordArea": "Palisade Head",
+   "approx": false,
+   "lat": 47.32016,
+   "lng": -91.21086,
+   "addedOn": "2026-12-01",
+   "usedOn": []
+  },
+  {
+   "id": "122500741",
+   "photoUrl": "https://www.mountainproject.com/photo/122500741/danky-slappycheeto-after-the-finger-traverse",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/122500741_medium_1654136788.jpg?cache=1771946577",
+   "title": "danky slappycheeto after the finger traverse",
+   "breadcrumb": "New Hampshire > Wm Kancamagus Central > Greens Cliff > The Western Wing Alcove > Happy Anniversary ( 5.10- 6a 18 VI+ 18 E1 5a )",
+   "coordArea": "The Western Wing Alcove",
+   "approx": false,
+   "lat": 44.0338,
+   "lng": -71.4019,
+   "addedOn": "2026-12-01",
+   "usedOn": []
+  },
+  {
+   "id": "124540602",
+   "photoUrl": "https://www.mountainproject.com/photo/124540602/7423-summit-block-north-route-lead-brought-rock-shoes-placed-one-cam-to-protect-",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/124540602_medium_1688678510.jpg?cache=1786075511",
+   "title": "7/4/23. Summit block north route. Lead brought rock shoes & placed one cam to protect the crux (carried .5,1,2 & med nuts). Solid rap station see other photo.",
+   "breadcrumb": "Washington > Olympics Pacific Coast > Olympic NP > Mt Olympus > N Ridge via Blue Glacier ( 5.3 3+ 10 III 9 VD 3a Mod. Snow)",
+   "coordArea": "Mt Olympus",
+   "approx": false,
+   "lat": 47.80136,
+   "lng": -123.71086,
+   "addedOn": "2026-12-01",
    "usedOn": []
   }
  ],
