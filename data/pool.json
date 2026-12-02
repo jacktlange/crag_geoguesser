@@ -25000,6 +25000,26 @@
    "lat": 34.94781,
    "lng": -111.76146,
    "name": null
+  },
+  "https://www.mountainproject.com/area/105744307/vedauwoo": {
+   "lat": 41.18479,
+   "lng": -105.37821,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/105721500/real-hidden-valley-bouldering": {
+   "lat": 34.01273,
+   "lng": -116.16842,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/106167696/echo-rock-west-face": {
+   "lat": 34.02513,
+   "lng": -116.15617,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/110956752/tall-storey-area": {
+   "lat": 51.08482,
+   "lng": -115.28358,
+   "name": null
   }
  },
  "rejected": {
@@ -120180,6 +120200,84 @@
    "approx": false,
    "lat": 36.11483,
    "lng": -115.4957,
+   "addedOn": "2026-12-01",
+   "usedOn": []
+  },
+  {
+   "id": "9300708",
+   "photoUrl": "https://www.mountainproject.com/photo/9300708/morning-glory-spire-from-the-road",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/9300708_medium_1557855428.jpg?cache=1762310062",
+   "title": "Morning Glory Spire from the Road.",
+   "breadcrumb": "Idaho > S Idaho > City of Rocks > Morning Glory Spire",
+   "coordArea": "Morning Glory Spire",
+   "approx": false,
+   "lat": 42.08282,
+   "lng": -113.72147,
+   "addedOn": "2026-12-01",
+   "usedOn": []
+  },
+  {
+   "id": "106506787",
+   "photoUrl": "https://www.mountainproject.com/photo/106506787/nice-day",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106506787_medium_1494115377.jpg?cache=1663790268",
+   "title": "Nice day.",
+   "breadcrumb": "Wyoming > Laramie Area > Vedauwoo",
+   "coordArea": "Vedauwoo",
+   "approx": false,
+   "lat": 41.18479,
+   "lng": -105.37821,
+   "addedOn": "2026-12-01",
+   "usedOn": []
+  },
+  {
+   "id": "107372721",
+   "photoUrl": "https://www.mountainproject.com/photo/107372721/gorgeous-day-in-jtree-real-hidden-valley",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107372721_medium_1494184723.jpg?cache=1623345335",
+   "title": "Gorgeous day in Jtree - Real Hidden Valley",
+   "breadcrumb": "California > Joshua Tree NP > Joshua Tree Bouldering > Hidden Valley Area Bouldering > Real Hidden Valley Bouldering",
+   "coordArea": "Real Hidden Valley Bouldering",
+   "approx": false,
+   "lat": 34.01273,
+   "lng": -116.16842,
+   "addedOn": "2026-12-01",
+   "usedOn": []
+  },
+  {
+   "id": "108573834",
+   "photoUrl": "https://www.mountainproject.com/photo/108573834/just-after-the-crux",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/108573834_medium_1494289213.jpg?cache=1795571457",
+   "title": "just after the crux",
+   "breadcrumb": "California > Joshua Tree NP > Central Joshua Tree > Echo Rock Area > Echo Rock > Echo Rock - W Face > Heart & Sole ( 5.10a 6a 18 VI+ 18 E1 5a PG13)",
+   "coordArea": "Echo Rock - W Face",
+   "approx": false,
+   "lat": 34.02513,
+   "lng": -116.15617,
+   "addedOn": "2026-12-01",
+   "usedOn": []
+  },
+  {
+   "id": "110406736",
+   "photoUrl": "https://www.mountainproject.com/photo/110406736/new-retaining-wall-built-by-the-kccc-in-the-spring-of-2015",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/110406736_medium_1494349791.jpg?cache=1754933972",
+   "title": "New retaining wall built by the KCCC in the spring of 2015",
+   "breadcrumb": "Missouri > WM: Cliff Drive > Overhang",
+   "coordArea": "Overhang",
+   "approx": false,
+   "lat": 39.1171,
+   "lng": -94.549,
+   "addedOn": "2026-12-01",
+   "usedOn": []
+  },
+  {
+   "id": "111104336",
+   "photoUrl": "https://www.mountainproject.com/photo/111104336/finishing-the-4th-pitch-511b-on-tall-storey",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/111104336_medium_1494340065.jpg?cache=1789593784",
+   "title": "Finishing the 4th pitch (5.11b) on Tall Storey",
+   "breadcrumb": "International > N America > Canada > Alberta > Bow Valley > Echo Canyon > Tall Storey Area > Tall Storey ( 5.11c 6c+ 24 VIII- 24 E4 6a )",
+   "coordArea": "Tall Storey Area",
+   "approx": false,
+   "lat": 51.08482,
+   "lng": -115.28358,
    "addedOn": "2026-12-01",
    "usedOn": []
   }
