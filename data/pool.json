@@ -25025,6 +25025,16 @@
    "lat": 37.33904,
    "lng": -118.65687,
    "name": null
+  },
+  "https://www.mountainproject.com/area/123091759/barrel-boulder": {
+   "lat": 42.35412,
+   "lng": -71.68675,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/105808903/wall-of-confusion": {
+   "lat": 36.15727,
+   "lng": -115.4392,
+   "name": null
   }
  },
  "rejected": {
@@ -25516,7 +25526,8 @@
   "111767277": "filtered: ice or snow (caption)",
   "106448292": "filtered: ice, mixed, or snow route (grade or area)",
   "124975446": "filtered: looks like a map, topo, or drawing (caption)",
-  "119363230": "filtered: looks like a map, topo, or drawing (caption)"
+  "119363230": "filtered: looks like a map, topo, or drawing (caption)",
+  "125733323": "filtered: ice, mixed, or snow route (grade or area)"
  },
  "photos": [
   {
@@ -32217,7 +32228,7 @@
   {
    "id": "204155644",
    "photoUrl": "https://www.mountainproject.com/photo/204155644/pullin-the-roof-on-new-degree",
-   "imageUrl": "https://mountainproject.com/assets/photos/climb/204155644_medium_1793652667.jpg?cache=1793652669",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/204155644_medium_1793652667.jpg?cache=1793820840",
    "title": "Pullin the roof on New Degree",
    "breadcrumb": "Kentucky > Red River Gorge > Crp Cliffview Recreational Preserve > 4th Dimension > A New Degree of Freedom ( 5.13b 8a 29 IX+ 30 E7 6c )",
    "coordArea": "4th Dimension",
@@ -32225,7 +32236,9 @@
    "lat": 37.69084,
    "lng": -83.66234,
    "addedOn": "2026-11-02",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-03"
+   ]
   },
   {
    "id": "109606812",
@@ -38545,7 +38558,9 @@
    "lat": 41.47875,
    "lng": -71.23989,
    "addedOn": "2026-11-05",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-03"
+   ]
   },
   {
    "id": "106166184",
@@ -56948,7 +56963,9 @@
    "lat": 36.3402,
    "lng": -80.48078,
    "addedOn": "2026-11-10",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-03"
+   ]
   },
   {
    "id": "204201574",
@@ -86164,7 +86181,9 @@
    "lat": 40.56413,
    "lng": -79.51829,
    "addedOn": "2026-11-19",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-03"
+   ]
   },
   {
    "id": "126266161",
@@ -88753,7 +88772,9 @@
    "lat": 39.97179,
    "lng": -105.67154,
    "addedOn": "2026-11-20",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-03"
+   ]
   },
   {
    "id": "107933763",
@@ -120363,6 +120384,84 @@
    "lat": 33.01251,
    "lng": -116.97583,
    "addedOn": "2026-12-02",
+   "usedOn": []
+  },
+  {
+   "id": "109123914",
+   "photoUrl": "https://www.mountainproject.com/photo/109123914/projecting-the-lost-slab-512-photo-by-c-norwood",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/109123914_medium_1494339322.jpg?cache=1758137461",
+   "title": "Projecting The Lost Slab 5.12+!!! <br> Photo by C. Norwood.",
+   "breadcrumb": "California > San Diego County",
+   "coordArea": "San Diego County",
+   "approx": false,
+   "lat": 32.7009,
+   "lng": -117.17988,
+   "addedOn": "2026-12-03",
+   "usedOn": []
+  },
+  {
+   "id": "110928784",
+   "photoUrl": "https://www.mountainproject.com/photo/110928784/drug-dome-white-slab-on-far-right-view-from-base-eurotrash-europop-white-trash",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/110928784_medium_1494358661.jpg?cache=1755886704",
+   "title": "Drug Dome - white slab on far right (view from base). <br> Eurotrash, Europop, White Trash",
+   "breadcrumb": "California > Yosemite NP > Tuolumne Meadows > Drug Dome",
+   "coordArea": "Drug Dome",
+   "approx": false,
+   "lat": 37.86461,
+   "lng": -119.42215,
+   "addedOn": "2026-12-03",
+   "usedOn": []
+  },
+  {
+   "id": "120779849",
+   "photoUrl": "https://www.mountainproject.com/photo/120779849/elliot-pulling-hard-below-the-slab",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/120779849_medium_1622223961.jpg?cache=1753716320",
+   "title": "Elliot pulling hard below the slab",
+   "breadcrumb": "Arizona > Northern Arizona > Winslow Area Hwys 87 99 Corridors > E Clear Creek > Winslow Wall > W Side > Sandstoner ( 5.12a 7a+ 25 VIII+ 25 E5 6a )",
+   "coordArea": "W Side",
+   "approx": false,
+   "lat": 34.9389,
+   "lng": -110.66217,
+   "addedOn": "2026-12-03",
+   "usedOn": []
+  },
+  {
+   "id": "123143618",
+   "photoUrl": "https://www.mountainproject.com/photo/123143618/zan-reaching-for-the-good-edge-on-this-extremely-unique-problem-this-could-be-an",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/123143618_medium_1664417727.jpg?cache=1691333254",
+   "title": "Zan reaching for the good edge on this extremely unique problem! This could be anything from V6 to near impossible depending on height. For me, at 5'7\" (-1), it feels closer to impossible.",
+   "breadcrumb": "Massachusetts > Central, MA > Rocky Pond > Barrel Boulder > What’s the Scoop ( V6-7 7A+ )",
+   "coordArea": "Barrel Boulder",
+   "approx": false,
+   "lat": 42.35412,
+   "lng": -71.68675,
+   "addedOn": "2026-12-03",
+   "usedOn": []
+  },
+  {
+   "id": "123753389",
+   "photoUrl": "https://www.mountainproject.com/photo/123753389/cody-on-fear-loathing",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/123753389_medium_1676242617.jpg?cache=1786085404",
+   "title": "Cody on Fear & Loathing",
+   "breadcrumb": "Nevada > Southern Nevada > Red Rocks > Second Pullout Calico Ii > Wall of Confusion > Fear & Loathing III ( 5.12a 7a+ 25 VIII+ 25 E5 6a )",
+   "coordArea": "Wall of Confusion",
+   "approx": false,
+   "lat": 36.15727,
+   "lng": -115.4392,
+   "addedOn": "2026-12-03",
+   "usedOn": []
+  },
+  {
+   "id": "126078803",
+   "photoUrl": "https://www.mountainproject.com/photo/126078803/miles-outlaw-shot-a-cool-one-of-me-on-p5-hand-placing-beaks",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/126078803_medium_1714515542.jpg?cache=1786070688",
+   "title": "Miles Outlaw shot a cool one of me on P5 hand placing beaks",
+   "breadcrumb": "California > Yosemite NP > Yosemite Valley > Valley N Side > B. El Capitan > 3. Southeast Face > Tangerine Trip ( 5.9 5c 17 VI 17 HVS 5a C3+)",
+   "coordArea": "3. Southeast Face",
+   "approx": false,
+   "lat": 37.72954,
+   "lng": -119.63438,
+   "addedOn": "2026-12-03",
    "usedOn": []
   }
  ],
