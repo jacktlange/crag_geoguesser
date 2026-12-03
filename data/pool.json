@@ -25020,6 +25020,11 @@
    "lat": 51.08482,
    "lng": -115.28358,
    "name": null
+  },
+  "https://www.mountainproject.com/area/111775009/mount-tom": {
+   "lat": 37.33904,
+   "lng": -118.65687,
+   "name": null
   }
  },
  "rejected": {
@@ -25510,7 +25515,8 @@
   "108577333": "filtered: ice or snow (caption)",
   "111767277": "filtered: ice or snow (caption)",
   "106448292": "filtered: ice, mixed, or snow route (grade or area)",
-  "124975446": "filtered: looks like a map, topo, or drawing (caption)"
+  "124975446": "filtered: looks like a map, topo, or drawing (caption)",
+  "119363230": "filtered: looks like a map, topo, or drawing (caption)"
  },
  "photos": [
   {
@@ -120279,6 +120285,84 @@
    "lat": 51.08482,
    "lng": -115.28358,
    "addedOn": "2026-12-01",
+   "usedOn": []
+  },
+  {
+   "id": "105849710",
+   "photoUrl": "https://www.mountainproject.com/photo/105849710/mexican-hat-at-night",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/105849710_medium_1557863217.jpg?cache=1773712004",
+   "title": "Mexican Hat at night",
+   "breadcrumb": "Utah > Southeast Utah > San Juan County > Valley of the Gods > Mexican Hat",
+   "coordArea": "Mexican Hat",
+   "approx": false,
+   "lat": 37.17362,
+   "lng": -109.84891,
+   "addedOn": "2026-12-02",
+   "usedOn": []
+  },
+  {
+   "id": "106678506",
+   "photoUrl": "https://www.mountainproject.com/photo/106678506/below-loose-lady-10a",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106678506_medium_1494131389.jpg?cache=1790694176",
+   "title": "Below Loose Lady (10a).",
+   "breadcrumb": "California > Joshua Tree NP > Hidden Valley Area > Real Hidden Valley > Real Hidden Valley Vicinity > Houser Buttress Area",
+   "coordArea": "Houser Buttress Area",
+   "approx": false,
+   "lat": 34.0103,
+   "lng": -116.1711,
+   "addedOn": "2026-12-02",
+   "usedOn": []
+  },
+  {
+   "id": "113681397",
+   "photoUrl": "https://www.mountainproject.com/photo/113681397/httpwww360climbingcomchurchchurchhtml",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/113681397_medium_1507475441.jpg?cache=1791936297",
+   "title": "http://www.360climbing.com/church/church.html",
+   "breadcrumb": "California > Yosemite NP > Yosemite Valley > Valley N Side > G. Church Bowl > Bishops Terrace ( 5.8 5b 16 VI- 15 HVS 4c )",
+   "coordArea": "G. Church Bowl",
+   "approx": false,
+   "lat": 37.74908,
+   "lng": -119.58015,
+   "addedOn": "2026-12-02",
+   "usedOn": []
+  },
+  {
+   "id": "114299613",
+   "photoUrl": "https://www.mountainproject.com/photo/114299613/skiing-mt-toms-elderberry-canyon",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/114299613_medium_1524694805.jpg?cache=1776618493",
+   "title": "Skiing Mt. Tom's Elderberry Canyon",
+   "breadcrumb": "California > High Sierra > 07 Humphreys Basin Pine Creek Granite Park > Mt Tom > Elderberry Canyon ( 3rd 1- 1 I 1 M 1a Mod. Snow)",
+   "coordArea": "Mt Tom",
+   "approx": false,
+   "lat": 37.33904,
+   "lng": -118.65687,
+   "addedOn": "2026-12-02",
+   "usedOn": []
+  },
+  {
+   "id": "114560208",
+   "photoUrl": "https://www.mountainproject.com/photo/114560208/pre-dawn-glow-on-the-approach-to-the-backbone-arete-in-august-2004-very-warm-nig",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/114560208_medium_1530899397.jpg?cache=1794605761",
+   "title": "Pre-dawn glow on the approach to the Backbone Arete in August 2004. Very warm night. High 90s down in town.",
+   "breadcrumb": "Washington > Central East Cascades Wenatchee Leavenworth > Stuart Enchantments > Dragontail Peak > Backbone Ridge ( 5.9 5c 17 VI 17 HVS 5a )",
+   "coordArea": "Dragontail Peak",
+   "approx": false,
+   "lat": 47.4789,
+   "lng": -120.83318,
+   "addedOn": "2026-12-02",
+   "usedOn": []
+  },
+  {
+   "id": "124025950",
+   "photoUrl": "https://www.mountainproject.com/photo/124025950/jonah-coming-up-the-arete-on-spatial-thinking",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/124025950_medium_1681574177.jpg?cache=1786088013",
+   "title": "Jonah coming up the arete on Spatial Thinking",
+   "breadcrumb": "California > San Diego County > N San Diego County > Mt Woodson > Fry Koegel Trail > Brain Stem Rock > Spatial Thinking ( 5.9 5c 17 VI 17 HVS 5a )",
+   "coordArea": "Brain Stem Rock",
+   "approx": false,
+   "lat": 33.01251,
+   "lng": -116.97583,
+   "addedOn": "2026-12-02",
    "usedOn": []
   }
  ],
