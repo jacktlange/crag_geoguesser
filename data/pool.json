@@ -25650,6 +25650,31 @@
    "lat": 38.6484,
    "lng": -120.70573,
    "name": null
+  },
+  "https://www.mountainproject.com/area/105708966/washington": {
+   "lat": 47.39828,
+   "lng": -120.76195,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/106755848/the-main-wall": {
+   "lat": 44.0358,
+   "lng": -71.3996,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/116147434/main-wall": {
+   "lat": 44.05384,
+   "lng": -103.36295,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/119086022/macv-wall": {
+   "lat": 39.02406,
+   "lng": -105.30527,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/126646614/ghost-dreamer-boulder": {
+   "lat": 38.79154,
+   "lng": -120.2468,
+   "name": null
   }
  },
  "rejected": {
@@ -36602,7 +36627,9 @@
    "lat": 45.10271,
    "lng": -109.21975,
    "addedOn": "2026-11-03",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-04"
+   ]
   },
   {
    "id": "125576612",
@@ -41700,7 +41727,9 @@
    "lat": 37.03495,
    "lng": -112.01904,
    "addedOn": "2026-11-05",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-04"
+   ]
   },
   {
    "id": "122264142",
@@ -71482,7 +71511,9 @@
    "lat": 40.95902,
    "lng": -75.12652,
    "addedOn": "2026-11-14",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-04"
+   ]
   },
   {
    "id": "111260240",
@@ -89177,7 +89208,7 @@
   {
    "id": "204263701",
    "photoUrl": "https://www.mountainproject.com/photo/204263701/e-face-downclimb-on-the-left-road-to-kalos-on-the-right",
-   "imageUrl": "https://mountainproject.com/assets/photos/climb/204263701_medium_1795200731.jpg?cache=1795200734",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/204263701_medium_1795200731.jpg?cache=1795639475",
    "title": "E Face (downclimb) on the left, Road to Kalos on the right",
    "breadcrumb": "Tennessee > Waldens Ridge Park > Main Area Big Tall Wide Boulder Btw",
    "coordArea": "Main Area Big Tall Wide Boulder Btw",
@@ -89185,7 +89216,9 @@
    "lat": 35.14229,
    "lng": -85.31347,
    "addedOn": "2026-11-20",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-04"
+   ]
   },
   {
    "id": "203157465",
@@ -117937,7 +117970,9 @@
    "lat": 39.11181,
    "lng": -110.6764,
    "addedOn": "2026-11-30",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-04"
+   ]
   },
   {
    "id": "109311913",
@@ -123851,6 +123886,110 @@
    "approx": false,
    "lat": 38.6484,
    "lng": -120.70573,
+   "addedOn": "2026-12-04",
+   "usedOn": []
+  },
+  {
+   "id": "106094249",
+   "photoUrl": "https://www.mountainproject.com/photo/106094249/mt-baker-1976-photo-by-blitzo",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106094249_medium_1558647135.jpg?cache=1780450503",
+   "title": "Mt. Baker 1976. <br> Photo by Blitzo.",
+   "breadcrumb": "Washington",
+   "coordArea": "Washington",
+   "approx": false,
+   "lat": 47.39828,
+   "lng": -120.76195,
+   "addedOn": "2026-12-04",
+   "usedOn": []
+  },
+  {
+   "id": "108495964",
+   "photoUrl": "https://www.mountainproject.com/photo/108495964/holly-dancing-with-shadow-as-the-sunsets-on-eureka",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/108495964_medium_1494286469.jpg?cache=1710876437",
+   "title": "Holly dancing with shadow as the sunsets on Eureka",
+   "breadcrumb": "Kentucky > Red River Gorge > Natural Bridge Region > Global Village > Eureka ( 5.6 4c 14 V 12 S 4b )",
+   "coordArea": "Global Village",
+   "approx": false,
+   "lat": 37.75161,
+   "lng": -83.65731,
+   "addedOn": "2026-12-04",
+   "usedOn": []
+  },
+  {
+   "id": "108830671",
+   "photoUrl": "https://www.mountainproject.com/photo/108830671/ime-climbing-school-1980s-l-to-r-jerry-handren-mark-chauvin-doug-madaraalison-os",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/108830671_medium_1494297362.jpg?cache=1781262398",
+   "title": "IME climbing school  1980's. L to R Jerry Handren, Mark Chauvin, Doug Madara,Alison Osius, Paul Ross",
+   "breadcrumb": "New Hampshire > Cathedral Ledge",
+   "coordArea": "Cathedral Ledge",
+   "approx": false,
+   "lat": 44.064,
+   "lng": -71.1663,
+   "addedOn": "2026-12-04",
+   "usedOn": []
+  },
+  {
+   "id": "115410845",
+   "photoUrl": "https://www.mountainproject.com/photo/115410845/second-pitch-at-sunrise",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/115410845_medium_1539287025.jpg?cache=1720209332",
+   "title": "second pitch at sunrise",
+   "breadcrumb": "New Hampshire > Wm Kancamagus Central > Greens Cliff > Main Wall > Cracks to El Dorado ( 5.11+ 7a 24 VIII 24 E4 6a )",
+   "coordArea": "Main Wall",
+   "approx": false,
+   "lat": 44.0358,
+   "lng": -71.3996,
+   "addedOn": "2026-12-04",
+   "usedOn": []
+  },
+  {
+   "id": "117051320",
+   "photoUrl": "https://www.mountainproject.com/photo/117051320/a-adaptation-511-b-france-by-chance-510-c-seams-to-go-510-d-two-bits-59-e-garden",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/117051320_medium_1559328823_topo.jpg?cache=1775176528",
+   "title": "A: Adaptation 5.11- <br> B: France By Chance 5.10- <br> C: Seams to Go 5.10- <br> D: Two Bits 5.9 <br> E: Garden Party 5.8 <br> F: Killer Wasps From Hell 5.10- <br> G: Lost Directions 5.11- <br> H: Paperboy Centerfold 5.8 <br> I: Blockhead 5.10- <br> J: One Finger Solution 5.11- <br> K: Wango T",
+   "breadcrumb": "S Dakota > Rapid City Area > Falling Rock > N Canyon Wall > Main Wall",
+   "coordArea": "Main Wall",
+   "approx": false,
+   "lat": 44.05384,
+   "lng": -103.36295,
+   "addedOn": "2026-12-04",
+   "usedOn": []
+  },
+  {
+   "id": "119089768",
+   "photoUrl": "https://www.mountainproject.com/photo/119089768/macv-wall",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/119089768_medium_1592854588.jpg?cache=1722470096",
+   "title": "MACV Wall.",
+   "breadcrumb": "Colorado > S Platte > Crystal Fortress > MACV Wall",
+   "coordArea": "MACV Wall",
+   "approx": false,
+   "lat": 39.02406,
+   "lng": -105.30527,
+   "addedOn": "2026-12-04",
+   "usedOn": []
+  },
+  {
+   "id": "121836076",
+   "photoUrl": "https://www.mountainproject.com/photo/121836076/zhu-getting-hassled-by-a-local",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/121836076_medium_1641357773.jpg?cache=1778692766",
+   "title": "Zhu getting hassled by a local",
+   "breadcrumb": "California > Northwest California > Promontory > Puff Boulder > Slow Spring ( 5.10b 6a+ 19 VII- 19 E2 5b )",
+   "coordArea": "Puff Boulder",
+   "approx": false,
+   "lat": 41.60645,
+   "lng": -124.10501,
+   "addedOn": "2026-12-04",
+   "usedOn": []
+  },
+  {
+   "id": "201217053",
+   "photoUrl": "https://www.mountainproject.com/photo/201217053/gearing-up-for-the-crux-under-the-setting-summer-sun",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/201217053_medium_1750831721.jpg?cache=1785993200",
+   "title": "gearing up for the crux under the setting summer sun",
+   "breadcrumb": "California > Lake Tahoe > Highway 50 Corridor > Phantom Spires > Phantom Spires Bouldering > Ghosts > Ghost Dreamer Boulder > Crown Jewel ( V10 7C+ R)",
+   "coordArea": "Ghost Dreamer Boulder",
+   "approx": false,
+   "lat": 38.79154,
+   "lng": -120.2468,
    "addedOn": "2026-12-04",
    "usedOn": []
   }
