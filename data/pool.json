@@ -25330,6 +25330,16 @@
    "lat": 32.82665,
    "lng": -117.05071,
    "name": null
+  },
+  "https://www.mountainproject.com/area/107025415/crooked-dick-spire-aka-the-finger": {
+   "lat": 34.66426,
+   "lng": -116.97899,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/105928468/east-temple": {
+   "lat": 37.22075,
+   "lng": -112.94917,
+   "name": null
   }
  },
  "rejected": {
@@ -25832,7 +25842,8 @@
   "121906120": "filtered: ice, mixed, or snow route (grade or area)",
   "107871234": "filtered: looks like a map, topo, or drawing (caption)",
   "108791980": "filtered: ice or snow (caption)",
-  "204339946": "filtered: ice, mixed, or snow route (grade or area)"
+  "204339946": "filtered: ice, mixed, or snow route (grade or area)",
+  "109146749": "filtered: looks like a map, topo, or drawing (caption)"
  },
  "photos": [
   {
@@ -122066,6 +122077,84 @@
    "approx": false,
    "lat": 32.82665,
    "lng": -117.05071,
+   "addedOn": "2026-12-03",
+   "usedOn": []
+  },
+  {
+   "id": "108585671",
+   "photoUrl": "https://www.mountainproject.com/photo/108585671/with-some-trepidation-i-submit-a-couple-photos-here-from-me-and-larry-scritchfie",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/108585671_medium_1494289679.jpg?cache=1715214498",
+   "title": "With some trepidation I submit a couple photos here from me and Larry Scritchfield's January ascent of The Labarinth. We got off route at one point, and thus this may not even be a part of the original route, but this does give on some idea of what its like inside the dome. This is a great adventure. BTW, someone commented that this route is the easiest way to the summit. I have not done Cadaver, but I will say that there is  a lot of route finding and fair bit of commitment with this line. Also, retreating would be a nightmare with lots of options to get your rope stuck, and the crux is old. old school F9. But its worth it. Oh, photo credit to Larry Scritchfield",
+   "breadcrumb": "Arizona > Southern Arizona > Cochise Stronghold > E Stronghold > Rockfellow Group > Rockfellow Dome > Labyrinth ( 5.10a 6a 18 VI+ 18 E1 5a R)",
+   "coordArea": "Rockfellow Dome",
+   "approx": false,
+   "lat": 31.92692,
+   "lng": -109.97782,
+   "addedOn": "2026-12-03",
+   "usedOn": []
+  },
+  {
+   "id": "111218604",
+   "photoUrl": "https://www.mountainproject.com/photo/111218604/alex-on-dont-mess-w-texas",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/111218604_medium_1494343298.jpg?cache=1782154301",
+   "title": "Alex, on Don't mess w Texas",
+   "breadcrumb": "Utah > Central Utah > Maple Canyon > Right Fork > Pipe Dream > Don't Mess With Texas ( 5.13c 8a+ 30 X- 31 E7 7a )",
+   "coordArea": "Pipe Dream",
+   "approx": false,
+   "lat": 39.56569,
+   "lng": -111.69639,
+   "addedOn": "2026-12-03",
+   "usedOn": []
+  },
+  {
+   "id": "112934743",
+   "photoUrl": "https://www.mountainproject.com/photo/112934743/standing-up-top",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/112934743_medium_1495558568.jpg?cache=1686757046",
+   "title": "standing up top",
+   "breadcrumb": "California > High Desert > Barstow Area > New Jack City > Box Canyon East > Crooked Dick Spire Aka The Finger > Crooked Dick Spire ( 5.9 5c 17 VI 17 HVS 5a )",
+   "coordArea": "Crooked Dick Spire Aka The Finger",
+   "approx": false,
+   "lat": 34.66426,
+   "lng": -116.97899,
+   "addedOn": "2026-12-03",
+   "usedOn": []
+  },
+  {
+   "id": "113626605",
+   "photoUrl": "https://www.mountainproject.com/photo/113626605/photo-cred-rj-klingelhoffer",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/113626605_medium_1506303740.jpg?cache=1740510599",
+   "title": "Photo cred: RJ Klingelhoffer",
+   "breadcrumb": "Oregon > Central Oregon > Smith Rock > (k) The Dihedrals > Latest Rage ( 5.12b 7b 26 VIII+ 26 E5 6b )",
+   "coordArea": "(k) The Dihedrals",
+   "approx": false,
+   "lat": 44.3665,
+   "lng": -121.14564,
+   "addedOn": "2026-12-03",
+   "usedOn": []
+  },
+  {
+   "id": "113886046",
+   "photoUrl": "https://www.mountainproject.com/photo/113886046/east-temple-route",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/113886046_medium_1511995869_topo.jpg?cache=1756327951",
+   "title": "East Temple Route",
+   "breadcrumb": "Utah > Southwest Utah > Zion NP > E Temple > Casual Route ( 5.7 5a 15 V+ 13 MVS 4b PG13)",
+   "coordArea": "E Temple",
+   "approx": false,
+   "lat": 37.22075,
+   "lng": -112.94917,
+   "addedOn": "2026-12-03",
+   "usedOn": []
+  },
+  {
+   "id": "115134648",
+   "photoUrl": "https://www.mountainproject.com/photo/115134648/infinite-jest-photo-by-robert-otto",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/115134648_medium_1535342017.jpg?cache=1774028854",
+   "title": "Infinite Jest.  Photo by Robert Otto.",
+   "breadcrumb": "Utah > Central Utah > Maple Canyon > Right Fork > Pipe Dream > Infinite Jest ( 5.14c 8c+ 34 XI- 35 E9 7b )",
+   "coordArea": "Pipe Dream",
+   "approx": false,
+   "lat": 39.56569,
+   "lng": -111.69639,
    "addedOn": "2026-12-03",
    "usedOn": []
   }
