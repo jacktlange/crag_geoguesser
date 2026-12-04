@@ -26000,6 +26000,16 @@
    "lat": 40.00425,
    "lng": -105.39831,
    "name": null
+  },
+  "https://www.mountainproject.com/area/105835696/cathedral-peak": {
+   "lat": 37.84782,
+   "lng": -119.40554,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/106878180/the-sanctuary": {
+   "lat": 39.70784,
+   "lng": -107.69329,
+   "name": null
   }
  },
  "rejected": {
@@ -125620,6 +125630,84 @@
    "approx": false,
    "lat": 33.27587,
    "lng": -111.02832,
+   "addedOn": "2026-12-04",
+   "usedOn": []
+  },
+  {
+   "id": "106265353",
+   "photoUrl": "https://www.mountainproject.com/photo/106265353/big-green-0908",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106265353_medium_1494092610.jpg?cache=1791556076",
+   "title": "Big Green 09/08",
+   "breadcrumb": "N Carolina",
+   "coordArea": "N Carolina",
+   "approx": false,
+   "lat": 35.60366,
+   "lng": -79.2773,
+   "addedOn": "2026-12-04",
+   "usedOn": []
+  },
+  {
+   "id": "106603115",
+   "photoUrl": "https://www.mountainproject.com/photo/106603115/a-little-blurry-there-were-2-of-them-and-they-didnt-hold-still-for-long-november",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106603115_medium_1494124343.jpg?cache=1785770058",
+   "title": "A little blurry, there were 2 of them and they didn't hold still for long.  November 09, near Brainerd, MN.",
+   "breadcrumb": "Minnesota",
+   "coordArea": "Minnesota",
+   "approx": false,
+   "lat": 45.88999,
+   "lng": -94.57029,
+   "addedOn": "2026-12-04",
+   "usedOn": []
+  },
+  {
+   "id": "107928987",
+   "photoUrl": "https://www.mountainproject.com/photo/107928987/cathedral-peak",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107928987_medium_1494251309.jpg?cache=1714743671",
+   "title": "cathedral peak",
+   "breadcrumb": "California > Yosemite NP > Tuolumne Meadows > Cathedral Range > Cathedral Peak",
+   "coordArea": "Cathedral Peak",
+   "approx": false,
+   "lat": 37.84782,
+   "lng": -119.40554,
+   "addedOn": "2026-12-04",
+   "usedOn": []
+  },
+  {
+   "id": "108385581",
+   "photoUrl": "https://www.mountainproject.com/photo/108385581/lower-roof-moves",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/108385581_medium_1494280121.jpg?cache=1719952226",
+   "title": "Lower roof moves.",
+   "breadcrumb": "Colorado > Rifle > Rifle Mtn Park > Sanctuary > Genesis ( 5.12a 7a+ 25 VIII+ 25 E5 6a )",
+   "coordArea": "Sanctuary",
+   "approx": false,
+   "lat": 39.70784,
+   "lng": -107.69329,
+   "addedOn": "2026-12-04",
+   "usedOn": []
+  },
+  {
+   "id": "108424506",
+   "photoUrl": "https://www.mountainproject.com/photo/108424506/south-boulder-creek-on-a-fine-fall-day",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/108424506_medium_1494282436.jpg?cache=1792077688",
+   "title": "South Boulder Creek on a fine fall day.",
+   "breadcrumb": "Colorado > Boulder > Eldorado Canyon SP",
+   "coordArea": "Eldorado Canyon SP",
+   "approx": false,
+   "lat": 39.9318,
+   "lng": -105.28121,
+   "addedOn": "2026-12-04",
+   "usedOn": []
+  },
+  {
+   "id": "113605685",
+   "photoUrl": "https://www.mountainproject.com/photo/113605685/pat-placing-that-tricky-gear-in-the-beginning",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/113605685_medium_1505842596.jpg?cache=1774787051",
+   "title": "Pat placing that tricky gear in the beginning",
+   "breadcrumb": "California > Yosemite NP > Yosemite Valley > Lower Merced River Canyon > Aj. Cookie Area > Cookie Cliff > Crack-a-Go-Go ( 5.11c 6c+ 24 VIII- 24 E4 6a PG13)",
+   "coordArea": "Cookie Cliff",
+   "approx": false,
+   "lat": 37.71772,
+   "lng": -119.71881,
    "addedOn": "2026-12-04",
    "usedOn": []
   }
