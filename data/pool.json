@@ -25630,6 +25630,26 @@
    "lat": 39.63555,
    "lng": -105.70926,
    "name": null
+  },
+  "https://www.mountainproject.com/area/106137253/ecuador": {
+   "lat": -1.6697,
+   "lng": -78.31049,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/105739780/hellgate-cliffs": {
+   "lat": 40.59022,
+   "lng": -111.64673,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/106126150/the-for-real-canyon": {
+   "lat": 39.19908,
+   "lng": -105.22081,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/106313717/gutenberger-wall": {
+   "lat": 38.6484,
+   "lng": -120.70573,
+   "name": null
   }
  },
  "rejected": {
@@ -123753,6 +123773,84 @@
    "approx": false,
    "lat": 34.07931,
    "lng": -118.65874,
+   "addedOn": "2026-12-04",
+   "usedOn": []
+  },
+  {
+   "id": "106137909",
+   "photoUrl": "https://www.mountainproject.com/photo/106137909/cotopaxi-ecuador",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106137909_medium_1558653470.jpg?cache=1701315276",
+   "title": "Cotopaxi, Ecuador",
+   "breadcrumb": "International > S America > Ecuador",
+   "coordArea": "Ecuador",
+   "approx": false,
+   "lat": -1.6697,
+   "lng": -78.31049,
+   "addedOn": "2026-12-04",
+   "usedOn": []
+  },
+  {
+   "id": "106310162",
+   "photoUrl": "https://www.mountainproject.com/photo/106310162/goats-at-hellgate-wear-helmets",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106310162_medium_1494096485.jpg?cache=1788465080",
+   "title": "Goats at Hellgate WEAR Helmets",
+   "breadcrumb": "Utah > Wasatch Range > Central Wasatch > Little Cottonwood Canyon > Hellgate Cliffs",
+   "coordArea": "Hellgate Cliffs",
+   "approx": false,
+   "lat": 40.59022,
+   "lng": -111.64673,
+   "addedOn": "2026-12-04",
+   "usedOn": []
+  },
+  {
+   "id": "106628040",
+   "photoUrl": "https://www.mountainproject.com/photo/106628040/the-towers-photo-carol-crockett",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106628040_medium_1494126795.jpg?cache=1785543398",
+   "title": "The Towers .Photo Carol Crockett",
+   "breadcrumb": "Utah > Southeast Utah > Grand County > Fisher Towers",
+   "coordArea": "Fisher Towers",
+   "approx": false,
+   "lat": 38.724,
+   "lng": -109.3083,
+   "addedOn": "2026-12-04",
+   "usedOn": []
+  },
+  {
+   "id": "106846479",
+   "photoUrl": "https://www.mountainproject.com/photo/106846479/typical-platte",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106846479_medium_1494145242.jpg?cache=1787094825",
+   "title": "Typical Platte.",
+   "breadcrumb": "Colorado > S Platte",
+   "coordArea": "S Platte",
+   "approx": false,
+   "lat": 39.4171,
+   "lng": -105.469,
+   "addedOn": "2026-12-04",
+   "usedOn": []
+  },
+  {
+   "id": "107083781",
+   "photoUrl": "https://www.mountainproject.com/photo/107083781/exiting-the-canyon-at-dusk",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107083781_medium_1494164640.jpg?cache=1748022867",
+   "title": "Exiting the canyon at dusk.",
+   "breadcrumb": "Colorado > S Platte > W Creek > Thunder Ridge > For Real Canyon",
+   "coordArea": "For Real Canyon",
+   "approx": false,
+   "lat": 39.19908,
+   "lng": -105.22081,
+   "addedOn": "2026-12-04",
+   "usedOn": []
+  },
+  {
+   "id": "108332827",
+   "photoUrl": "https://www.mountainproject.com/photo/108332827/iraqi-wall-left-iraqi-dihedral-center-and-lower-gutenberger-wall-right-click-for",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/108332827_medium_1494276704.jpg?cache=1766050361",
+   "title": "Iraqi Wall (Left), Iraqi Dihedral (Center), and Lower Gutenberger Wall (Right). Click for high res version. <br>  <br> (1) Scud Buster (5.10c), <br> (2) Sadam. Me? (5.10), <br> (3) Tanks for the Memories (5.10c), <br> (4) Got Gas? (5.9+), <br> (5) Long Dong Arch (5.6), <br> (6) Iraqi Dihedral (5.10+), <br> (7) Dihedral Bypass (5.9), <br> (8) Iraqi Arete (5.10+), <br> (9) Shorty (5.9), <br> (10) The Easy Way Up (5.7), <br> (11) Trout Fishing in America (5.11-)",
+   "breadcrumb": "California > Lake Tahoe > Highway 50 Corridor > Placerville > Cosumnes River Gorge > Gutenberger Wall",
+   "coordArea": "Gutenberger Wall",
+   "approx": false,
+   "lat": 38.6484,
+   "lng": -120.70573,
    "addedOn": "2026-12-04",
    "usedOn": []
   }
