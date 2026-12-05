@@ -26605,6 +26605,21 @@
    "lat": 40.4919,
    "lng": -112.58458,
    "name": null
+  },
+  "https://www.mountainproject.com/area/106113246/michigan": {
+   "lat": 45.84614,
+   "lng": -84.73575,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/107982522/pagoda-rock": {
+   "lat": 37.88044,
+   "lng": -121.98579,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/107001544/sarkit": {
+   "lat": 36.87892,
+   "lng": 30.48197,
+   "name": null
   }
  },
  "rejected": {
@@ -129124,6 +129139,84 @@
    "approx": false,
    "lat": 40.4919,
    "lng": -112.58458,
+   "addedOn": "2026-12-05",
+   "usedOn": []
+  },
+  {
+   "id": "106234235",
+   "photoUrl": "https://www.mountainproject.com/photo/106234235/climbing-the-pinnacle-presque-isle-marquette",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106234235_medium_1494090276.jpg?cache=1785276876",
+   "title": "Climbing The Pinnacle. Presque Isle, Marquette",
+   "breadcrumb": "Michigan",
+   "coordArea": "Michigan",
+   "approx": false,
+   "lat": 45.84614,
+   "lng": -84.73575,
+   "addedOn": "2026-12-05",
+   "usedOn": []
+  },
+  {
+   "id": "106662696",
+   "photoUrl": "https://www.mountainproject.com/photo/106662696/al-rubin-and-i-atop-p1-pretty-scairey-i-still-had-hair-al-looks-about-the-same-a",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106662696_medium_1494129905.jpg?cache=1755934890",
+   "title": "Al Rubin and I atop P1. Pretty scairey, I still had hair. Al looks about the same around 1981 or 82",
+   "breadcrumb": "New Hampshire > WM: Crawford Notch > Mt Willard > 03. Main Slab > Across the Universe ( 5.10a 6a 18 VI+ 18 E1 5a PG13)",
+   "coordArea": "03. Main Slab",
+   "approx": false,
+   "lat": 44.2027,
+   "lng": -71.40884,
+   "addedOn": "2026-12-05",
+   "usedOn": []
+  },
+  {
+   "id": "107160983",
+   "photoUrl": "https://www.mountainproject.com/photo/107160983/eldo-is-the-best",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107160983_medium_1494170300.jpg?cache=1772638438",
+   "title": "Eldo is the best.",
+   "breadcrumb": "Colorado > Boulder > Eldorado Canyon SP",
+   "coordArea": "Eldorado Canyon SP",
+   "approx": false,
+   "lat": 39.9318,
+   "lng": -105.28121,
+   "addedOn": "2026-12-05",
+   "usedOn": []
+  },
+  {
+   "id": "110498671",
+   "photoUrl": "https://www.mountainproject.com/photo/110498671/derek-on-pitch-4-on-the-fa-photo-by-matt-van-biene",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/110498671_medium_1494352112.jpg?cache=1789677610",
+   "title": "Derek on pitch 4, on the FA. Photo by Matt Van Biene.",
+   "breadcrumb": "Washington > Central West Cascades Seattle > Skykomish Valley > Index > Lookout Point Area > Duck Wall > Duck Main Wall > Little Fire ( 5.10d 6b+ 21 VII+ 21 E3 5b )",
+   "coordArea": "Duck Main Wall",
+   "approx": false,
+   "lat": 47.8247,
+   "lng": -121.56069,
+   "addedOn": "2026-12-05",
+   "usedOn": []
+  },
+  {
+   "id": "111339601",
+   "photoUrl": "https://www.mountainproject.com/photo/111339601/pagoda-rock-and-rock-of-ages",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/111339601_medium_1494348428.jpg?cache=1788460031",
+   "title": "Pagoda Rock and Rock of Ages",
+   "breadcrumb": "California > San Francisco Bay Area > E Bay Area > Mt Diablo SP > Pine Canyon > Pagoda Rock",
+   "coordArea": "Pagoda Rock",
+   "approx": false,
+   "lat": 37.88044,
+   "lng": -121.98579,
+   "addedOn": "2026-12-05",
+   "usedOn": []
+  },
+  {
+   "id": "112516719",
+   "photoUrl": "https://www.mountainproject.com/photo/112516719/nasim-working-the-upper-moves-photo-ben-crawford",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/112516719_medium_1494309973.jpg?cache=1782319792",
+   "title": "Nasim working the upper moves. Photo: Ben Crawford",
+   "breadcrumb": "International > Asia > Turkey > Antalya Geyikbayiri > Sarkit > Over the Top ( 5.13d 8b 31 X 32 E8 7a )",
+   "coordArea": "Sarkit",
+   "approx": false,
+   "lat": 36.87892,
+   "lng": 30.48197,
    "addedOn": "2026-12-05",
    "usedOn": []
   }
