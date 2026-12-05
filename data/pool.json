@@ -26010,6 +26010,11 @@
    "lat": 39.70784,
    "lng": -107.69329,
    "name": null
+  },
+  "https://www.mountainproject.com/area/105739331/castle-rocks": {
+   "lat": 42.13537,
+   "lng": -113.67,
+   "name": null
   }
  },
  "rejected": {
@@ -26526,7 +26531,9 @@
   "111583764": "filtered: ice, mixed, or snow route (grade or area)",
   "106693094": "filtered: ice, mixed, or snow route (grade or area)",
   "200526313": "filtered: ice, mixed, or snow route (grade or area)",
-  "105942654": "filtered: ice, mixed, or snow route (grade or area)"
+  "105942654": "filtered: ice, mixed, or snow route (grade or area)",
+  "108657578": "filtered: looks like a map, topo, or drawing (caption)",
+  "121376439": "filtered: looks like a map, topo, or drawing (caption)"
  },
  "photos": [
   {
@@ -125708,6 +125715,71 @@
    "approx": false,
    "lat": 37.71772,
    "lng": -119.71881,
+   "addedOn": "2026-12-04",
+   "usedOn": []
+  },
+  {
+   "id": "107154560",
+   "photoUrl": "https://www.mountainproject.com/photo/107154560/lily-big-reach-to-the-ledge",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107154560_medium_1494169871.jpg?cache=1701316925",
+   "title": "lily, big reach to the ledge...",
+   "breadcrumb": "New Hampshire > Rumney > Waimea > Technosurfing ( 5.12b 7b 26 VIII+ 26 E5 6b )",
+   "coordArea": "Waimea",
+   "approx": false,
+   "lat": 43.80386,
+   "lng": -71.84091,
+   "addedOn": "2026-12-04",
+   "usedOn": []
+  },
+  {
+   "id": "110931202",
+   "photoUrl": "https://www.mountainproject.com/photo/110931202/comp-wall-on-a-misty-moisty-morning",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/110931202_medium_1494358712.jpg?cache=1701319022",
+   "title": "Comp Wall on a misty moisty morning.",
+   "breadcrumb": "Idaho > S Idaho > Castle Rocks",
+   "coordArea": "Castle Rocks",
+   "approx": false,
+   "lat": 42.13537,
+   "lng": -113.67,
+   "addedOn": "2026-12-04",
+   "usedOn": []
+  },
+  {
+   "id": "113090679",
+   "photoUrl": "https://www.mountainproject.com/photo/113090679/clipping-the-final-bolt-off-the-sinker-2-finger-pocket-max-owens-photo",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/113090679_medium_1496717914.jpg?cache=1791315414",
+   "title": "Clipping the final bolt off the sinker 2 finger pocket. Max Owens Photo",
+   "breadcrumb": "Wyoming > Lander Area > Wild Iris > Main Wall > F. Rode Hard Wall > Wind & Rattlesnakes ( 5.12a 7a+ 25 VIII+ 25 E5 6a )",
+   "coordArea": "F. Rode Hard Wall",
+   "approx": false,
+   "lat": 42.5845,
+   "lng": -108.73338,
+   "addedOn": "2026-12-04",
+   "usedOn": []
+  },
+  {
+   "id": "113462093",
+   "photoUrl": "https://www.mountainproject.com/photo/113462093/bertrand-cote-on-the-first-ascent-of-point-de-fuite",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/113462093_medium_1502631850.jpg?cache=1734132007",
+   "title": "Bertrand Côté on the first ascent of Point de Fuite.",
+   "breadcrumb": "International > N America > Canada > Quebec > Cantons De Lest > Mont Pinacle > l. Longues voies > Point de fuite (Orien… ( 5.7+ 5a 15 V+ 13 MVS 4b )",
+   "coordArea": "l. Longues voies",
+   "approx": false,
+   "lat": 45.02369,
+   "lng": -71.89771,
+   "addedOn": "2026-12-04",
+   "usedOn": []
+  },
+  {
+   "id": "117333605",
+   "photoUrl": "https://www.mountainproject.com/photo/117333605/mars-attacks-fin-approach-options",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/117333605_medium_1562701980_topo.jpg?cache=1760061185",
+   "title": "Mars Attacks (Fin) Approach Options",
+   "breadcrumb": "Arizona > Northern Arizona > Sedona Area > W Sedona > Dry Creek Rd Area > Fin > Mars Attacks ( 5.9 5c 17 VI 17 HVS 5a PG13)",
+   "coordArea": "Fin",
+   "approx": false,
+   "lat": 34.90455,
+   "lng": -111.80682,
    "addedOn": "2026-12-04",
    "usedOn": []
   }
