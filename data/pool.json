@@ -26295,6 +26295,21 @@
    "lat": 34.09534,
    "lng": -116.15935,
    "name": null
+  },
+  "https://www.mountainproject.com/area/105720576/echo-rock-area": {
+   "lat": 34.02283,
+   "lng": -116.15688,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/106061898/bruise-brothers-wall": {
+   "lat": 37.72444,
+   "lng": -83.62657,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/105739662/china-cave": {
+   "lat": 41.78534,
+   "lng": -111.64221,
+   "name": null
   }
  },
  "rejected": {
@@ -127368,6 +127383,84 @@
    "approx": false,
    "lat": 44.00481,
    "lng": -71.23707,
+   "addedOn": "2026-12-05",
+   "usedOn": []
+  },
+  {
+   "id": "105896322",
+   "photoUrl": "https://www.mountainproject.com/photo/105896322/butterfly-on-marigold-photo-by-blitzo",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/105896322_medium_1557938955.jpg?cache=1792629318",
+   "title": "Butterfly on Marigold. <br> Photo by Blitzo.",
+   "breadcrumb": "California > Joshua Tree NP > Central Joshua Tree > Echo Rock Area",
+   "coordArea": "Echo Rock Area",
+   "approx": false,
+   "lat": 34.02283,
+   "lng": -116.15688,
+   "addedOn": "2026-12-05",
+   "usedOn": []
+  },
+  {
+   "id": "106150133",
+   "photoUrl": "https://www.mountainproject.com/photo/106150133/sir-d-from-across-the-valley-the-classic-nw-ridge-is-the-left-skyline-uto-peak-i",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106150133_medium_1559059423.jpg?cache=1727660752",
+   "title": "Sir D from across the valley.  The classic NW ridge is the left skyline.  Uto Peak is to the left; the SW ridge of which (RH skyline of Uto) is a shorter and easier version of the NW ridge on Sir Donald.",
+   "breadcrumb": "International > N America > Canada > British Columbia > Columbia-Shushwap > Rogers Pass > Mt Sir Donald",
+   "coordArea": "Mt Sir Donald",
+   "approx": false,
+   "lat": 51.2632,
+   "lng": -117.4325,
+   "addedOn": "2026-12-05",
+   "usedOn": []
+  },
+  {
+   "id": "106598611",
+   "photoUrl": "https://www.mountainproject.com/photo/106598611/fred-beckey-at-the-start-of-the-offering",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106598611_medium_1494123793.jpg?cache=1766840142",
+   "title": "Fred Beckey at the start of The Offering.",
+   "breadcrumb": "Kentucky > Red River Gorge > Muir Valley > Bruise Brothers Wall > Offering ( 5.7 5a 15 V+ 13 MVS 4b )",
+   "coordArea": "Bruise Brothers Wall",
+   "approx": false,
+   "lat": 37.72444,
+   "lng": -83.62657,
+   "addedOn": "2026-12-05",
+   "usedOn": []
+  },
+  {
+   "id": "108716123",
+   "photoUrl": "https://www.mountainproject.com/photo/108716123/tracy-dorton-pitch-24-second-pendulum-a2-photo-mike-fogarty-1984",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/108716123_medium_1494294028.jpg?cache=1756406907",
+   "title": "Tracy Dorton pitch 24 second pendulum A2 <br> Photo: Mike Fogarty 1984",
+   "breadcrumb": "California > Yosemite NP > Yosemite Valley > Valley N Side > B. El Capitan > 2. Southwest Face > Magic Mushroom ( 5.14a 8b+ 32 X+ 32 E8 7a A3)",
+   "coordArea": "2. Southwest Face",
+   "approx": false,
+   "lat": 37.73051,
+   "lng": -119.63828,
+   "addedOn": "2026-12-05",
+   "usedOn": []
+  },
+  {
+   "id": "111943671",
+   "photoUrl": "https://www.mountainproject.com/photo/111943671/there-be-knee-bar",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/111943671_medium_1494312744.jpg?cache=1724694156",
+   "title": "There be knee bar",
+   "breadcrumb": "Utah > Wasatch Range > Northern Wasatch > Cache Valley > Logan Canyon > China Wall > China Cave > Tweak ( 5.13d 8b 31 X 32 E8 7a )",
+   "coordArea": "China Cave",
+   "approx": false,
+   "lat": 41.78534,
+   "lng": -111.64221,
+   "addedOn": "2026-12-05",
+   "usedOn": []
+  },
+  {
+   "id": "112259140",
+   "photoUrl": "https://www.mountainproject.com/photo/112259140/sailing-superior-arete-high-above-evening-waters-of-lake-superior-photo-ellen-br",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/112259140_medium_1494328920.jpg?cache=1778016739",
+   "title": "Sailing Superior Arete high above evening waters of Lake Superior. Photo: Ellen Brodrick.",
+   "breadcrumb": "Minnesota > N Shore Rock > Tettegouche Sp North Shore > Palisade Head > Superior Arete ( 5.12b/c 7b+ 27 IX- 27 E6 6b R)",
+   "coordArea": "Palisade Head",
+   "approx": false,
+   "lat": 47.32016,
+   "lng": -91.21086,
    "addedOn": "2026-12-05",
    "usedOn": []
   }
