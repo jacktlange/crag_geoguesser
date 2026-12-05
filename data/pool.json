@@ -26310,6 +26310,11 @@
    "lat": 41.78534,
    "lng": -111.64221,
    "name": null
+  },
+  "https://www.mountainproject.com/area/105802036/grand-junction-area": {
+   "lat": 39.0805,
+   "lng": -108.522,
+   "name": null
   }
  },
  "rejected": {
@@ -26836,7 +26841,8 @@
   "118314386": "filtered: ice, mixed, or snow route (grade or area)",
   "123816108": "filtered: ice, mixed, or snow route (grade or area)",
   "109488178": "filtered: ice, mixed, or snow route (grade or area)",
-  "204344940": "filtered: ice, mixed, or snow route (grade or area)"
+  "204344940": "filtered: ice, mixed, or snow route (grade or area)",
+  "107505679": "filtered: looks like a map, topo, or drawing (caption)"
  },
  "photos": [
   {
@@ -44848,7 +44854,9 @@
    "lat": 29.09144,
    "lng": -82.10842,
    "addedOn": "2026-11-06",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-05"
+   ]
   },
   {
    "id": "202496129",
@@ -50328,7 +50336,9 @@
    "lat": 48.45247,
    "lng": -122.63019,
    "addedOn": "2026-11-07",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-05"
+   ]
   },
   {
    "id": "119101460",
@@ -86794,7 +86804,9 @@
    "lat": 34.01524,
    "lng": -116.16327,
    "addedOn": "2026-11-19",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-05"
+   ]
   },
   {
    "id": "106466133",
@@ -108322,7 +108334,9 @@
    "lat": 42.31852,
    "lng": -71.08994,
    "addedOn": "2026-11-26",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-05"
+   ]
   },
   {
    "id": "118997920",
@@ -109609,7 +109623,9 @@
    "lat": 39.76818,
    "lng": -75.5745,
    "addedOn": "2026-11-27",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-05"
+   ]
   },
   {
    "id": "121326314",
@@ -127461,6 +127477,58 @@
    "approx": false,
    "lat": 47.32016,
    "lng": -91.21086,
+   "addedOn": "2026-12-05",
+   "usedOn": []
+  },
+  {
+   "id": "106086774",
+   "photoUrl": "https://www.mountainproject.com/photo/106086774/a-shady-look-at-lg-from-miles-away-on-the-parkway",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106086774_medium_1558645933.jpg?cache=1786055919",
+   "title": "A shady look at LG from miles away on the parkway.",
+   "breadcrumb": "N Carolina > Southern Mountains Region > Looking Glass Rock",
+   "coordArea": "Looking Glass Rock",
+   "approx": false,
+   "lat": 35.2948,
+   "lng": -82.78817,
+   "addedOn": "2026-12-05",
+   "usedOn": []
+  },
+  {
+   "id": "106133418",
+   "photoUrl": "https://www.mountainproject.com/photo/106133418/30-chance-of-rain",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106133418_medium_1558652908.jpg?cache=1755279858",
+   "title": "30% chance of rain.",
+   "breadcrumb": "N Carolina > Southern Mountains Region > Laurel Knob",
+   "coordArea": "Laurel Knob",
+   "approx": false,
+   "lat": 35.15026,
+   "lng": -83.0564,
+   "addedOn": "2026-12-05",
+   "usedOn": []
+  },
+  {
+   "id": "106949422",
+   "photoUrl": "https://www.mountainproject.com/photo/106949422/the-view",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106949422_medium_1494153528.jpg?cache=1701316614",
+   "title": "The view.",
+   "breadcrumb": "Colorado > Grand Junction Area",
+   "coordArea": "Grand Junction Area",
+   "approx": false,
+   "lat": 39.0805,
+   "lng": -108.522,
+   "addedOn": "2026-12-05",
+   "usedOn": []
+  },
+  {
+   "id": "114162803",
+   "photoUrl": "https://www.mountainproject.com/photo/114162803/bolts-to-bumpy-land",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/114162803_medium_1521133154.jpg?cache=1774058560",
+   "title": "Bolts to Bumpy Land",
+   "breadcrumb": "Utah > Southeast Utah > Grand County > Potash Rd > Wall Street > Bolts to Bumpy Land ( 5.11+ 7a 24 VIII 24 E4 6a )",
+   "coordArea": "Wall Street",
+   "approx": false,
+   "lat": 38.54668,
+   "lng": -109.59959,
    "addedOn": "2026-12-05",
    "usedOn": []
   }
