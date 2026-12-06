@@ -26890,6 +26890,26 @@
    "lat": 39.5378,
    "lng": -106.13801,
    "name": null
+  },
+  "https://www.mountainproject.com/area/106630722/lower-walts-rocks": {
+   "lat": 34.05888,
+   "lng": -116.10259,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/105744451/lime-park-aka-lime-creek": {
+   "lat": 39.40728,
+   "lng": -106.65538,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/105816083/isolation-canyon": {
+   "lat": 34.36127,
+   "lng": -111.45026,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/106035333/the-cave-boulder-aka-deer-carcass-boulder": {
+   "lat": 39.6813,
+   "lng": -105.20882,
+   "name": null
   }
  },
  "rejected": {
@@ -130870,6 +130890,84 @@
    "approx": false,
    "lat": 39.5378,
    "lng": -106.13801,
+   "addedOn": "2026-12-06",
+   "usedOn": []
+  },
+  {
+   "id": "106075147",
+   "photoUrl": "https://www.mountainproject.com/photo/106075147/the-route",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106075147_medium_1558471581.jpg?cache=1779586031",
+   "title": "the route",
+   "breadcrumb": "California > Joshua Tree NP > Queen Valley Area > Queen Mountain > Walt's Rocks > Lower Walt's Rocks > Perfect Fingers ( 5.10- 6a 18 VI+ 18 E1 5a )",
+   "coordArea": "Lower Walt's Rocks",
+   "approx": false,
+   "lat": 34.05888,
+   "lng": -116.10259,
+   "addedOn": "2026-12-06",
+   "usedOn": []
+  },
+  {
+   "id": "106204764",
+   "photoUrl": "https://www.mountainproject.com/photo/106204764/nearing-the-south-summit-on-the-mathes-crest-traverse",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106204764_medium_1494087882.jpg?cache=1760994355",
+   "title": "Nearing the South summit on the Mathes Crest traverse",
+   "breadcrumb": "California > Yosemite NP > Tuolumne Meadows > Cathedral Range > Matthes Crest > Matthes Crest Travers… ( 5.7 5a 15 V+ 13 MVS 4b )",
+   "coordArea": "Matthes Crest",
+   "approx": false,
+   "lat": 37.8186,
+   "lng": -119.3992,
+   "addedOn": "2026-12-06",
+   "usedOn": []
+  },
+  {
+   "id": "106219732",
+   "photoUrl": "https://www.mountainproject.com/photo/106219732/looking-up-canyon-from-the-rim-camping-areas-are-on-either-side-of-the-creek-not",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106219732_medium_1494089210.jpg?cache=1744382022",
+   "title": "Looking up canyon from the rim.  Camping areas are on either side of the creek - note the roads leading down the canyon.",
+   "breadcrumb": "Colorado > Eaglevailminturnred Cliff > Lime Park Aka Lime Creek",
+   "coordArea": "Lime Park Aka Lime Creek",
+   "approx": false,
+   "lat": 39.40728,
+   "lng": -106.65538,
+   "addedOn": "2026-12-06",
+   "usedOn": []
+  },
+  {
+   "id": "112918162",
+   "photoUrl": "https://www.mountainproject.com/photo/112918162/looking-north-from-isolation-canyons-main-wall-to-pine-az",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/112918162_medium_1495136353.jpg?cache=1749248384",
+   "title": "Looking north from Isolation Canyon's Main Wall to Pine, AZ.",
+   "breadcrumb": "Arizona > Central Arizona > Isolation Canyon",
+   "coordArea": "Isolation Canyon",
+   "approx": false,
+   "lat": 34.36127,
+   "lng": -111.45026,
+   "addedOn": "2026-12-06",
+   "usedOn": []
+  },
+  {
+   "id": "113695465",
+   "photoUrl": "https://www.mountainproject.com/photo/113695465/starting-up-the-final-crux-left-leaning-crack-picture-taken-from-the-parking-pul",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/113695465_medium_1507769260.jpg?cache=1774285198",
+   "title": "Starting up the final \"crux\" left leaning crack, picture taken from the parking pullout.",
+   "breadcrumb": "New York > Adirondacks > Keene Region > Pitchoff Chimney Cliff > Pete's Farewell ( 5.7 5a 15 V+ 13 MVS 4b )",
+   "coordArea": "Pitchoff Chimney Cliff",
+   "approx": false,
+   "lat": 44.23598,
+   "lng": -73.86449,
+   "addedOn": "2026-12-06",
+   "usedOn": []
+  },
+  {
+   "id": "116156172",
+   "photoUrl": "https://www.mountainproject.com/photo/116156172/moving-through-the-roof-with-a-bicycle",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/116156172_medium_1543796854.jpg?cache=1796225896",
+   "title": "Moving through the roof with a bicycle.",
+   "breadcrumb": "Colorado > Morrisonevergreenlittleton > Matthews Winters Park > Hill Side Boulders > The Cave Boulder Aka Deer Carcass Boulder > Fantasia ( V13 8B )",
+   "coordArea": "The Cave Boulder Aka Deer Carcass Boulder",
+   "approx": false,
+   "lat": 39.6813,
+   "lng": -105.20882,
    "addedOn": "2026-12-06",
    "usedOn": []
   }
