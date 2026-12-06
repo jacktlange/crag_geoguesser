@@ -27190,6 +27190,31 @@
    "lat": 42.75399,
    "lng": -122.90603,
    "name": null
+  },
+  "https://www.mountainproject.com/area/106149992/piano-rock": {
+   "lat": 34.02807,
+   "lng": -116.14776,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/105739530/beckeys-wall-area": {
+   "lat": 40.5729,
+   "lng": -111.7529,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/105744457/red-rock-canyon-open-space": {
+   "lat": 38.8536,
+   "lng": -104.8803,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/105787841/grand-canyon": {
+   "lat": 36.10733,
+   "lng": -112.11205,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/105862079/the-erratic": {
+   "lat": 42.5904,
+   "lng": -108.7396,
+   "name": null
   }
  },
  "rejected": {
@@ -27732,7 +27757,8 @@
   "111562416": "filtered: ice or snow (caption)",
   "123611855": "filtered: looks like a map, topo, or drawing (caption)",
   "201893569": "filtered: looks like a map, topo, or drawing (caption)",
-  "202517583": "filtered: looks like a map, topo, or drawing (caption)"
+  "202517583": "filtered: looks like a map, topo, or drawing (caption)",
+  "110624320": "filtered: looks like a map, topo, or drawing (caption)"
  },
  "photos": [
   {
@@ -132654,6 +132680,84 @@
    "approx": false,
    "lat": 42.75399,
    "lng": -122.90603,
+   "addedOn": "2026-12-06",
+   "usedOn": []
+  },
+  {
+   "id": "106150003",
+   "photoUrl": "https://www.mountainproject.com/photo/106150003/piano-crack-photo-by-blitzo",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106150003_medium_1559059373.jpg?cache=1687056671",
+   "title": "\"Piano Crack\". <br> Photo by Blitzo.",
+   "breadcrumb": "California > Joshua Tree NP > Joshua Tree Bouldering > Central Joshua Tree Bouldering > Barker Dam Bouldering > Gunsmoke Area > Piano Rock > Piano Crack ( V-easy 3 )",
+   "coordArea": "Piano Rock",
+   "approx": false,
+   "lat": 34.02807,
+   "lng": -116.14776,
+   "addedOn": "2026-12-06",
+   "usedOn": []
+  },
+  {
+   "id": "106192304",
+   "photoUrl": "https://www.mountainproject.com/photo/106192304/maura-climbing-beckys-wall",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106192304_medium_1494086901.jpg?cache=1766946436",
+   "title": "Maura climbing Becky's Wall.",
+   "breadcrumb": "Utah > Wasatch Range > Central Wasatch > Little Cottonwood Canyon > Gate Buttress > Beckey's Wall Area > Beckey's Wall ( 5.7 5a 15 V+ 13 MVS 4b )",
+   "coordArea": "Beckey's Wall Area",
+   "approx": false,
+   "lat": 40.5729,
+   "lng": -111.7529,
+   "addedOn": "2026-12-06",
+   "usedOn": []
+  },
+  {
+   "id": "106427353",
+   "photoUrl": "https://www.mountainproject.com/photo/106427353/grossman-demonstrates-his-famous-upside-down-hip-belay-while-becker-shows-old-sc",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106427353_medium_1494107670.jpg?cache=1743615687",
+   "title": "Grossman demonstrates his famous upside down hip belay while Becker shows old school stupidity by lowering face first in a swami belt!",
+   "breadcrumb": "Colorado > Colorado Springs > Red Rock Canyon Open Space",
+   "coordArea": "Red Rock Canyon Open Space",
+   "approx": false,
+   "lat": 38.8536,
+   "lng": -104.8803,
+   "addedOn": "2026-12-06",
+   "usedOn": []
+  },
+  {
+   "id": "107071631",
+   "photoUrl": "https://www.mountainproject.com/photo/107071631/photo-by-andrew-burr",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107071631_medium_1494163700.jpg?cache=1784670190",
+   "title": "Photo by Andrew Burr.",
+   "breadcrumb": "Wisconsin > Baraboo Range > Devil's Lake > East Bluff 04 East Rampart > 17: Hawk's Nest > Bucket Brigade ( 5.6 4c 14 V 12 S 4b )",
+   "coordArea": "17: Hawk's Nest",
+   "approx": false,
+   "lat": 43.41353,
+   "lng": -89.7158,
+   "addedOn": "2026-12-06",
+   "usedOn": []
+  },
+  {
+   "id": "108719912",
+   "photoUrl": "https://www.mountainproject.com/photo/108719912/thought-i-had-an-fa-in-tuck-up-canyon-during-our-raft-trip-down-the-grand-canyon",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/108719912_medium_1494294134.jpg?cache=1733185412",
+   "title": "Thought I had an FA in Tuck Up Canyon during our raft trip down the Grand Canyon. I found a pink tri cam as an anchor on top. Darn.",
+   "breadcrumb": "Arizona > Northern Arizona > Grand Canyon",
+   "coordArea": "Grand Canyon",
+   "approx": false,
+   "lat": 36.10733,
+   "lng": -112.11205,
+   "addedOn": "2026-12-06",
+   "usedOn": []
+  },
+  {
+   "id": "112243815",
+   "photoUrl": "https://www.mountainproject.com/photo/112243815/climber-ben-crawford-photo-max-owens",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/112243815_medium_1494328294.jpg?cache=1767136446",
+   "title": "Climber: Ben Crawford <br> Photo: Max Owens",
+   "breadcrumb": "Wyoming > Lander Area > Wild Iris > Erratic > When I Was a Young Gi… ( 5.13a 7c+ 29 IX+ 29 E6 6c )",
+   "coordArea": "Erratic",
+   "approx": false,
+   "lat": 42.5904,
+   "lng": -108.7396,
    "addedOn": "2026-12-06",
    "usedOn": []
   }
