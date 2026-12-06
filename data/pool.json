@@ -26910,6 +26910,11 @@
    "lat": 39.6813,
    "lng": -105.20882,
    "name": null
+  },
+  "https://www.mountainproject.com/area/105788039/the-weeping-wall": {
+   "lat": 33.77027,
+   "lng": -116.69477,
+   "name": null
   }
  },
  "rejected": {
@@ -27447,7 +27452,8 @@
   "106064238": "filtered: ice or snow (caption)",
   "125593561": "filtered: ice, mixed, or snow route (grade or area)",
   "120302811": "filtered: ice, mixed, or snow route (grade or area)",
-  "113928284": "filtered: ice or snow (caption)"
+  "113928284": "filtered: ice or snow (caption)",
+  "127122763": "filtered: looks like a map, topo, or drawing (caption)"
  },
  "photos": [
   {
@@ -30066,7 +30072,9 @@
    "lat": 34.1116,
    "lng": -118.9264,
    "addedOn": "2026-10-31",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-06"
+   ]
   },
   {
    "id": "106362188",
@@ -50012,7 +50020,9 @@
    "lat": 34.37969,
    "lng": -112.06098,
    "addedOn": "2026-11-07",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-06"
+   ]
   },
   {
    "id": "111812344",
@@ -98141,7 +98151,9 @@
    "lat": 36.57844,
    "lng": -118.29228,
    "addedOn": "2026-11-23",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-06"
+   ]
   },
   {
    "id": "120440733",
@@ -108196,7 +108208,9 @@
    "lat": 31.694,
    "lng": -110.4713,
    "addedOn": "2026-11-26",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-06"
+   ]
   },
   {
    "id": "107794756",
@@ -110971,7 +110985,9 @@
    "lat": 38.02574,
    "lng": -109.53987,
    "addedOn": "2026-11-27",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-06"
+   ]
   },
   {
    "id": "204310945",
@@ -130968,6 +130984,97 @@
    "approx": false,
    "lat": 39.6813,
    "lng": -105.20882,
+   "addedOn": "2026-12-06",
+   "usedOn": []
+  },
+  {
+   "id": "106228315",
+   "photoUrl": "https://www.mountainproject.com/photo/106228315/starting-the-traverse-on-pitch-one-photo-robs-muir",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106228315_medium_1494089868.jpg?cache=1764645418",
+   "title": "Starting the traverse on pitch one.  Photo: Robs Muir",
+   "breadcrumb": "California > Tahquitz Suicide Rocks > Suicide Rock > The Weeping Wall > Ten Karat Gold ( 5.10a 6a 18 VI+ 18 E1 5a R)",
+   "coordArea": "The Weeping Wall",
+   "approx": false,
+   "lat": 33.77027,
+   "lng": -116.69477,
+   "addedOn": "2026-12-06",
+   "usedOn": []
+  },
+  {
+   "id": "107946196",
+   "photoUrl": "https://www.mountainproject.com/photo/107946196/panorama-of-the-approach-glitterbox-wall-and-the-spire",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107946196_medium_1494252534.jpg?cache=1773527383",
+   "title": "Panorama of the approach, glitterbox wall, and the spire.",
+   "breadcrumb": "Arizona > Central Arizona > Queen Creek Canyon > Lower Devils Canyon > Totem-Proto Area > Totem Pole ( 5.10c/d 6b+ 21 VII+ 21 E3 5b )",
+   "coordArea": "Totem-Proto Area",
+   "approx": false,
+   "lat": 33.27587,
+   "lng": -111.02832,
+   "addedOn": "2026-12-06",
+   "usedOn": []
+  },
+  {
+   "id": "110057400",
+   "photoUrl": "https://www.mountainproject.com/photo/110057400/back-to-the-front-start-at-wide-right-facing-corner-on-old-mans-ledge-unknown-cl",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/110057400_medium_1494368368.jpg?cache=1773767058",
+   "title": "Back to the Front, start at wide right facing corner on Old Man's Ledge.  Unknown climber",
+   "breadcrumb": "W Virginia > Seneca Rocks > S Peak - W Face > South Peak West Face Main Area > Back to the Front ( 5.9 5c 17 VI 17 HVS 5a )",
+   "coordArea": "South Peak West Face Main Area",
+   "approx": false,
+   "lat": 38.83453,
+   "lng": -79.36677,
+   "addedOn": "2026-12-06",
+   "usedOn": []
+  },
+  {
+   "id": "114594097",
+   "photoUrl": "https://www.mountainproject.com/photo/114594097/about-as-epic-of-a-shot-possible-for-a-short-57-sport-route-the-longer-the-lens-",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/114594097_medium_1531685058.jpg?cache=1768227526",
+   "title": "About as epic of a shot possible for a short 5.7 sport route. The longer the lens, the closer and bigger they get!",
+   "breadcrumb": "California > Eastern Sierra > Lone Pine Area > Alabama Hills > Alabama Hills North > Shark's Fin > Shark's Fin Arete ( 5.7 5a 15 V+ 13 MVS 4b )",
+   "coordArea": "Shark's Fin",
+   "approx": false,
+   "lat": 36.59792,
+   "lng": -118.12061,
+   "addedOn": "2026-12-06",
+   "usedOn": []
+  },
+  {
+   "id": "118233234",
+   "photoUrl": "https://www.mountainproject.com/photo/118233234/practice-your-monos",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/118233234_medium_1578667761.jpg?cache=1791463784",
+   "title": "Practice your mono's",
+   "breadcrumb": "Kentucky > Red River Gorge > Muir Valley > Sanctuary > Jesus Wept ( 5.12d 7c 28 IX 28 E6 6b )",
+   "coordArea": "Sanctuary",
+   "approx": false,
+   "lat": 37.73135,
+   "lng": -83.63397,
+   "addedOn": "2026-12-06",
+   "usedOn": []
+  },
+  {
+   "id": "118267227",
+   "photoUrl": "https://www.mountainproject.com/photo/118267227/raw-dawg-cruising-his-first-59-on-gear",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/118267227_medium_1579576739.jpg?cache=1776726975",
+   "title": "Raw Dawg cruising his first 5.9 on gear.",
+   "breadcrumb": "California > Joshua Tree NP > Pinto Basin > Split Rocks > Split Rocks East > Future Games Rock > Invisibility Lessons ( 5.9 5c 17 VI 17 HVS 5a )",
+   "coordArea": "Future Games Rock",
+   "approx": false,
+   "lat": 34.0117,
+   "lng": -116.0533,
+   "addedOn": "2026-12-06",
+   "usedOn": []
+  },
+  {
+   "id": "124358456",
+   "photoUrl": "https://www.mountainproject.com/photo/124358456/jesse-shooting-for-the-jug",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/124358456_medium_1686089190.jpg?cache=1786090815",
+   "title": "Jesse shooting for the jug",
+   "breadcrumb": "Minnesota > N Shore Rock > Sawmill Creek Dome > Picnic Rock > Prow ( V3 6A )",
+   "coordArea": "Picnic Rock",
+   "approx": false,
+   "lat": 47.4031,
+   "lng": -91.1637,
    "addedOn": "2026-12-06",
    "usedOn": []
   }
