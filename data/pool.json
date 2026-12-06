@@ -26620,6 +26620,16 @@
    "lat": 36.87892,
    "lng": 30.48197,
    "name": null
+  },
+  "https://www.mountainproject.com/area/105789938/enchanted-tower": {
+   "lat": 34.2304,
+   "lng": -107.91698,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/106065458/tectonic-wall": {
+   "lat": 37.7301,
+   "lng": -83.6318,
+   "name": null
   }
  },
  "rejected": {
@@ -27152,7 +27162,8 @@
   "123833065": "filtered: looks like a map, topo, or drawing (caption)",
   "118899427": "filtered: ice or snow (caption)",
   "122074551": "filtered: ice, mixed, or snow route (grade or area)",
-  "200369688": "filtered: ice, mixed, or snow route (grade or area)"
+  "200369688": "filtered: ice, mixed, or snow route (grade or area)",
+  "118166640": "filtered: ice or snow (caption)"
  },
  "photos": [
   {
@@ -129217,6 +129228,84 @@
    "approx": false,
    "lat": 36.87892,
    "lng": 30.48197,
+   "addedOn": "2026-12-05",
+   "usedOn": []
+  },
+  {
+   "id": "105845556",
+   "photoUrl": "https://www.mountainproject.com/photo/105845556/already-barely-more-than-a-speck-yet-only-a-quarter-of-the-way-up",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/105845556_medium_1557862818.jpg?cache=1776311230",
+   "title": "Already barely more than a speck, yet only a quarter of the way up.",
+   "breadcrumb": "California > Yosemite NP > Yosemite Valley > Valley N Side > Washington Column > Astroman ( 5.11c 6c+ 24 VIII- 24 E4 6a )",
+   "coordArea": "Washington Column",
+   "approx": false,
+   "lat": 37.74778,
+   "lng": -119.559,
+   "addedOn": "2026-12-05",
+   "usedOn": []
+  },
+  {
+   "id": "106244949",
+   "photoUrl": "https://www.mountainproject.com/photo/106244949/double-rainbow-over-the-tower-aug-31-2008",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106244949_medium_1494091124.jpg?cache=1724606569",
+   "title": "Double rainbow over the Tower - Aug. 31, 2008.",
+   "breadcrumb": "New Mexico > Enchanted Tower",
+   "coordArea": "Enchanted Tower",
+   "approx": false,
+   "lat": 34.2304,
+   "lng": -107.91698,
+   "addedOn": "2026-12-05",
+   "usedOn": []
+  },
+  {
+   "id": "109713329",
+   "photoUrl": "https://www.mountainproject.com/photo/109713329/being-jolly",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/109713329_medium_1494360671.jpg?cache=1773711987",
+   "title": "Being Jolly",
+   "breadcrumb": "Utah > Southeast Utah > San Juan County > Indian Creek > Pistol Whipped > Jolly Rancher ( 5.10 6b 20 VII- 19 E2 5b )",
+   "coordArea": "Pistol Whipped",
+   "approx": false,
+   "lat": 38.00828,
+   "lng": -109.58715,
+   "addedOn": "2026-12-05",
+   "usedOn": []
+  },
+  {
+   "id": "111962696",
+   "photoUrl": "https://www.mountainproject.com/photo/111962696/south-platte-rock-has-this-vibefeel-to-it-like-it-has-a-soul",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/111962696_medium_1494313834.jpg?cache=1702071861",
+   "title": "South Platte rock has this vibe/feel to it, like it has a soul.",
+   "breadcrumb": "Colorado > S Platte > Goose Creekmolly Gulch Campground > Sheeprock",
+   "coordArea": "Sheeprock",
+   "approx": false,
+   "lat": 39.18863,
+   "lng": -105.33053,
+   "addedOn": "2026-12-05",
+   "usedOn": []
+  },
+  {
+   "id": "112131301",
+   "photoUrl": "https://www.mountainproject.com/photo/112131301/dan-gettin39-it-on-the-classic-fuzzy-undercling-at-military-wall",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/112131301_medium_1494322852.jpg?cache=1744738515",
+   "title": "Dan gettin&#39; it on the classic Fuzzy Undercling @ Military Wall",
+   "breadcrumb": "Kentucky > Red River Gorge > Northern Gorge > Military Wall > Fuzzy Undercling ( 5.11b 6c 23 VIII- 23 E3 5c V5 6C )",
+   "coordArea": "Military Wall",
+   "approx": false,
+   "lat": 37.8159,
+   "lng": -83.66918,
+   "addedOn": "2026-12-05",
+   "usedOn": []
+  },
+  {
+   "id": "120469110",
+   "photoUrl": "https://www.mountainproject.com/photo/120469110/jake-with-a-lead-that-was-as-smooth-as-fresh-butter-from-wisconsin-cows",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/120469110_medium_1617234651.jpg?cache=1656299293",
+   "title": "Jake with a lead that was as smooth as fresh butter from Wisconsin cows",
+   "breadcrumb": "Kentucky > Red River Gorge > Muir Valley > Tectonic Wall > Plate Tectonics ( 5.10a 6a 18 VI+ 18 E1 5a )",
+   "coordArea": "Tectonic Wall",
+   "approx": false,
+   "lat": 37.7301,
+   "lng": -83.6318,
    "addedOn": "2026-12-05",
    "usedOn": []
   }
