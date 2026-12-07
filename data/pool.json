@@ -27215,6 +27215,31 @@
    "lat": 42.5904,
    "lng": -108.7396,
    "name": null
+  },
+  "https://www.mountainproject.com/area/105823538/wind-river-range": {
+   "lat": 42.7551,
+   "lng": -109.204,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/108447774/solitaire-boulder": {
+   "lat": 37.32013,
+   "lng": -118.57949,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/106012397/frontier-right": {
+   "lat": 37.3029,
+   "lng": -118.5249,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/105717080/lost-world-butte": {
+   "lat": 38.7052,
+   "lng": -109.9311,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/118269328/north-face": {
+   "lat": -12.72979,
+   "lng": -39.70672,
+   "name": null
   }
  },
  "rejected": {
@@ -27758,7 +27783,10 @@
   "123611855": "filtered: looks like a map, topo, or drawing (caption)",
   "201893569": "filtered: looks like a map, topo, or drawing (caption)",
   "202517583": "filtered: looks like a map, topo, or drawing (caption)",
-  "110624320": "filtered: looks like a map, topo, or drawing (caption)"
+  "110624320": "filtered: looks like a map, topo, or drawing (caption)",
+  "105917197": "filtered: ice, mixed, or snow route (grade or area)",
+  "106083574": "filtered: ice, mixed, or snow route (grade or area)",
+  "125685966": "filtered: ice, mixed, or snow route (grade or area)"
  },
  "photos": [
   {
@@ -132758,6 +132786,71 @@
    "approx": false,
    "lat": 42.5904,
    "lng": -108.7396,
+   "addedOn": "2026-12-06",
+   "usedOn": []
+  },
+  {
+   "id": "106334964",
+   "photoUrl": "https://www.mountainproject.com/photo/106334964/wilderness-bouldering-potential",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106334964_medium_1494098931.jpg?cache=1701315599",
+   "title": "Wilderness bouldering potential!",
+   "breadcrumb": "Wyoming > Wind River Range",
+   "coordArea": "Wind River Range",
+   "approx": false,
+   "lat": 42.7551,
+   "lng": -109.204,
+   "addedOn": "2026-12-06",
+   "usedOn": []
+  },
+  {
+   "id": "114106485",
+   "photoUrl": "https://www.mountainproject.com/photo/114106485/troy-sticking-the-dyno",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/114106485_medium_1519270634.jpg?cache=1790270392",
+   "title": "Troy sticking the dyno.",
+   "breadcrumb": "California > Eastern Sierra > Bishop Area > Buttermilk Country > Solitaire Boulder > Judge Not ( V9 7C PG13)",
+   "coordArea": "Solitaire Boulder",
+   "approx": false,
+   "lat": 37.32013,
+   "lng": -118.57949,
+   "addedOn": "2026-12-06",
+   "usedOn": []
+  },
+  {
+   "id": "114188932",
+   "photoUrl": "https://www.mountainproject.com/photo/114188932/joel-on-4-those-about-2-rock",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/114188932_medium_1521995578.jpg?cache=1744766112",
+   "title": "Joel on 4 those about 2 rock",
+   "breadcrumb": "California > Eastern Sierra > Bishop Area > Little Egypt > Frontier Right > 4 Those About 2 Rock ( 5.10c 6b 20 VII 20 E2 5b )",
+   "coordArea": "Frontier Right",
+   "approx": false,
+   "lat": 37.3029,
+   "lng": -118.5249,
+   "addedOn": "2026-12-06",
+   "usedOn": []
+  },
+  {
+   "id": "120459025",
+   "photoUrl": "https://www.mountainproject.com/photo/120459025/drew-entering-the-strenuous-crux-at-the-top-of-the-goolie-basher-crack-what-a-pi",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/120459025_medium_1617039983.jpg?cache=1787452220",
+   "title": "Drew entering the strenuous crux at the top of the \"Goolie Basher\" crack. What a pitch!",
+   "breadcrumb": "Utah > Southeast Utah > Grand County > Lost World Butte Area > Lost World Butte > Rd Not Taken ( 5.10 6b 20 VII- 19 E2 5b )",
+   "coordArea": "Lost World Butte",
+   "approx": false,
+   "lat": 38.7052,
+   "lng": -109.9311,
+   "addedOn": "2026-12-06",
+   "usedOn": []
+  },
+  {
+   "id": "123142051",
+   "photoUrl": "https://www.mountainproject.com/photo/123142051/3rd-pich-of-arco-da-toca-by-juliana-fuzari",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/123142051_medium_1664399174.jpg?cache=1790695217",
+   "title": "3rd Pich of Arco da Toca by Juliana Fuzari",
+   "breadcrumb": "International > S America > Brazil > Bahia > Itatim > Morro da Toca > N Face > Arco da Toca ( 5.11a 6c 22 VII+ 22 E3 5c PG13)",
+   "coordArea": "N Face",
+   "approx": false,
+   "lat": -12.72979,
+   "lng": -39.70672,
    "addedOn": "2026-12-06",
    "usedOn": []
   }
