@@ -27465,6 +27465,11 @@
    "lat": 14.73104,
    "lng": 121.18954,
    "name": null
+  },
+  "https://www.mountainproject.com/area/107199632/toxic-lichen": {
+   "lat": 49.90647,
+   "lng": -123.15602,
+   "name": null
   }
  },
  "rejected": {
@@ -134380,6 +134385,84 @@
    "approx": false,
    "lat": 43.79884,
    "lng": -71.79686,
+   "addedOn": "2026-12-07",
+   "usedOn": []
+  },
+  {
+   "id": "106895072",
+   "photoUrl": "https://www.mountainproject.com/photo/106895072/vertigo-dreams-pitch-3-of-vertigo",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106895072_medium_1494149174.jpg?cache=1732124677",
+   "title": "Vertigo Dreams - Pitch 3 of Vertigo",
+   "breadcrumb": "New Hampshire > Cannon Cliff > Moby Grape Area > Vertigo ( 5.9 5c 17 VI 17 HVS 5a A0 R)",
+   "coordArea": "Moby Grape Area",
+   "approx": false,
+   "lat": 44.15838,
+   "lng": -71.6846,
+   "addedOn": "2026-12-07",
+   "usedOn": []
+  },
+  {
+   "id": "107224734",
+   "photoUrl": "https://www.mountainproject.com/photo/107224734/climber-on-the-mutation",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107224734_medium_1494174627.jpg?cache=1757518753",
+   "title": "Climber on The Mutation",
+   "breadcrumb": "International > N America > Canada > British Columbia > Sea To Sky Squamish To Whistler > Cheakamus Canyon > Chek > Toxic Lichen > Mutation ( 5.11c 6c+ 24 VIII- 24 E4 6a )",
+   "coordArea": "Toxic Lichen",
+   "approx": false,
+   "lat": 49.90647,
+   "lng": -123.15602,
+   "addedOn": "2026-12-07",
+   "usedOn": []
+  },
+  {
+   "id": "107996699",
+   "photoUrl": "https://www.mountainproject.com/photo/107996699/drew-intensly-flagging-on-nockamixions-classic-highball-arete-iron-lion-v7-novem",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107996699_medium_1494256160.jpg?cache=1738784586",
+   "title": "Drew intensly flagging on Nockamixion's classic highball arete, Iron Lion (V7). November 2006. danallardphoto.com",
+   "breadcrumb": "Pennsylvania > Southeastern Lowlands > Haycock Mountain Nockamixon > Top Rock Area > Top Rock > Iron Lion ( V7 7A+ )",
+   "coordArea": "Top Rock",
+   "approx": false,
+   "lat": 40.48864,
+   "lng": -75.21924,
+   "addedOn": "2026-12-07",
+   "usedOn": []
+  },
+  {
+   "id": "109222769",
+   "photoUrl": "https://www.mountainproject.com/photo/109222769/bear-creek-spire-at-dusk",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/109222769_medium_1494342228.jpg?cache=1780237641",
+   "title": "Bear Creek Spire at dusk.",
+   "breadcrumb": "California > High Sierra > 06 Little Lakes Valley Mono Recesses > Bear Creek Spire",
+   "coordArea": "Bear Creek Spire",
+   "approx": false,
+   "lat": 37.3681,
+   "lng": -118.767,
+   "addedOn": "2026-12-07",
+   "usedOn": []
+  },
+  {
+   "id": "109368014",
+   "photoUrl": "https://www.mountainproject.com/photo/109368014/the-descent-ramp-i-used-instead-of-the-flake-or-rappelling-the-flake-can-be-seen",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/109368014_medium_1494348273_topo.jpg?cache=1793792683",
+   "title": "The descent ramp I used instead of the flake or rappelling.  The flake can be seen in the foreground for distance perspective.",
+   "breadcrumb": "Colorado > Boulder > Flatirons > South > Slab > Diagonal ( 5.2 3 8 II 8 D 2c R)",
+   "coordArea": "Slab",
+   "approx": false,
+   "lat": 39.9629,
+   "lng": -105.287,
+   "addedOn": "2026-12-07",
+   "usedOn": []
+  },
+  {
+   "id": "112090282",
+   "photoUrl": "https://www.mountainproject.com/photo/112090282/dave-warton-working-good-medicine",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/112090282_medium_1494320814.jpg?cache=1778855454",
+   "title": "Dave Warton working Good Medicine",
+   "breadcrumb": "Utah > Northeast Utah > Uinta Mountains > Ruth Lake > Good Medicine Area > Good Medicine ( 5.12a 7a+ 25 VIII+ 25 E5 6a )",
+   "coordArea": "Good Medicine Area",
+   "approx": false,
+   "lat": 40.73091,
+   "lng": -110.87835,
    "addedOn": "2026-12-07",
    "usedOn": []
   }
