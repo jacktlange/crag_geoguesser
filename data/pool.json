@@ -27470,6 +27470,16 @@
    "lat": 49.90647,
    "lng": -123.15602,
    "name": null
+  },
+  "https://www.mountainproject.com/area/105965576/whiteside-mountain": {
+   "lat": 35.07979,
+   "lng": -83.14318,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/105851693/the-needles": {
+   "lat": 36.11985,
+   "lng": -118.50838,
+   "name": null
   }
  },
  "rejected": {
@@ -28020,7 +28030,8 @@
   "117260194": "filtered: ice or snow (caption)",
   "124827597": "filtered: ice, mixed, or snow route (grade or area)",
   "202325475": "filtered: ice, mixed, or snow route (grade or area)",
-  "107985663": "filtered: ice, mixed, or snow route (grade or area)"
+  "107985663": "filtered: ice, mixed, or snow route (grade or area)",
+  "121725851": "filtered: ice, mixed, or snow route (grade or area)"
  },
  "photos": [
   {
@@ -34168,7 +34179,9 @@
    "lat": 44.36774,
    "lng": -121.12995,
    "addedOn": "2026-11-02",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-07"
+   ]
   },
   {
    "id": "113249644",
@@ -38556,7 +38569,9 @@
    "lat": 40.91737,
    "lng": -74.7619,
    "addedOn": "2026-11-03",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-07"
+   ]
   },
   {
    "id": "204161931",
@@ -84925,7 +84940,9 @@
    "lat": 38.12188,
    "lng": -119.41522,
    "addedOn": "2026-11-18",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-07"
+   ]
   },
   {
    "id": "106986647",
@@ -91961,7 +91978,9 @@
    "lat": 45.60835,
    "lng": -110.9187,
    "addedOn": "2026-11-20",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-07"
+   ]
   },
   {
    "id": "122966354",
@@ -131318,7 +131337,9 @@
    "lat": 37.71743,
    "lng": -83.63194,
    "addedOn": "2026-12-06",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-07"
+   ]
   },
   {
    "id": "112321145",
@@ -134463,6 +134484,97 @@
    "approx": false,
    "lat": 40.73091,
    "lng": -110.87835,
+   "addedOn": "2026-12-07",
+   "usedOn": []
+  },
+  {
+   "id": "106264339",
+   "photoUrl": "https://www.mountainproject.com/photo/106264339/whitesides-0908",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106264339_medium_1494092552.jpg?cache=1713049095",
+   "title": "Whitesides 09/08.",
+   "breadcrumb": "N Carolina > Southern Mountains Region > Whiteside Mountain",
+   "coordArea": "Whiteside Mountain",
+   "approx": false,
+   "lat": 35.07979,
+   "lng": -83.14318,
+   "addedOn": "2026-12-07",
+   "usedOn": []
+  },
+  {
+   "id": "106844450",
+   "photoUrl": "https://www.mountainproject.com/photo/106844450/the-dijin-charlatan-sorcerer-wizard-and-the-top-pitch-of-igor-can-be-clearly-see",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106844450_medium_1494145058.jpg?cache=1742233240",
+   "title": "The Dijin, Charlatan, Sorcerer, Wizard, and...  The top pitch of Igor can be clearly seen.",
+   "breadcrumb": "California > Southern Sierra Nevada Western Slope > Southern Sierra The Needles Kern River Domelands Etc > Needles",
+   "coordArea": "Needles",
+   "approx": false,
+   "lat": 36.11985,
+   "lng": -118.50838,
+   "addedOn": "2026-12-07",
+   "usedOn": []
+  },
+  {
+   "id": "107218410",
+   "photoUrl": "https://www.mountainproject.com/photo/107218410/alanna-finding-a-rest-spot-on-pitch-2",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107218410_medium_1494174219.jpg?cache=1705186868",
+   "title": "Alanna finding a rest spot on pitch 2.",
+   "breadcrumb": "California > Yosemite NP > Tuolumne Meadows > Medlicott Dome > W Face, Center > Piss Easy (aka W Face… ( 5.8 5b 16 VI- 15 HVS 4c )",
+   "coordArea": "W Face, Center",
+   "approx": false,
+   "lat": 37.85919,
+   "lng": -119.42859,
+   "addedOn": "2026-12-07",
+   "usedOn": []
+  },
+  {
+   "id": "113401543",
+   "photoUrl": "https://www.mountainproject.com/photo/113401543/the-crux-pitch-14-linked-into-15-although-i-felt-a-couple-other-pitches-were-per",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/113401543_medium_1501351150.jpg?cache=1597514671",
+   "title": "The \"crux\" pitch 14 linked into 15 (although I felt a couple other pitches were perhaps more technical than pitch 14).",
+   "breadcrumb": "Utah > Wasatch Range > Southern Wasatch > Rock Canyon > Kyhv Peak > Kyhv Peak | 7735 ( 5.11b 6c 23 VIII- 23 E3 5c )",
+   "coordArea": "Kyhv Peak",
+   "approx": false,
+   "lat": 40.26788,
+   "lng": -111.6188,
+   "addedOn": "2026-12-07",
+   "usedOn": []
+  },
+  {
+   "id": "113617659",
+   "photoUrl": "https://www.mountainproject.com/photo/113617659/vincent-coursol-leading-firing-line",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/113617659_medium_1506089009.jpg?cache=1783810603",
+   "title": "Vincent Coursol leading Firing Line",
+   "breadcrumb": "New York > Adirondacks > Lake Champlain Region > Poke-O-Moonshine > Main Face > Firing Line ( 5.11 6c+ 23 VIII- 23 E4 5c PG13)",
+   "coordArea": "Main Face",
+   "approx": false,
+   "lat": 44.40782,
+   "lng": -73.5037,
+   "addedOn": "2026-12-07",
+   "usedOn": []
+  },
+  {
+   "id": "119054678",
+   "photoUrl": "https://www.mountainproject.com/photo/119054678/updated-62020-i-think-this-is-the-most-current-situation-for-routes-and-a-guess-",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/119054678_medium_1592335134.jpg?cache=1702073766",
+   "title": "Updated 6/2020; I think this is the most current situation for routes and a guess on some grades.",
+   "breadcrumb": "Oklahoma > Tulsa Area > Prattville",
+   "coordArea": "Prattville",
+   "approx": false,
+   "lat": 36.11707,
+   "lng": -96.11594,
+   "addedOn": "2026-12-07",
+   "usedOn": []
+  },
+  {
+   "id": "119535525",
+   "photoUrl": "https://www.mountainproject.com/photo/119535525/eric-enjoying-the-beautiful-intruding-dike",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/119535525_medium_1599775382.jpg?cache=1719498227",
+   "title": "Eric enjoying the beautiful Intruding Dike!",
+   "breadcrumb": "Idaho > S Idaho > City of Rocks > Breadloaves > Bloody Fingers Corridor > Intruding Dike ( 5.7 5a 15 V+ 13 MVS 4b )",
+   "coordArea": "Bloody Fingers Corridor",
+   "approx": false,
+   "lat": 42.08751,
+   "lng": -113.7293,
    "addedOn": "2026-12-07",
    "usedOn": []
   }
