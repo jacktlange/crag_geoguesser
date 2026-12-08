@@ -27700,6 +27700,26 @@
    "lat": 36.61245,
    "lng": -81.48092,
    "name": null
+  },
+  "https://www.mountainproject.com/area/105937608/kraft-boulders": {
+   "lat": 36.15686,
+   "lng": -115.4208,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/107213168/le-petit-cheval": {
+   "lat": 48.53569,
+   "lng": -120.62207,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/118900297/headwall": {
+   "lat": 32.89829,
+   "lng": -116.8246,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/120301899/cactus-joes": {
+   "lat": 36.00408,
+   "lng": -115.48323,
+   "name": null
   }
  },
  "rejected": {
@@ -136097,6 +136117,84 @@
    "approx": false,
    "lat": 36.61245,
    "lng": -81.48092,
+   "addedOn": "2026-12-07",
+   "usedOn": []
+  },
+  {
+   "id": "106040027",
+   "photoUrl": "https://www.mountainproject.com/photo/106040027/the-cube-is-the-first-boulder-you-come-upon-if-you-just-walk-straight-from-the-p",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106040027_medium_1558465981.jpg?cache=1793292305",
+   "title": "The Cube is the first boulder you come upon if you just walk straight from the parking area on the road back towards the hills (north).  It's enormous.  Perfect Poser is a nice highball warmup.",
+   "breadcrumb": "Nevada > Southern Nevada > Red Rock Boulders > Calico Basin Boulders > Kraft Boulders",
+   "coordArea": "Kraft Boulders",
+   "approx": false,
+   "lat": 36.15686,
+   "lng": -115.4208,
+   "addedOn": "2026-12-07",
+   "usedOn": []
+  },
+  {
+   "id": "107213183",
+   "photoUrl": "https://www.mountainproject.com/photo/107213183/pitch-7",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107213183_medium_1494173791.jpg?cache=1746895313",
+   "title": "Pitch 7",
+   "breadcrumb": "Washington > Northwest Region > Hwy 20 And North Cascades National Park > N Cascades > Washington Pass > Kangaroo Ridge > Le Petit Cheval > Spontaneity Arete ( 5.7 5a 15 V+ 13 MVS 4b )",
+   "coordArea": "Le Petit Cheval",
+   "approx": false,
+   "lat": 48.53569,
+   "lng": -120.62207,
+   "addedOn": "2026-12-07",
+   "usedOn": []
+  },
+  {
+   "id": "111928686",
+   "photoUrl": "https://www.mountainproject.com/photo/111928686/night-sky-from-the-top-of-dome-rock",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/111928686_medium_1494311973.jpg?cache=1702071833",
+   "title": "Night sky from the top of Dome Rock.",
+   "breadcrumb": "California > Southern Sierra Nevada Western Slope > Southern Sierra The Needles Kern River Domelands Etc > Dome Rock",
+   "coordArea": "Dome Rock",
+   "approx": false,
+   "lat": 36.06681,
+   "lng": -118.52882,
+   "addedOn": "2026-12-07",
+   "usedOn": []
+  },
+  {
+   "id": "112113024",
+   "photoUrl": "https://www.mountainproject.com/photo/112113024/spiney-ridge-from-the-banks-campground",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/112113024_medium_1494321874.jpg?cache=1702071982",
+   "title": "Spiney Ridge from the Banks Campground.",
+   "breadcrumb": "Colorado > Canon City > Shelf Rd > Spiney Ridge",
+   "coordArea": "Spiney Ridge",
+   "approx": false,
+   "lat": 38.6307,
+   "lng": -105.2178,
+   "addedOn": "2026-12-07",
+   "usedOn": []
+  },
+  {
+   "id": "118900316",
+   "photoUrl": "https://www.mountainproject.com/photo/118900316/1st-tier-goods",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/118900316_medium_1589981260.jpg?cache=1643654072",
+   "title": "1st tier goods",
+   "breadcrumb": "California > San Diego County > S San Diego County > El Cajon Mountain > Mountaineer Walls > 1-First Tier > Headwall",
+   "coordArea": "Headwall",
+   "approx": false,
+   "lat": 32.89829,
+   "lng": -116.8246,
+   "addedOn": "2026-12-07",
+   "usedOn": []
+  },
+  {
+   "id": "120394589",
+   "photoUrl": "https://www.mountainproject.com/photo/120394589/be-sure-check-out-the-cactus-sale",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/120394589_medium_1615817478.jpg?cache=1633050641",
+   "title": "Be sure check out the cactus sale",
+   "breadcrumb": "Nevada > Southern Nevada > Mt Potosi > N Side > Cactus Joe's",
+   "coordArea": "Cactus Joe's",
+   "approx": false,
+   "lat": 36.00408,
+   "lng": -115.48323,
    "addedOn": "2026-12-07",
    "usedOn": []
   }
