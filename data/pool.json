@@ -27720,6 +27720,21 @@
    "lat": 36.00408,
    "lng": -115.48323,
    "name": null
+  },
+  "https://www.mountainproject.com/area/105720630/ryan-campground": {
+   "lat": 33.98314,
+   "lng": -116.15458,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/118845249/hajji-baba-tower": {
+   "lat": 34.82276,
+   "lng": -111.74137,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/112032493/spring-lake-wall": {
+   "lat": 36.46721,
+   "lng": -118.5589,
+   "name": null
   }
  },
  "rejected": {
@@ -136196,6 +136211,71 @@
    "lat": 36.00408,
    "lng": -115.48323,
    "addedOn": "2026-12-07",
+   "usedOn": []
+  },
+  {
+   "id": "106678507",
+   "photoUrl": "https://www.mountainproject.com/photo/106678507/kris-solem-on-headstone",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106678507_medium_1494131389.jpg?cache=1789237909",
+   "title": "Kris Solem on Headstone.",
+   "breadcrumb": "California > Joshua Tree NP > Central Joshua Tree > Sheep Pass Area > Ryan Campground",
+   "coordArea": "Ryan Campground",
+   "approx": false,
+   "lat": 33.98314,
+   "lng": -116.15458,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "117640484",
+   "photoUrl": "https://www.mountainproject.com/photo/117640484/a-photo-route-overlay-for-d1",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/117640484_medium_1566709561.jpg?cache=1741788781",
+   "title": "A photo route overlay for D1.",
+   "breadcrumb": "Colorado > Alpine Rock > RMNP - Rock > Long's Peak > Diamond > D1 ( 5.12a 7a+ 25 VIII+ 25 E5 6a )",
+   "coordArea": "Diamond",
+   "approx": false,
+   "lat": 40.25617,
+   "lng": -105.61384,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "119950401",
+   "photoUrl": "https://www.mountainproject.com/photo/119950401/aging-bull",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/119950401_medium_1606001332.jpg?cache=1747579805",
+   "title": "Aging Bull",
+   "breadcrumb": "Arizona > Northern Arizona > Sedona Area > Sedona > Jim Bryant Canyon > Hajji Baba Tower > Aging Bull ( 5.13 8a 29 X- 30 E7 6c )",
+   "coordArea": "Hajji Baba Tower",
+   "approx": false,
+   "lat": 34.82276,
+   "lng": -111.74137,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "120277948",
+   "photoUrl": "https://www.mountainproject.com/photo/120277948/name-makes-a-lot-of-sense-now",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/120277948_medium_1612833215.jpg?cache=1757945104",
+   "title": "Name makes a lot of sense now",
+   "breadcrumb": "Illinois > Holy Boulders And Surrounding > Holy Boulders > Public Enemy Area > Fading Light ( V7+ 7A+ )",
+   "coordArea": "Public Enemy Area",
+   "approx": false,
+   "lat": 37.61623,
+   "lng": -89.41081,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "122497328",
+   "photoUrl": "https://www.mountainproject.com/photo/122497328/5th-pitch-corner",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/122497328_medium_1654061689.jpg?cache=1778082908",
+   "title": "5th pitch corner",
+   "breadcrumb": "California > Sequoia Kings Canyon Np > Cliff Creek Canyon > Spring Lake Wall > Friends ( 5.11b 6c 23 VIII- 23 E3 5c )",
+   "coordArea": "Spring Lake Wall",
+   "approx": false,
+   "lat": 36.46721,
+   "lng": -118.5589,
+   "addedOn": "2026-12-08",
    "usedOn": []
   }
  ],
