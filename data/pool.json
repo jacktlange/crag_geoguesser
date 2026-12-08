@@ -27735,6 +27735,31 @@
    "lat": 36.46721,
    "lng": -118.5589,
    "name": null
+  },
+  "https://www.mountainproject.com/area/106905072/south-central-alaska": {
+   "lat": 61.2174,
+   "lng": -149.87547,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/108852938/pebble-beach": {
+   "lat": 39.32862,
+   "lng": -120.64765,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/119449461/watergroove-wall": {
+   "lat": 35.0521,
+   "lng": -82.69952,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/105904319/los-angeles-basin": {
+   "lat": 34.0441,
+   "lng": -118.24719,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/106565701/mm-wall-supercave": {
+   "lat": 48.54793,
+   "lng": -120.63975,
+   "name": null
   }
  },
  "rejected": {
@@ -44465,7 +44490,9 @@
    "lat": 47.92435,
    "lng": -119.03031,
    "addedOn": "2026-11-06",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-08"
+   ]
   },
   {
    "id": "127324724",
@@ -57273,7 +57300,9 @@
    "lat": 37.1096,
    "lng": -118.491,
    "addedOn": "2026-11-09",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-08"
+   ]
   },
   {
    "id": "108140241",
@@ -66351,7 +66380,9 @@
    "lat": 39.1298,
    "lng": -106.67519,
    "addedOn": "2026-11-12",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-08"
+   ]
   },
   {
    "id": "204216325",
@@ -98622,7 +98653,7 @@
   {
    "id": "204283103",
    "photoUrl": "https://www.mountainproject.com/photo/204283103/jeff-woodward-pulling-hard-through-the-crux-on-his-fa-of-the-route",
-   "imageUrl": "https://mountainproject.com/assets/photos/climb/204283103_medium_1795406344.jpg?cache=1795406349",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/204283103_medium_1795406344.jpg?cache=1795557540",
    "title": "Jeff Woodward pulling hard through the crux on his FA of the route.",
    "breadcrumb": "Colorado > Boulder > Eldorado Canyon SP > Wall Of A Thousand Eyes > Don't Blink ( 5.12d 7c 28 IX 28 E6 6b )",
    "coordArea": "Wall Of A Thousand Eyes",
@@ -98630,7 +98661,9 @@
    "lat": 39.93399,
    "lng": -105.28674,
    "addedOn": "2026-11-23",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-08"
+   ]
   },
   {
    "id": "204280678",
@@ -99412,7 +99445,9 @@
    "lat": 33.82284,
    "lng": -116.75681,
    "addedOn": "2026-11-23",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-08"
+   ]
   },
   {
    "id": "122147805",
@@ -136275,6 +136310,84 @@
    "approx": false,
    "lat": 36.46721,
    "lng": -118.5589,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "106946462",
+   "photoUrl": "https://www.mountainproject.com/photo/106946462/taken-from-the-glenn-hwy-a-little-ways-after-wookie-wall-and-the-matsu-glacier-b",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106946462_medium_1494153250.jpg?cache=1760443607",
+   "title": "Taken from the Glenn Hwy a little ways after Wookie Wall and the Matsu Glacier ...burr",
+   "breadcrumb": "Alaska > S Central Alaska",
+   "coordArea": "S Central Alaska",
+   "approx": false,
+   "lat": 61.2174,
+   "lng": -149.87547,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "108366321",
+   "photoUrl": "https://www.mountainproject.com/photo/108366321/rico-miledi-and-kevin-daniels-on-the-classic-corner-pitch-photo-by-me",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/108366321_medium_1494278953.jpg?cache=1758840981",
+   "title": "Rico Miledi and Kevin Daniels on the classic corner pitch. Photo by me",
+   "breadcrumb": "California > Yosemite NP > Tuolumne Meadows > Drug Dome > Oz ( 5.10d 6b+ 21 VII+ 21 E3 5b )",
+   "coordArea": "Drug Dome",
+   "approx": false,
+   "lat": 37.86461,
+   "lng": -119.42215,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "112933803",
+   "photoUrl": "https://www.mountainproject.com/photo/112933803/libby-on-sand-wedge-with-some-nice-lichen-on-it-that-will-clean-up-over-time",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/112933803_medium_1495515397.jpg?cache=1776199318",
+   "title": "Libby on Sand Wedge with some nice lichen on it that will clean up over time.",
+   "breadcrumb": "California > Lake Tahoe > I-80 Corridor > Bowman/Emeralds > Emeralds > Pebble Beach > Sand Wedge ( 5.7 5a 15 V+ 13 MVS 4b )",
+   "coordArea": "Pebble Beach",
+   "approx": false,
+   "lat": 39.32862,
+   "lng": -120.64765,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "116112993",
+   "photoUrl": "https://www.mountainproject.com/photo/116112993/conor-mark-cruising-the-top-of-bosched-job",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/116112993_medium_1542652833.jpg?cache=1727652753",
+   "title": "Conor Mark cruising the top of Bosched Job",
+   "breadcrumb": "S Carolina > Table Rock SP > Table Rock > Watergroove Wall > Bosched Job ( 5.9+ 5c 17 VI 17 E1 5a PG13)",
+   "coordArea": "Watergroove Wall",
+   "approx": false,
+   "lat": 35.0521,
+   "lng": -82.69952,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "119214868",
+   "photoUrl": "https://www.mountainproject.com/photo/119214868/purple-stones",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/119214868_medium_1594761214.jpg?cache=1754084521",
+   "title": "Purple Stones",
+   "breadcrumb": "California > Los Angeles Basin",
+   "coordArea": "Los Angeles Basin",
+   "approx": false,
+   "lat": 34.0441,
+   "lng": -118.24719,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "119600328",
+   "photoUrl": "https://www.mountainproject.com/photo/119600328/the-cave-is-indeed-super",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/119600328_medium_1600710384.jpg?cache=1779305511",
+   "title": "The cave is indeed super",
+   "breadcrumb": "Washington > Northwest Region > Hwy 20 And North Cascades National Park > N Cascades > Washington Pass > Mm Wall Supercave > Ellen Pea ( 5.11 6c+ 23 VIII- 23 E4 5c PG13)",
+   "coordArea": "Mm Wall Supercave",
+   "approx": false,
+   "lat": 48.54793,
+   "lng": -120.63975,
    "addedOn": "2026-12-08",
    "usedOn": []
   }
