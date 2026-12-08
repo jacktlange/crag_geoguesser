@@ -27760,6 +27760,326 @@
    "lat": 48.54793,
    "lng": -120.63975,
    "name": null
+  },
+  "https://www.mountainproject.com/area/114435426/lower-animal-world": {
+   "lat": 39.99752,
+   "lng": -105.41522,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/120439940/south-west-faces-from-adamant-or-austerityglacier": {
+   "lat": 51.73467,
+   "lng": -117.91558,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/109361426/lumahai-west": {
+   "lat": 22.21532,
+   "lng": -159.52621,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/105734306/castle-dome": {
+   "lat": 41.17479,
+   "lng": -122.32717,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/114966524/west-face": {
+   "lat": 36.54275,
+   "lng": -118.76663,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/109635069/main-boulder": {
+   "lat": 39.0777,
+   "lng": -104.91819,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/113588183/national-mall-gully": {
+   "lat": 43.8828,
+   "lng": -103.46209,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/111710453/ok-boulder": {
+   "lat": 39.036,
+   "lng": -108.60331,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/117867062/dodge-point": {
+   "lat": 43.99141,
+   "lng": -69.56011,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/105949209/great-head": {
+   "lat": 44.32731,
+   "lng": -68.17502,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/125991669/trailside-boulders": {
+   "lat": 43.27104,
+   "lng": -70.70042,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/202832386/southern-tower": {
+   "lat": 45.17443,
+   "lng": -109.31018,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/105731974/juniper-canyon": {
+   "lat": 36.11436,
+   "lng": -115.48702,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/201675876/behind-the-curtain": {
+   "lat": 45.39369,
+   "lng": -111.2382,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/118988540/bear-face-sector": {
+   "lat": 45.16786,
+   "lng": -111.25142,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/202618422/fang-boulder": {
+   "lat": 44.79132,
+   "lng": -68.49717,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/113198209/bristlecone-bouldering": {
+   "lat": 40.64597,
+   "lng": -105.85546,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/204308697/mew-boulders": {
+   "lat": 46.71911,
+   "lng": -114.52612,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/119212239/moby-dick": {
+   "lat": 33.34301,
+   "lng": -112.01205,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/107055554/group-camp-8-wall": {
+   "lat": 34.0964,
+   "lng": -116.16322,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/106375852/blue-cloud": {
+   "lat": 46.61878,
+   "lng": -112.21187,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/106807348/lost-wall": {
+   "lat": 48.3446,
+   "lng": -114.4942,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/105721412/jailhouse-rock": {
+   "lat": 34.09376,
+   "lng": -116.16885,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/107137336/dino-head": {
+   "lat": 60.9834,
+   "lng": -149.58971,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/106217357/the-verticals": {
+   "lat": 44.24816,
+   "lng": -69.08634,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/105744750/mickey-mouse-wall": {
+   "lat": 39.91728,
+   "lng": -105.28551,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/118935939/upper-wall": {
+   "lat": 61.24252,
+   "lng": -145.34501,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/124042100/stablility": {
+   "lat": 39.95201,
+   "lng": -105.16199,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/117044905/dorr-mountain": {
+   "lat": 44.35502,
+   "lng": -68.20905,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/107206113/ravine-lake-main-walls": {
+   "lat": 61.8049,
+   "lng": -148.29289,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/119195578/rat-castle": {
+   "lat": 48.64085,
+   "lng": -114.69108,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/119863355/the-diamond": {
+   "lat": 45.59371,
+   "lng": -111.56779,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/106199323/lincoln-lake-slabs": {
+   "lat": 39.6178,
+   "lng": -105.6056,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/105744732/overhang-area": {
+   "lat": 39.76834,
+   "lng": -105.21612,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/111061980/the-new-zoo-closed": {
+   "lat": 37.73279,
+   "lng": -83.66148,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/105729991/east-bluff-05-potholes-area": {
+   "lat": 43.414,
+   "lng": -89.71984,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/122285557/bear-creek-crag": {
+   "lat": 63.613,
+   "lng": -145.86329,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/204356807/cribbage-boulder": {
+   "lat": 44.12582,
+   "lng": -73.72187,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/117565975/pinecrest-dam-slab": {
+   "lat": 38.20082,
+   "lng": -119.98908,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/203790326/dos-equis-wall": {
+   "lat": 34.09371,
+   "lng": -116.16245,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/105811388/upper-wall": {
+   "lat": 39.97207,
+   "lng": -105.46336,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/111954599/castle-mountains": {
+   "lat": 46.45272,
+   "lng": -110.75324,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/114312117/lower-tier": {
+   "lat": 35.4736,
+   "lng": -82.23673,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/118062521/the-precipice-boulders": {
+   "lat": 44.35052,
+   "lng": -68.18832,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/106174857/barretts-cove-cliff": {
+   "lat": 44.24696,
+   "lng": -69.08472,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/111584437/monstros-gaping-maw": {
+   "lat": 36.17095,
+   "lng": -115.45259,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/105936708/lost-horse": {
+   "lat": 46.10124,
+   "lng": -114.2538,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/106636905/hodgepodge-rock-north-face": {
+   "lat": 34.09713,
+   "lng": -116.16051,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/111971383/testament-slabs": {
+   "lat": 48.6697,
+   "lng": -115.56725,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/105720855/palmreader-wall": {
+   "lat": 34.09345,
+   "lng": -116.16174,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/124231449/island-2": {
+   "lat": 57.04406,
+   "lng": -135.34657,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/118935033/yoshis-island": {
+   "lat": 48.82743,
+   "lng": -115.27603,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/105976844/mt-dickey": {
+   "lat": 62.95864,
+   "lng": -150.69263,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/105923629/orange-pillar": {
+   "lat": 37.4631,
+   "lng": -118.7459,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/106083649/ashes-of-stone-buttress": {
+   "lat": 45.41818,
+   "lng": -111.22899,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/107041821/prestige-worldwide-wall": {
+   "lat": 39.74216,
+   "lng": -105.3448,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/118931535/3-mario-land-boulders": {
+   "lat": 48.82732,
+   "lng": -115.27603,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/105746048/the-box": {
+   "lat": 39.9746,
+   "lng": -105.2905,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/126765283/the-black-slab-of-death": {
+   "lat": 58.27907,
+   "lng": -134.54833,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/105941840/gallatin-tower": {
+   "lat": 45.41689,
+   "lng": -111.2342,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/105858862/erotic-dome": {
+   "lat": 34.03935,
+   "lng": -116.18781,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/106508887/skully-boulder": {
+   "lat": 37.3097,
+   "lng": -107.8849,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/203888349/the-colonel": {
+   "lat": 44.68658,
+   "lng": -68.59144,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/110215545/big-sky-grit": {
+   "lat": 45.05998,
+   "lng": -111.18899,
+   "name": null
   }
  },
  "rejected": {
@@ -28313,7 +28633,15 @@
   "107985663": "filtered: ice, mixed, or snow route (grade or area)",
   "121725851": "filtered: ice, mixed, or snow route (grade or area)",
   "108595401": "filtered: ice, mixed, or snow route (grade or area)",
-  "108043756": "filtered: ice, mixed, or snow route (grade or area)"
+  "108043756": "filtered: ice, mixed, or snow route (grade or area)",
+  "111497999": "filtered: ice, mixed, or snow route (grade or area)",
+  "202148557": "filtered: looks like a map, topo, or drawing (caption)",
+  "118676988": "filtered: ice, mixed, or snow route (grade or area)",
+  "125756358": "filtered: ice, mixed, or snow route (grade or area)",
+  "107102971": "filtered: ice, mixed, or snow route (grade or area)",
+  "105879780": "filtered: ice, mixed, or snow route (grade or area)",
+  "114559922": "filtered: ice, mixed, or snow route (grade or area)",
+  "111956729": "filtered: ice, mixed, or snow route (grade or area)"
  },
  "photos": [
   {
@@ -136390,6 +136718,1306 @@
    "lng": -120.63975,
    "addedOn": "2026-12-08",
    "usedOn": []
+  },
+  {
+   "id": "1203576",
+   "photoUrl": "https://www.mountainproject.com/photo/1203576/mid-crux",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/1203576_medium_1557526774.jpg?cache=1761411130",
+   "title": "Mid-crux.",
+   "breadcrumb": "Colorado > Boulder > Boulder Canyon > Animal World > Lower Animal World > Days of Future Passed… ( 5.12a 7a+ 25 VIII+ 25 E5 6a )",
+   "coordArea": "Lower Animal World",
+   "approx": false,
+   "lat": 39.99752,
+   "lng": -105.41522,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "106073328",
+   "photoUrl": "https://www.mountainproject.com/photo/106073328/looking-down-the-first-pitch-of-the-gibsonrohn-from-the-belay",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106073328_medium_1558471304.jpg?cache=1750642652",
+   "title": "Looking down the first pitch of the Gibson/Rohn from the belay.",
+   "breadcrumb": "International > N America > Canada > British Columbia > Selkirks Northern > Adamants > South West Faces From Adamant Or Austerityglacier > Iron Man- Gibson/Rohn ( 5.10+ 6b+ 21 VII+ 20 E3 5b )",
+   "coordArea": "South West Faces From Adamant Or Austerityglacier",
+   "approx": false,
+   "lat": 51.73467,
+   "lng": -117.91558,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "108616567",
+   "photoUrl": "https://www.mountainproject.com/photo/108616567/behind-the-water-fall",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/108616567_medium_1494290866.jpg?cache=1755355759",
+   "title": "Behind the Water Fall",
+   "breadcrumb": "W Virginia > The New River Gorge Region > Summersville Gauley River Area > Summersville Lake Main > Pirate's Cove",
+   "coordArea": "Pirate's Cove",
+   "approx": false,
+   "lat": 38.2427,
+   "lng": -80.8485,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "109361565",
+   "photoUrl": "https://www.mountainproject.com/photo/109361565/area-overview",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/109361565_medium_1494348056.jpg?cache=1701318608",
+   "title": "Area overview",
+   "breadcrumb": "Hawaii > Kauai > Lumaha'i Beach > Lumahai West",
+   "coordArea": "Lumahai West",
+   "approx": false,
+   "lat": 22.21532,
+   "lng": -159.52621,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "109594090",
+   "photoUrl": "https://www.mountainproject.com/photo/109594090/dykage",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/109594090_medium_1494357555.jpg?cache=1780673849",
+   "title": "dykage",
+   "breadcrumb": "California > Northeast California > Castle Crags > Castle Dome > Dike Route (aka E Face) ( 5.10d 6b+ 21 VII+ 21 E3 5b )",
+   "coordArea": "Castle Dome",
+   "approx": false,
+   "lat": 41.17479,
+   "lng": -122.32717,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "111325959",
+   "photoUrl": "https://www.mountainproject.com/photo/111325959/brendan-levine-on-the-black-face-september-13-2015",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/111325959_medium_1494348122.jpg?cache=1792458313",
+   "title": "brendan levine on the black face, september 13, 2015",
+   "breadcrumb": "Wyoming > Grand Teton NP > Grand Teton > Lower Exum Ridge ( 5.7 5a 15 V+ 13 MVS 4b )",
+   "coordArea": "Grand Teton",
+   "approx": false,
+   "lat": 43.74092,
+   "lng": -110.80253,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "114967318",
+   "photoUrl": "https://www.mountainproject.com/photo/114967318/coming-up-the-corner",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/114967318_medium_1534454858.jpg?cache=1786290502",
+   "title": "Coming up the corner",
+   "breadcrumb": "California > Sequoia Kings Canyon Np > Moro Rock (SEKI) > W Face > Whistler ( 5.11b 6c 23 VIII- 23 E3 5c PG13)",
+   "coordArea": "W Face",
+   "approx": false,
+   "lat": 36.54275,
+   "lng": -118.76663,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "117971721",
+   "photoUrl": "https://www.mountainproject.com/photo/117971721/quick-run-up-jubilant-song",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/117971721_medium_1572545569.jpg?cache=1796709497",
+   "title": "Quick run up Jubilant Song",
+   "breadcrumb": "Nevada > Southern Nevada > Red Rocks > Windy Peak > S Face > Jubilant Song ( 5.8 5b 16 VI- 15 HVS 4c )",
+   "coordArea": "S Face",
+   "approx": false,
+   "lat": 36.0192,
+   "lng": -115.47011,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "111691423",
+   "photoUrl": "https://www.mountainproject.com/photo/111691423/baby-james-and-man-up",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/111691423_medium_1494300217.jpg?cache=1702071660",
+   "title": "Baby James and Man Up.",
+   "breadcrumb": "Colorado > Colorado Springs > Mt Herman > Main Boulder",
+   "coordArea": "Main Boulder",
+   "approx": false,
+   "lat": 39.0777,
+   "lng": -104.91819,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "116805768",
+   "photoUrl": "https://www.mountainproject.com/photo/116805768/after-finishing-the-rap-on-alligators",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/116805768_medium_1556568298.jpg?cache=1556634931",
+   "title": "After finishing the rap on Alligators",
+   "breadcrumb": "S Dakota > The Needles Of Rushmore > Mount Rushmore National Memorial > Magna Carta > Monster South > National Mall Gully > Alligators All Around ( 5.10+ 6b+ 21 VII+ 20 E3 5b )",
+   "coordArea": "National Mall Gully",
+   "approx": false,
+   "lat": 43.8828,
+   "lng": -103.46209,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "111710493",
+   "photoUrl": "https://www.mountainproject.com/photo/111710493/lela-working-the-start-of-the-problem",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/111710493_medium_1494300996.jpg?cache=1702071671",
+   "title": "Lela working the start of the problem.",
+   "breadcrumb": "Colorado > Grand Junction Area > Holy Cross Boulders > El Chupacabra Area > OK Boulder > Verging on Adequate ( V3 6A )",
+   "coordArea": "OK Boulder",
+   "approx": false,
+   "lat": 39.036,
+   "lng": -108.60331,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "204357443",
+   "photoUrl": "https://www.mountainproject.com/photo/204357443/working-through-the-crux-on-the-redpoint",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/204357443_medium_1796754716.jpg?cache=1796754719",
+   "title": "Working through the crux on the redpoint",
+   "breadcrumb": "Minnesota > Sandstone > Robinson Park > Drill Wall > Reintegration ( 5.12d 7c 28 IX 28 E6 6b )",
+   "coordArea": "Drill Wall",
+   "approx": false,
+   "lat": 46.13648,
+   "lng": -92.85915,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "117722388",
+   "photoUrl": "https://www.mountainproject.com/photo/117722388/cant-beat-a-sunny-day-in-a-place-like-this",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/117722388_medium_1568088102.jpg?cache=1568154361",
+   "title": "Can't beat a sunny day in a place like this!",
+   "breadcrumb": "Alaska > S Central Alaska > Valdez Area Rock > Cracked ice",
+   "coordArea": "Cracked ice",
+   "approx": false,
+   "lat": 61.15985,
+   "lng": -145.60004,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "123338424",
+   "photoUrl": "https://www.mountainproject.com/photo/123338424/stoked-after-a-redpoint",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/123338424_medium_1667009681.jpg?cache=1667084823",
+   "title": "Stoked after a redpoint.",
+   "breadcrumb": "New Hampshire > Cathedral Ledge > Airation Buttress > Camber - The Dunn Finish ( 5.10d 6b+ 21 VII+ 21 E3 5b )",
+   "coordArea": "Airation Buttress",
+   "approx": false,
+   "lat": 44.06337,
+   "lng": -71.16628,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "108215401",
+   "photoUrl": "https://www.mountainproject.com/photo/108215401/todd-helgeson-on-annunciation-photo-courtesy-of-matt-lowber",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/108215401_medium_1494269900.jpg?cache=1701318109",
+   "title": "Todd Helgeson on Annunciation. Photo courtesy of Matt Lowber",
+   "breadcrumb": "Alaska > S Central Alaska > Hatcher Pass > Independence Mine Bouldering And Climbing > Crucifix Boulder",
+   "coordArea": "Crucifix Boulder",
+   "approx": false,
+   "lat": 61.83738,
+   "lng": -149.27022,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "117867086",
+   "photoUrl": "https://www.mountainproject.com/photo/117867086/bouldering-at-dodge-point-pasta",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/117867086_medium_1570832489.jpg?cache=1692308258",
+   "title": "Bouldering at Dodge Point, Pasta",
+   "breadcrumb": "Maine > d. Midcoast > Dodge Point",
+   "coordArea": "Dodge Point",
+   "approx": false,
+   "lat": 43.99141,
+   "lng": -69.56011,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "124464723",
+   "photoUrl": "https://www.mountainproject.com/photo/124464723/the-route",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/124464723_medium_1687639353_topo.jpg?cache=1692308138",
+   "title": "The Route",
+   "breadcrumb": "Maine > -Acadia NP > Otter Cliffs > Greenway ( 5.8 5b 16 VI- 15 HVS 4c )",
+   "coordArea": "Otter Cliffs",
+   "approx": false,
+   "lat": 44.31194,
+   "lng": -68.18919,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "204356450",
+   "photoUrl": "https://www.mountainproject.com/photo/204356450/hop-sing-115ft-58-hand-crack",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/204356450_medium_1796709350_topo.jpg?cache=1796741922",
+   "title": "Hop Sing. 115ft 5.8 hand crack",
+   "breadcrumb": "California > Joshua Tree NP > Indian Cove > Rattlesnake Canyon > Ponderosa Wall Black Tower > Ponderosa Wall > Hop Sing ( 5.8 5b 16 VI- 15 HVS 4c )",
+   "coordArea": "Ponderosa Wall",
+   "approx": false,
+   "lat": 34.08177,
+   "lng": -116.14129,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "204356471",
+   "photoUrl": "https://www.mountainproject.com/photo/204356471/pulling-the-crux-roofscoop-cant-see-the-start-of-the-crack-its-a-long-pitch",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/204356471_medium_1796710395.jpg?cache=1796741938",
+   "title": "Pulling the crux roof/scoop. Can't see the start of the crack, it's a long pitch.",
+   "breadcrumb": "California > Joshua Tree NP > Indian Cove > Rattlesnake Canyon > Ponderosa Wall Black Tower > Ponderosa Wall > Hop Sing ( 5.8 5b 16 VI- 15 HVS 4c )",
+   "coordArea": "Ponderosa Wall",
+   "approx": false,
+   "lat": 34.08177,
+   "lng": -116.14129,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "116564696",
+   "photoUrl": "https://www.mountainproject.com/photo/116564696/andrew-enjoying-a-little-moglo",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/116564696_medium_1551210928.jpg?cache=1736901150",
+   "title": "Andrew enjoying a little moglo",
+   "breadcrumb": "Maine > -Acadia NP > Great Head",
+   "coordArea": "Great Head",
+   "approx": false,
+   "lat": 44.32731,
+   "lng": -68.17502,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "202184862",
+   "photoUrl": "https://www.mountainproject.com/photo/202184862/candy-man",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/202184862_medium_1764621446_topo.jpg?cache=1764634932",
+   "title": "Candy Man",
+   "breadcrumb": "Maine > b. Southern Coast > Orris Falls Bouldering > Trailside Boulders > Candy Man ( V1 5 )",
+   "coordArea": "Trailside Boulders",
+   "approx": false,
+   "lat": 43.27104,
+   "lng": -70.70042,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "204356375",
+   "photoUrl": "https://www.mountainproject.com/photo/204356375/above-the-clouds-as-we-hiked-up",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/204356375_medium_1796707708.jpg?cache=1796707712",
+   "title": "Above the clouds as we hiked up",
+   "breadcrumb": "Nevada > Southern Nevada > La Madre Area > Lake Mead Buttress",
+   "coordArea": "Lake Mead Buttress",
+   "approx": false,
+   "lat": 36.2169,
+   "lng": -115.36439,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "202918187",
+   "photoUrl": "https://www.mountainproject.com/photo/202918187/jagger-rests-before-entering-the-crux",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/202918187_medium_1777966683.jpg?cache=1777986584",
+   "title": "Jagger rests before entering the crux.",
+   "breadcrumb": "Montana > S Central Region > Red Lodge > Palace > Watchtowers > Southern Tower > Castle in the Sky ( 5.10c/d 6b+ 21 VII+ 21 E3 5b )",
+   "coordArea": "Southern Tower",
+   "approx": false,
+   "lat": 45.17443,
+   "lng": -109.31018,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "204356372",
+   "photoUrl": "https://www.mountainproject.com/photo/204356372/moody-day",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/204356372_medium_1796707603.jpg?cache=1796707607",
+   "title": "Moody day",
+   "breadcrumb": "Nevada > Southern Nevada > Red Rocks > Juniper Canyon",
+   "coordArea": "Juniper Canyon",
+   "approx": false,
+   "lat": 36.11436,
+   "lng": -115.48702,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "202087850",
+   "photoUrl": "https://www.mountainproject.com/photo/202087850/the-start",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/202087850_medium_1763090437_topo.jpg?cache=1785972871",
+   "title": "The start",
+   "breadcrumb": "Montana > Southwest Region > Bozeman Area > Gallatin Canyon > W Side > Cascade Creek > Behind the Curtain > First Light ( V8 7B )",
+   "coordArea": "Behind the Curtain",
+   "approx": false,
+   "lat": 45.39369,
+   "lng": -111.2382,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "118988570",
+   "photoUrl": "https://www.mountainproject.com/photo/118988570/bear-face-arete",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/118988570_medium_1591387966.jpg?cache=1760816406",
+   "title": "Bear Face Arete",
+   "breadcrumb": "Montana > Southwest Region > Bozeman Area > Big Sky Area > Buck Creek > Bear Face Sector",
+   "coordArea": "Bear Face Sector",
+   "approx": false,
+   "lat": 45.16786,
+   "lng": -111.25142,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "202618551",
+   "photoUrl": "https://www.mountainproject.com/photo/202618551/happy-hooker-face",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/202618551_medium_1774134062_topo.jpg?cache=1774179941",
+   "title": "Happy Hooker Face",
+   "breadcrumb": "Maine > -Clifton Crags > Eagle Bluff > Eagle Bluff Bouldering > Welcome Boulders > Fang Boulder > Happy Hooker (High St… ( V3- 6A )",
+   "coordArea": "Fang Boulder",
+   "approx": false,
+   "lat": 44.79132,
+   "lng": -68.49717,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "113402976",
+   "photoUrl": "https://www.mountainproject.com/photo/113402976/coning-it",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/113402976_medium_1501376545.jpg?cache=1666114774",
+   "title": "Coning it.",
+   "breadcrumb": "Colorado > Ft Collins > Poudre Canyon > W of Rustic > Laramie River Rd > Bristlecone Bouldering",
+   "coordArea": "Bristlecone Bouldering",
+   "approx": false,
+   "lat": 40.64597,
+   "lng": -105.85546,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "119648372",
+   "photoUrl": "https://www.mountainproject.com/photo/119648372/better-like-highballs-if-not-youll-wish-you-packed-a-second-breakfast",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/119648372_medium_1601357734.jpg?cache=1795785314",
+   "title": "Better like highballs! if not, you'll wish you packed a second breakfast.",
+   "breadcrumb": "Montana > Northwest Region > Missoula Area > Lolo Area > Heap Boulders > Mew Boulders > Second Breakfast ( V2 5+ )",
+   "coordArea": "Mew Boulders",
+   "approx": false,
+   "lat": 46.71911,
+   "lng": -114.52612,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "204357385",
+   "photoUrl": "https://www.mountainproject.com/photo/204357385/to-the-right-is-one-fly-harpoon",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/204357385_medium_1796753882.jpg?cache=1796753907",
+   "title": "To the right is \"one fly harpoon\"",
+   "breadcrumb": "Arizona > Central Arizona > *Phoenix Areas > S Mountain > Equestrian Area Closures In Effect > Moby Dick > Glass Cannon ( V9+ 7C )",
+   "coordArea": "Moby Dick",
+   "approx": false,
+   "lat": 33.34301,
+   "lng": -112.01205,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "204356361",
+   "photoUrl": "https://www.mountainproject.com/photo/204356361/view-of-the-exposure-down-the-crack-from-near-the-top-of-the-route",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/204356361_medium_1796707372.jpg?cache=1796742036",
+   "title": "View of the exposure down the crack from near the top of the route",
+   "breadcrumb": "California > Joshua Tree NP > Indian Cove > Group Campsites Rd > Group Campsite 8 > Group Camp 8 Wall > Far Side ( 5.4 4a 12 IV 10 VD 3c )",
+   "coordArea": "Group Camp 8 Wall",
+   "approx": false,
+   "lat": 34.0964,
+   "lng": -116.16322,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "111931908",
+   "photoUrl": "https://www.mountainproject.com/photo/111931908/looking-se-from-near-the-top-of-the-main-blue-cloud-crag",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/111931908_medium_1494312208.jpg?cache=1760817220",
+   "title": "Looking SE from near the top of the main Blue Cloud crag.",
+   "breadcrumb": "Montana > Southwest Region > Helena Area > Blue Cloud",
+   "coordArea": "Blue Cloud",
+   "approx": false,
+   "lat": 46.61878,
+   "lng": -112.21187,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "106807368",
+   "photoUrl": "https://www.mountainproject.com/photo/106807368/birthday-crack",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106807368_medium_1494142300.jpg?cache=1764019858",
+   "title": "Birthday Crack",
+   "breadcrumb": "Montana > Northwest Region > Kalispell Area > Lost Wall",
+   "coordArea": "Lost Wall",
+   "approx": false,
+   "lat": 48.3446,
+   "lng": -114.4942,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "105983554",
+   "photoUrl": "https://www.mountainproject.com/photo/105983554/looking-back-down-the-kahiltna-glacier-from-the-top-of-ski-hill-at-about-7500-fe",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/105983554_medium_1558387015.jpg?cache=1701314977",
+   "title": "Looking back down the Kahiltna Glacier from the top of Ski Hill, at about 7,500 feet.  Advanced Base Camp is visible in the middle of the glacier.",
+   "breadcrumb": "Alaska > Interior Alaskaalaska Range > Denali NP > Denali > W Buttress (Mod. Snow)",
+   "coordArea": "Denali",
+   "approx": false,
+   "lat": 63.0724,
+   "lng": -150.9467,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "204356897",
+   "photoUrl": "https://www.mountainproject.com/photo/204356897/gaucho-and-crusader-510b-joshua-tree-np",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/204356897_medium_1796745539.jpg?cache=1796745545",
+   "title": "Gaucho and Crusader (5.10b), Joshua Tree NP",
+   "breadcrumb": "California > Joshua Tree NP > Indian Cove > Indian Cove Campground > Indian Cove Cg West > Jailhouse Rock > Gaucho & Crusader ( 5.10b 6a+ 19 VII- 19 E2 5b )",
+   "coordArea": "Jailhouse Rock",
+   "approx": false,
+   "lat": 34.09376,
+   "lng": -116.16885,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "107137371",
+   "photoUrl": "https://www.mountainproject.com/photo/107137371/the-handrail-at-dino-head",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107137371_medium_1494168748.jpg?cache=1701316906",
+   "title": "The handrail at Dino Head.",
+   "breadcrumb": "Alaska > S Central Alaska > Seward Highway > Dino Head",
+   "coordArea": "Dino Head",
+   "approx": false,
+   "lat": 60.9834,
+   "lng": -149.58971,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "121276693",
+   "photoUrl": "https://www.mountainproject.com/photo/121276693/the-route",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/121276693_medium_1631133441_topo.jpg?cache=1692308186",
+   "title": "The route.",
+   "breadcrumb": "Maine > -Camden Hills > 02. The Verticals > Clash of the Tendons ( 5.12a/b 7b 26 VIII+ 26 E5 6a )",
+   "coordArea": "02. The Verticals",
+   "approx": false,
+   "lat": 44.24816,
+   "lng": -69.08634,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "204356904",
+   "photoUrl": "https://www.mountainproject.com/photo/204356904/home-field-advantage-57-joshua-tree-np",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/204356904_medium_1796745699.jpg?cache=1796745705",
+   "title": "Home Field Advantage (5.7), Joshua Tree NP",
+   "breadcrumb": "California > Joshua Tree NP > Indian Cove > Indian Cove Campground > Indian Cove Cg West > Jailhouse Rock > Home Field Advantage ( 5.7 5a 15 V+ 13 MVS 4b PG13)",
+   "coordArea": "Jailhouse Rock",
+   "approx": false,
+   "lat": 34.09376,
+   "lng": -116.16885,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "105957779",
+   "photoUrl": "https://www.mountainproject.com/photo/105957779/the-cp-from-a-little-closer-on-the-approach-wunchs-dihedral-and-the-center-route",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/105957779_medium_1558029930.jpg?cache=1701314930",
+   "title": "The C.P. from a little closer on the approach. 'Wunch's Dihedral' and 'The Center Route' are pretty plainly visible from here.",
+   "breadcrumb": "Colorado > S Platte > Cathedral Spires Area > Cynical Pinnacle",
+   "coordArea": "Cynical Pinnacle",
+   "approx": false,
+   "lat": 39.42059,
+   "lng": -105.25164,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "106056443",
+   "photoUrl": "https://www.mountainproject.com/photo/106056443/pitch-3-layback-city",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106056443_medium_1558468805.jpg?cache=1701315111",
+   "title": "Pitch 3 - Layback city!",
+   "breadcrumb": "Colorado > Boulder > Eldorado Mountain > Mickey Mouse Wall > Perversion ( 5.9 5c 17 VI 17 HVS 5a )",
+   "coordArea": "Mickey Mouse Wall",
+   "approx": false,
+   "lat": 39.91728,
+   "lng": -105.28551,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "127122723",
+   "photoUrl": "https://www.mountainproject.com/photo/127122723/pulling-into-the-low-crux-on-full-sail-photo-by-thor-retzlaff",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/127122723_medium_1729274656.jpg?cache=1786039692",
+   "title": "Pulling into the low crux on Full Sail. Photo by Thor Retzlaff",
+   "breadcrumb": "Maine > -Acadia NP > Great Head > Left Wall > Full Sail ( 5.6 4c 14 V 12 S 4b )",
+   "coordArea": "Left Wall",
+   "approx": false,
+   "lat": 44.32726,
+   "lng": -68.17495,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "204356865",
+   "photoUrl": "https://www.mountainproject.com/photo/204356865/spider-wall-area-joshua-tree-np",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/204356865_medium_1796744527.jpg?cache=1796744532",
+   "title": "Spider Wall Area, Joshua Tree NP",
+   "breadcrumb": "California > Joshua Tree NP > Indian Cove > Indian Cove Campground > Indian Cove Cg West > Spider Wall",
+   "coordArea": "Spider Wall",
+   "approx": false,
+   "lat": 34.09375,
+   "lng": -116.1613,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "201871711",
+   "photoUrl": "https://www.mountainproject.com/photo/201871711/sandor-nagy-working-through-the-upper-dihedral-section-on-the-second-pitch",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/201871711_medium_1760313717.jpg?cache=1760316038",
+   "title": "Sandor Nagy working through the upper dihedral section on the second pitch",
+   "breadcrumb": "Maine > Western Mountains > Chain of Ponds > 4. Natanis Perch > Borderline Hype ( 5.11b 6c 23 VIII- 23 E3 5c )",
+   "coordArea": "4. Natanis Perch",
+   "approx": false,
+   "lat": 45.35568,
+   "lng": -70.6887,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "111300994",
+   "photoUrl": "https://www.mountainproject.com/photo/111300994/hidden-valley-wall-from-the-approach-the-horizontal-dike-on-the-right-near-the-b",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/111300994_medium_1494347139.jpg?cache=1701319159",
+   "title": "Hidden Valley wall from the approach.  The horizontal dike on the right near the base is an identifying feature.",
+   "breadcrumb": "Colorado > Grand Junction Area > Unaweep Canyon > Main Canyon Unaweep Granite > The Access Fund Trailhead > Hidden Valley Wall",
+   "coordArea": "Hidden Valley Wall",
+   "approx": false,
+   "lat": 38.82198,
+   "lng": -108.60371,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "118936041",
+   "photoUrl": "https://www.mountainproject.com/photo/118936041/jon-works-the-roof-move-on-zig-zag",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/118936041_medium_1590529412.jpg?cache=1590535898",
+   "title": "Jon works the roof move on Zig-Zag",
+   "breadcrumb": "Alaska > S Central Alaska > Valdez Area Rock > 43 mile crag > Upper Wall > Zig-Zag ( 5.9 5c 17 VI 17 HVS 5a )",
+   "coordArea": "Upper Wall",
+   "approx": false,
+   "lat": 61.24252,
+   "lng": -145.34501,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "1202169",
+   "photoUrl": "https://www.mountainproject.com/photo/1202169/pulling-around-the-corner-to-start-the-second-to-last-pitch-who-knows-what-numbe",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/1202169_medium_1557525475.jpg?cache=1701314478",
+   "title": "Pulling around the corner to start the second to last pitch (who knows what number it is--all that matters is that's it the best one on the route IMO).",
+   "breadcrumb": "Colorado > Boulder > Eldorado Canyon SP > Redgarden Wall > Redgarden Tower One > Yellow Spur ( 5.9+ 5c 17 VI 17 E1 5a )",
+   "coordArea": "Redgarden Tower One",
+   "approx": false,
+   "lat": 39.93194,
+   "lng": -105.28603,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "124042749",
+   "photoUrl": "https://www.mountainproject.com/photo/124042749/appa-soaking-in-his-fa",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/124042749_medium_1681704215_topo.jpg?cache=1702074339",
+   "title": "Appa soaking in his FA.",
+   "breadcrumb": "Colorado > Denver Metropolitan Area Bouldering And Buildering > Stablility > Appa's Dyno ( V0- 4- )",
+   "coordArea": "Stablility",
+   "approx": false,
+   "lat": 39.95201,
+   "lng": -105.16199,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "201947804",
+   "photoUrl": "https://www.mountainproject.com/photo/201947804/rye-miller-at-the-summit-of-granit-peak-with-peter-pribik",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/201947804_medium_1761259749.jpg?cache=1785971727",
+   "title": "Rye MIller at the summit of granit peak with Peter pribik",
+   "breadcrumb": "Montana > S Central Region > Beartooth Mountains > Granite Peak > Granite Peaks Traverse ( 5.6 4c 14 V 12 S 4b R)",
+   "coordArea": "Granite Peak",
+   "approx": false,
+   "lat": 45.164,
+   "lng": -109.8081,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "201131036",
+   "photoUrl": "https://www.mountainproject.com/photo/201131036/rowan-following",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/201131036_medium_1749523396.jpg?cache=1749563861",
+   "title": "Rowan following.",
+   "breadcrumb": "Maine > -Acadia NP > Dorr Mountain > Unknown ( 5.10d 6b+ 21 VII+ 21 E3 5b )",
+   "coordArea": "Dorr Mountain",
+   "approx": false,
+   "lat": 44.35502,
+   "lng": -68.20905,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "107206137",
+   "photoUrl": "https://www.mountainproject.com/photo/107206137/just-past-the-crux-near-the-middle-of-the-route",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107206137_medium_1494173217.jpg?cache=1742008060",
+   "title": "Just past the crux, near the middle of the route.",
+   "breadcrumb": "Alaska > S Central Alaska > Mat Su Valley Bouldering And Rock > Ravine Lake Climbing Areas > Ravine Lake Main Walls > Notoriously Outspoken ( 5.10+ 6b+ 21 VII+ 20 E3 5b )",
+   "coordArea": "Ravine Lake Main Walls",
+   "approx": false,
+   "lat": 61.8049,
+   "lng": -148.29289,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "201143949",
+   "photoUrl": "https://www.mountainproject.com/photo/201143949/bwbw",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/201143949_medium_1749770508_topo.jpg?cache=1785992710",
+   "title": "BWBW.",
+   "breadcrumb": "Montana > Northwest Region > Kalispell Area > Point of Rocks > Rat Castle > Bullet With Butterfly… ( 5.12b 7b 26 VIII+ 26 E5 6b )",
+   "coordArea": "Rat Castle",
+   "approx": false,
+   "lat": 48.64085,
+   "lng": -114.69108,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "119863389",
+   "photoUrl": "https://www.mountainproject.com/photo/119863389/liv-sending",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/119863389_medium_1604546990.jpg?cache=1760816536",
+   "title": "Liv sending",
+   "breadcrumb": "Montana > Southwest Region > Bozeman Area > Madison River Area > Bear Trap Road Boulders > Diamond Roadside Area > Diamond > Garmonbozia ( V6 7A )",
+   "coordArea": "Diamond",
+   "approx": false,
+   "lat": 45.59371,
+   "lng": -111.56779,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "124831184",
+   "photoUrl": "https://www.mountainproject.com/photo/124831184/at-the-crux-of-the-first-pitch-aug-27-2023",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/124831184_medium_1693184180.jpg?cache=1786078374",
+   "title": "At the crux of the first pitch, Aug. 27, 2023.",
+   "breadcrumb": "Colorado > Alpine Rock > Mt Blue Sky Formerly Mt Evans > Lincoln Lake Slabs > Double Exposure ( 5.10 6b 20 VII- 19 E2 5b )",
+   "coordArea": "Lincoln Lake Slabs",
+   "approx": false,
+   "lat": 39.6178,
+   "lng": -105.6056,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "106330992",
+   "photoUrl": "https://www.mountainproject.com/photo/106330992/mike-w-leading-intuition-122009",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106330992_medium_1494098443.jpg?cache=1701315591",
+   "title": "Mike W. leading Intuition, 1/2/2009.",
+   "breadcrumb": "Colorado > Golden > North Table Mountaingolden Cliffs > Overhang Area > Intuition ( 5.7 5a 15 V+ 13 MVS 4b )",
+   "coordArea": "Overhang Area",
+   "approx": false,
+   "lat": 39.76834,
+   "lng": -105.21612,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "123317448",
+   "photoUrl": "https://www.mountainproject.com/photo/123317448/sparkling-jackass",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/123317448_medium_1666638609.jpg?cache=1666638610",
+   "title": "Sparkling Jackass",
+   "breadcrumb": "Kentucky > Red River Gorge > Natural Bridge Region > Zoo (CLOSED) > New Zoo (CLOSED) > Sparkling Jackass ( 5.12b 7b 26 VIII+ 26 E5 6b )",
+   "coordArea": "New Zoo (CLOSED)",
+   "approx": false,
+   "lat": 37.73279,
+   "lng": -83.66148,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "109255548",
+   "photoUrl": "https://www.mountainproject.com/photo/109255548/devils-doorway-summit",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/109255548_medium_1494343204.jpg?cache=1618343132",
+   "title": "Devil's Doorway \"summit\"",
+   "breadcrumb": "Wisconsin > Baraboo Range > Devil's Lake > East Bluff 05 Potholes Area",
+   "coordArea": "East Bluff 05 Potholes Area",
+   "approx": false,
+   "lat": 43.414,
+   "lng": -89.71984,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "127006532",
+   "photoUrl": "https://www.mountainproject.com/photo/127006532/jah-rock",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/127006532_medium_1727880592_topo.jpg?cache=1786055944",
+   "title": "Jah Rock.",
+   "breadcrumb": "Montana > Northwest Region > Kalispell Area > Stone Hill > Eastside Of The Reservoir > 4 Hold Up Bluffs Area Main Area > Hold Up Above The Road > Jah Rock",
+   "coordArea": "Jah Rock",
+   "approx": false,
+   "lat": 48.79239,
+   "lng": -115.29655,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "122334108",
+   "photoUrl": "https://www.mountainproject.com/photo/122334108/david-woo-on-castner-kegger",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/122334108_medium_1651507225.jpg?cache=1651518088",
+   "title": "David Woo on Castner Kegger",
+   "breadcrumb": "Alaska > Interior Alaskaalaska Range > Delta Range > Bear Creek > Bear Creek crag > Castner Kegger ( 5.8 5b 16 VI- 15 HVS 4c )",
+   "coordArea": "Bear Creek crag",
+   "approx": false,
+   "lat": 63.613,
+   "lng": -145.86329,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "204356829",
+   "photoUrl": "https://www.mountainproject.com/photo/204356829/right-side-of-the-cribbage-boulder",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/204356829_medium_1796743618_topo.jpg?cache=1796743689",
+   "title": "Right side of the Cribbage Boulder",
+   "breadcrumb": "New York > Adirondacks > Chapel Pond Pass > Round Pond Boulders > Cribbage Boulder > Trap Game ( V2-3 5+ )",
+   "coordArea": "Cribbage Boulder",
+   "approx": false,
+   "lat": 44.12582,
+   "lng": -73.72187,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "117566072",
+   "photoUrl": "https://www.mountainproject.com/photo/117566072/view-from-close-to-the-top-across-the-way-is-the-lake-buttress",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/117566072_medium_1565314180.jpg?cache=1568223644",
+   "title": "View from close to the top.  Across the way is the Lake Buttress.",
+   "breadcrumb": "California > Sonora Pass Highway 108 > Pinecrest Lake > Pinecrest Dam Slab > Looks Like a Line ( 5.8 5b 16 VI- 15 HVS 4c PG13)",
+   "coordArea": "Pinecrest Dam Slab",
+   "approx": false,
+   "lat": 38.20082,
+   "lng": -119.98908,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "204356398",
+   "photoUrl": "https://www.mountainproject.com/photo/204356398/dos-equis-south-buttress",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/204356398_medium_1796708241_topo.jpg?cache=1796742120",
+   "title": "Dos Equis South Buttress",
+   "breadcrumb": "California > Joshua Tree NP > Indian Cove > Indian Cove Campground > Indian Cove Cg West > Coronados Equis Wall > Dos Equis Wall > S Buttress ( 5.7 5a 15 V+ 13 MVS 4b )",
+   "coordArea": "Dos Equis Wall",
+   "approx": false,
+   "lat": 34.09371,
+   "lng": -116.16245,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "107212398",
+   "photoUrl": "https://www.mountainproject.com/photo/107212398/fun-jug-haul",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107212398_medium_1494173671.jpg?cache=1701316995",
+   "title": "Fun jug haul.",
+   "breadcrumb": "Colorado > Boulder > Boulder Canyon > Sport Park > Clock Tower > Upper Wall > Big Dipper ( 5.10d 6b+ 21 VII+ 21 E3 5b )",
+   "coordArea": "Upper Wall",
+   "approx": false,
+   "lat": 39.97207,
+   "lng": -105.46336,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "106238987",
+   "photoUrl": "https://www.mountainproject.com/photo/106238987/kia-kahiltna-international-airport",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106238987_medium_1494090681.jpg?cache=1701315438",
+   "title": "KIA - Kahiltna International Airport",
+   "breadcrumb": "Alaska > Interior Alaskaalaska Range > Denali NP",
+   "coordArea": "Denali NP",
+   "approx": false,
+   "lat": 63.0649,
+   "lng": -151.17191,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "111627204",
+   "photoUrl": "https://www.mountainproject.com/photo/111627204/topped-out-and-took-a-picture-of-the-ranch",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/111627204_medium_1494297620.jpg?cache=1702071616",
+   "title": "Topped out and took a picture of the ranch.",
+   "breadcrumb": "Arkansas > North Central Arkansas > Horseshoe Canyon Ranch > E Side > Far East > Orange Crush ( 5.9+ 5c 17 VI 17 E1 5a )",
+   "coordArea": "Far East",
+   "approx": false,
+   "lat": 36.00423,
+   "lng": -93.28429,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "112078669",
+   "photoUrl": "https://www.mountainproject.com/photo/112078669/stone-temple-park-grasshopper-rocks",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/112078669_medium_1494320131.jpg?cache=1760816398",
+   "title": "Stone Temple Park, Grasshopper Rocks",
+   "breadcrumb": "Montana > Southwest Region > Bozeman Area > Castle Mountains",
+   "coordArea": "Castle Mountains",
+   "approx": false,
+   "lat": 46.45272,
+   "lng": -110.75324,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "118139644",
+   "photoUrl": "https://www.mountainproject.com/photo/118139644/the-tunnel-trail-turnoff-from-the-weedpatch-mountain-trail-its-about-a-hundred-y",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/118139644_medium_1576033321.jpg?cache=1702073540",
+   "title": "The Tunnel Trail turnoff from the Weedpatch Mountain Trail. It's about a hundred yards to the tunnel.",
+   "breadcrumb": "N Carolina > Southern Mountains Region > Eagle Rock > Lower Tier",
+   "coordArea": "Lower Tier",
+   "approx": false,
+   "lat": 35.4736,
+   "lng": -82.23673,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "114320859",
+   "photoUrl": "https://www.mountainproject.com/photo/114320859/at-the-crux-just-below-the-anchors",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/114320859_medium_1525142214.jpg?cache=1753417510",
+   "title": "At the crux just below the anchors.",
+   "breadcrumb": "Colorado > Golden > Clear Creek Canyon > Canal Zone > Lambada ( 5.10a/b 6a+ 19 VI+ 19 E2 5b )",
+   "coordArea": "Canal Zone",
+   "approx": false,
+   "lat": 39.75032,
+   "lng": -105.24779,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "118735930",
+   "photoUrl": "https://www.mountainproject.com/photo/118735930/piano-fingers-match",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/118735930_medium_1586187373.jpg?cache=1692308166",
+   "title": "piano fingers match",
+   "breadcrumb": "Maine > -Acadia NP > -MDI Bouldering > Precipice Boulders > Gold ( V8 7B )",
+   "coordArea": "Precipice Boulders",
+   "approx": false,
+   "lat": 44.35052,
+   "lng": -68.18832,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "121228571",
+   "photoUrl": "https://www.mountainproject.com/photo/121228571/face-with-potential-hard-problems-to-the-left-of-the-death-spike-arete",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/121228571_medium_1630341240.jpg?cache=1692308271",
+   "title": "Face with potential hard problems to the left of the Death Spike Arete",
+   "breadcrumb": "Maine > b. Southern Coast > Kenyon Hill Preserve > Two And A Half Bouldermen > Split Boulder",
+   "coordArea": "Split Boulder",
+   "approx": false,
+   "lat": 43.26049,
+   "lng": -70.67955,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "200995119",
+   "photoUrl": "https://www.mountainproject.com/photo/200995119/young-stud",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/200995119_medium_1747699917_topo.jpg?cache=1747743948",
+   "title": "Young Stud.",
+   "breadcrumb": "Maine > -Camden Hills > Barretts Cove Cliff > Young Stud ( 5.6 4c 14 V 12 S 4b PG13)",
+   "coordArea": "Barretts Cove Cliff",
+   "approx": false,
+   "lat": 44.24696,
+   "lng": -69.08472,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "203857474",
+   "photoUrl": "https://www.mountainproject.com/photo/203857474/mhp-dta-close-together-for-top-ropes",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/203857474_medium_1789885065.jpg?cache=1789885707",
+   "title": "MHP & DTA close together for top ropes.",
+   "breadcrumb": "Alaska > S Central Alaska > Mat Su Valley Bouldering And Rock > Ravine Lake Climbing Areas > Ravine Lake Main Walls > Mental Health Project ( 5.9- 5c 17 VI 16 HVS 4c )",
+   "coordArea": "Ravine Lake Main Walls",
+   "approx": false,
+   "lat": 61.8049,
+   "lng": -148.29289,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "111584568",
+   "photoUrl": "https://www.mountainproject.com/photo/111584568/cory",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/111584568_medium_1494295946_topo.jpg?cache=1712762614",
+   "title": "Cory.",
+   "breadcrumb": "Nevada > Southern Nevada > Red Rock Boulders > Sandstone Quarry Boulders > Monstros Gaping Maw > Donkey Lips ( V3-4 6A+ )",
+   "coordArea": "Monstros Gaping Maw",
+   "approx": false,
+   "lat": 36.17095,
+   "lng": -115.45259,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "121799412",
+   "photoUrl": "https://www.mountainproject.com/photo/121799412/stevens-bros-about-to-climb-some-trad",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/121799412_medium_1640203119.jpg?cache=1764020345",
+   "title": "Stevens bros about to climb some trad",
+   "breadcrumb": "Montana > Northwest Region > Missoula Area > Lost Horse",
+   "coordArea": "Lost Horse",
+   "approx": false,
+   "lat": 46.10124,
+   "lng": -114.2538,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "204356404",
+   "photoUrl": "https://www.mountainproject.com/photo/204356404/liz-after-her-first-510-lead",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/204356404_medium_1796708405.jpg?cache=1796708418",
+   "title": "Liz after her first 5.10 lead",
+   "breadcrumb": "Nevada > Southern Nevada > Red Rocks > Second Pullout Calico Ii > The Great Red Book Area > Reservations Required ( 5.10a 6a 18 VI+ 18 E1 5a )",
+   "coordArea": "The Great Red Book Area",
+   "approx": false,
+   "lat": 36.15544,
+   "lng": -115.43461,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "204357307",
+   "photoUrl": "https://www.mountainproject.com/photo/204357307/super-fun-jug-haul-on-high-quality-rock",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/204357307_medium_1796751523.jpg?cache=1796751557",
+   "title": "Super fun jug haul on high quality rock!",
+   "breadcrumb": "California > Joshua Tree NP > Indian Cove > Group Campsites Rd > Group Campsite 5 > Hodgepodge Rock > Hodgepodge Rock North Face > Hodgepodge ( 5.4 4a 12 IV 10 VD 3c R)",
+   "coordArea": "Hodgepodge Rock North Face",
+   "approx": false,
+   "lat": 34.09713,
+   "lng": -116.16051,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "203265923",
+   "photoUrl": "https://www.mountainproject.com/photo/203265923/joe-finishing-up-the-p2-corner",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/203265923_medium_1782748540.jpg?cache=1782751091",
+   "title": "Joe finishing up the p2 corner",
+   "breadcrumb": "Montana > Southwest Region > Bozeman Area > Big Sky Area > Beehive Basin > Beehive Peak > Original Route, aka J… ( 5.10b 6a+ 19 VII- 19 E2 5b )",
+   "coordArea": "Beehive Peak",
+   "approx": false,
+   "lat": 45.35399,
+   "lng": -111.40566,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "106545682",
+   "photoUrl": "https://www.mountainproject.com/photo/106545682/before-the-lil-roof",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106545682_medium_1494119099.jpg?cache=1701315955",
+   "title": "Before the lil' roof.",
+   "breadcrumb": "Colorado > Grand Junction Area > Unaweep Canyon > Gateway Vicinity Aka The West End > Sewemup Mesa > Coyote Ugly, et al. ( 5.10+ 6b+ 21 VII+ 20 E3 5b )",
+   "coordArea": "Sewemup Mesa",
+   "approx": false,
+   "lat": 38.49259,
+   "lng": -108.88521,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "114366209",
+   "photoUrl": "https://www.mountainproject.com/photo/114366209/approach",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/114366209_medium_1526273406.jpg?cache=1764019877",
+   "title": "Approach.",
+   "breadcrumb": "Montana > Northwest Region > Kalispell Area > Testament Slabs",
+   "coordArea": "Testament Slabs",
+   "approx": false,
+   "lat": 48.6697,
+   "lng": -115.56725,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "204356862",
+   "photoUrl": "https://www.mountainproject.com/photo/204356862/the-pit",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/204356862_medium_1796744448_topo.jpg?cache=1796744504",
+   "title": "The Pit",
+   "breadcrumb": "New York > Adirondacks > Chapel Pond Pass > Round Pond Boulders > Cribbage Boulder > Pit ( V0 4 )",
+   "coordArea": "Cribbage Boulder",
+   "approx": false,
+   "lat": 44.12582,
+   "lng": -73.72187,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "113578323",
+   "photoUrl": "https://www.mountainproject.com/photo/113578323/the-maiden",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/113578323_medium_1505227244.jpg?cache=1786373570",
+   "title": "The Maiden.",
+   "breadcrumb": "Colorado > Boulder > Flatirons > South > Maiden",
+   "coordArea": "Maiden",
+   "approx": false,
+   "lat": 39.95002,
+   "lng": -105.28719,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "204356778",
+   "photoUrl": "https://www.mountainproject.com/photo/204356778/palmreader-wall-joshua-tree-np",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/204356778_medium_1796742325.jpg?cache=1796742330",
+   "title": "Palmreader Wall, Joshua Tree NP",
+   "breadcrumb": "California > Joshua Tree NP > Indian Cove > Indian Cove Campground > Indian Cove Cg West > Palmreader Wall",
+   "coordArea": "Palmreader Wall",
+   "approx": false,
+   "lat": 34.09345,
+   "lng": -116.16174,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "108217679",
+   "photoUrl": "https://www.mountainproject.com/photo/108217679/adrienne-kentner-on-the-4th-pitch-of-toto",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/108217679_medium_1494270061.jpg?cache=1701318112",
+   "title": "Adrienne Kentner on the 4th pitch of Toto",
+   "breadcrumb": "Alaska > S Central Alaska > Hatcher Pass > Archangel Valley Sport And Traditional Climbing > Diamond > Toto ( 5.10a/b 6a+ 19 VI+ 19 E2 5b )",
+   "coordArea": "Diamond",
+   "approx": false,
+   "lat": 61.81501,
+   "lng": -149.243,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "124231463",
+   "photoUrl": "https://www.mountainproject.com/photo/124231463/cruxing",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/124231463_medium_1684547819.jpg?cache=1786089803",
+   "title": "cruxing",
+   "breadcrumb": "Alaska > Southeastern Alaskacoastal Range > Sitka > island 2 > neon genesis ( V8 7B )",
+   "coordArea": "island 2",
+   "approx": false,
+   "lat": 57.04406,
+   "lng": -135.34657,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "204356837",
+   "photoUrl": "https://www.mountainproject.com/photo/204356837/healthy-yuccas-at-the-spider-wall-joshua-tree-np",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/204356837_medium_1796743833.jpg?cache=1796743838",
+   "title": "Healthy yuccas at the Spider Wall, Joshua Tree NP",
+   "breadcrumb": "California > Joshua Tree NP > Indian Cove > Indian Cove Campground > Indian Cove Cg West > Spider Wall",
+   "coordArea": "Spider Wall",
+   "approx": false,
+   "lat": 34.09375,
+   "lng": -116.1613,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "119254885",
+   "photoUrl": "https://www.mountainproject.com/photo/119254885/ryan-on-the-sa-of-princess-peach",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/119254885_medium_1595359028.jpg?cache=1764019773",
+   "title": "Ryan on the SA of Princess Peach",
+   "breadcrumb": "Montana > Northwest Region > Kalispell Area > Stone Hill > Westside Of The Reservoir > S of the Bridge > 1 - N Sector > 3 Mario Land Boulders > Yoshi's Island > Princess Peach ( V2 5+ )",
+   "coordArea": "Yoshi's Island",
+   "approx": false,
+   "lat": 48.82743,
+   "lng": -115.27603,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "202203025",
+   "photoUrl": "https://www.mountainproject.com/photo/202203025/jonathan-white-enjoying-some-early-season-alpine-aiding-on-alpine-start",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/202203025_medium_1765154244.jpg?cache=1785955153",
+   "title": "Jonathan White enjoying some early season alpine aiding on Alpine Start.",
+   "breadcrumb": "Alaska > Interior Alaskaalaska Range > Denali NP > Ruth Gorge > Mt Dickey > Alpine Start ( 5.9+ 5c 17 VI 17 E1 5a )",
+   "coordArea": "Mt Dickey",
+   "approx": false,
+   "lat": 62.95864,
+   "lng": -150.69263,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "119407932",
+   "photoUrl": "https://www.mountainproject.com/photo/119407932/second-pitch-of-boi-oi-oi-ing",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/119407932_medium_1597784185.jpg?cache=1729015781",
+   "title": "Second pitch of Boi-oi-oi-ing!",
+   "breadcrumb": "California > Eastern Sierra > Mammoth Lakes Area > Rock Creek > Patricia Bowl > Orange Pillar > Boi-oi-oi-ing! ( 5.10a 6a 18 VI+ 18 E1 5a )",
+   "coordArea": "Orange Pillar",
+   "approx": false,
+   "lat": 37.4631,
+   "lng": -118.7459,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "108923776",
+   "photoUrl": "https://www.mountainproject.com/photo/108923776/tsaina-river-gorge-wall",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/108923776_medium_1494300700.jpg?cache=1701318470",
+   "title": "Tsaina River Gorge Wall.",
+   "breadcrumb": "Alaska > S Central Alaska > Valdez Area Rock > Tsaina River Gorge Wall > Face In The Crowd ( 5.7 5a 15 V+ 13 MVS 4b )",
+   "coordArea": "Tsaina River Gorge Wall",
+   "approx": false,
+   "lat": 61.20813,
+   "lng": -145.4701,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "106538043",
+   "photoUrl": "https://www.mountainproject.com/photo/106538043/pat-on-the-cruxy-horizontal-traverse-photo-by-ty-gittins",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106538043_medium_1494118299.jpg?cache=1760816510",
+   "title": "Pat on the cruxy horizontal traverse. Photo by Ty Gittins.",
+   "breadcrumb": "Montana > Southwest Region > Bozeman Area > Gallatin Canyon > E Side > Ashes Of Stone Buttress > Bozeman Beautiful ( 5.10d 6b+ 21 VII+ 21 E3 5b PG13)",
+   "coordArea": "Ashes Of Stone Buttress",
+   "approx": false,
+   "lat": 45.41818,
+   "lng": -111.22899,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "108377928",
+   "photoUrl": "https://www.mountainproject.com/photo/108377928/doug-tries-something-57-or-58-perhaps",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/108377928_medium_1494279727.jpg?cache=1701318238",
+   "title": "Doug tries something 5.7 or 5.8 perhaps.",
+   "breadcrumb": "Colorado > Golden > Clear Creek Canyon > Prestige Worldwide Wall > Slabs Direct ( 5.6 4c 14 V 12 S 4b )",
+   "coordArea": "Prestige Worldwide Wall",
+   "approx": false,
+   "lat": 39.74216,
+   "lng": -105.3448,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "119267940",
+   "photoUrl": "https://www.mountainproject.com/photo/119267940/princess-peach-v2",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/119267940_medium_1595607945.jpg?cache=1764019783",
+   "title": "Princess Peach V2",
+   "breadcrumb": "Montana > Northwest Region > Kalispell Area > Stone Hill > Westside Of The Reservoir > S of the Bridge > 1 - N Sector > 3 - Mario Land Boulders",
+   "coordArea": "3 - Mario Land Boulders",
+   "approx": false,
+   "lat": 48.82732,
+   "lng": -115.27603,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "106417346",
+   "photoUrl": "https://www.mountainproject.com/photo/106417346/discipline",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106417346_medium_1494106888.jpg?cache=1701315747",
+   "title": "Discipline.",
+   "breadcrumb": "Colorado > Boulder > Flatirons > Central > Box > Discipline ( 5.12b 7b 26 VIII+ 26 E5 6b )",
+   "coordArea": "Box",
+   "approx": false,
+   "lat": 39.9746,
+   "lng": -105.2905,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "126772721",
+   "photoUrl": "https://www.mountainproject.com/photo/126772721/paul-disdier-on-dark-side-of-the-rainbow-v4",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/126772721_medium_1724626652.jpg?cache=1786053868",
+   "title": "Paul Disdier on Dark Side Of The Rainbow V4",
+   "breadcrumb": "Alaska > Southeastern Alaskacoastal Range > Juneau > Juneau Bouldering Areas > Fish Creek Knob Boulders > The Black Slab Of Death > Dark Side Of The Rainbow ( V4 6B )",
+   "coordArea": "The Black Slab Of Death",
+   "approx": false,
+   "lat": 58.27907,
+   "lng": -134.54833,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "107236809",
+   "photoUrl": "https://www.mountainproject.com/photo/107236809/nick-stayner-near-the-crux-ryan-minton-photo",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107236809_medium_1494175404.jpg?cache=1760816562",
+   "title": "Nick Stayner near the crux. Ryan Minton photo.",
+   "breadcrumb": "Montana > Southwest Region > Bozeman Area > Gallatin Canyon > W Side > Gallatin Tower > Soft in the Middle ( 5.11c 6c+ 24 VIII- 24 E4 6a )",
+   "coordArea": "Gallatin Tower",
+   "approx": false,
+   "lat": 45.41689,
+   "lng": -111.2342,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "108094040",
+   "photoUrl": "https://www.mountainproject.com/photo/108094040/erotic-dome-east-face-joshua-tree-np",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/108094040_medium_1494262543.jpg?cache=1701318001",
+   "title": "Erotic Dome (East Face), Joshua Tree NP",
+   "breadcrumb": "California > Joshua Tree NP > Quail Springs Area > Erotic Dome",
+   "coordArea": "Erotic Dome",
+   "approx": false,
+   "lat": 34.03935,
+   "lng": -116.18781,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "121115817",
+   "photoUrl": "https://www.mountainproject.com/photo/121115817/climbing-the-easy-flake-below-the-crux-of-sales-pitch-photo-credit-sam-stein",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/121115817_medium_1628196971.jpg?cache=1705104919",
+   "title": "Climbing the easy flake below the crux of sales pitch <br> Photo Credit: Sam Stein",
+   "breadcrumb": "Maine > -Clifton Crags > Eagle Bluff > Practice Wall Right > Sales Pitch ( 5.11c 6c+ 24 VIII- 24 E4 6a )",
+   "coordArea": "Practice Wall Right",
+   "approx": false,
+   "lat": 44.79257,
+   "lng": -68.49764,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "107441649",
+   "photoUrl": "https://www.mountainproject.com/photo/107441649/mike-vice-gettin-loose-on-the-land-that-gill-forgot",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107441649_medium_1494189597.jpg?cache=1579806243",
+   "title": "Mike Vice gettin' loose on The Land That Gill Forgot.",
+   "breadcrumb": "Colorado > Durango > Sailing Hawks > Petrified Area > Skully Boulder > Land That Gill Forgot ( V5+ 6C+ )",
+   "coordArea": "Skully Boulder",
+   "approx": false,
+   "lat": 37.3097,
+   "lng": -107.8849,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "203888374",
+   "photoUrl": "https://www.mountainproject.com/photo/203888374/walking-up-and-seeing-the-main-crack-on-the-colonel",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/203888374_medium_1790369844.jpg?cache=1790384868",
+   "title": "Walking up and seeing the main crack on The Colonel",
+   "breadcrumb": "Maine > h. Bangor Area > Dedham Bouldering > Deadham Railroad > General Boulders > Colonel",
+   "coordArea": "Colonel",
+   "approx": false,
+   "lat": 44.68658,
+   "lng": -68.59144,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "106584006",
+   "photoUrl": "https://www.mountainproject.com/photo/106584006/the-butt-scum-rest",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106584006_medium_1494122572.jpg?cache=1661881314",
+   "title": "The butt scum rest.",
+   "breadcrumb": "Colorado > Grand Junction Area > Bang's Canyon > Mica Mines Wall Or Bangs Canyon Sport Cliff > Bang & Blame ( 5.12b 7b 26 VIII+ 26 E5 6b )",
+   "coordArea": "Mica Mines Wall Or Bangs Canyon Sport Cliff",
+   "approx": false,
+   "lat": 38.97812,
+   "lng": -108.6322,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "110219717",
+   "photoUrl": "https://www.mountainproject.com/photo/110219717/crimpin-and-searching-for-the-top",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/110219717_medium_1494368493.jpg?cache=1761484513",
+   "title": "Crimpin and searching for the top.",
+   "breadcrumb": "Montana > Southwest Region > Bozeman Area > Gallatin Canyon > Greek Creek And Surroundings > Sagebrush Point Boulders > Big Sky Grit > Flakey Goodness ( V1 5 )",
+   "coordArea": "Big Sky Grit",
+   "approx": false,
+   "lat": 45.05998,
+   "lng": -111.18899,
+   "addedOn": "2026-12-08",
+   "usedOn": []
   }
  ],
  "failures": {
@@ -136686,7 +138314,10 @@
   "110369661": 1,
   "108332312": 1,
   "106606280": 1,
-  "112466112": 1
+  "112466112": 1,
+  "112456212": 1,
+  "106244732": 1,
+  "110711100": 1
  },
  "regions": {
   "105708961": {
