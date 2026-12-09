@@ -28410,6 +28410,11 @@
    "lat": 35.7894,
    "lng": -106.21067,
    "name": null
+  },
+  "https://www.mountainproject.com/area/107292435/diamondback-south": {
+   "lat": 49.4367,
+   "lng": -119.56187,
+   "name": null
   }
  },
  "rejected": {
@@ -139729,6 +139734,84 @@
    "approx": false,
    "lat": 36.02788,
    "lng": -115.46107,
+   "addedOn": "2026-12-09",
+   "usedOn": []
+  },
+  {
+   "id": "105917587",
+   "photoUrl": "https://www.mountainproject.com/photo/105917587/an-overview-of-the-fisher-towers",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/105917587_medium_1557941929.jpg?cache=1794444368",
+   "title": "An overview of the Fisher Towers.",
+   "breadcrumb": "Utah > Southeast Utah > Grand County > Fisher Towers > Oracle",
+   "coordArea": "Oracle",
+   "approx": false,
+   "lat": 38.72085,
+   "lng": -109.29684,
+   "addedOn": "2026-12-09",
+   "usedOn": []
+  },
+  {
+   "id": "106153947",
+   "photoUrl": "https://www.mountainproject.com/photo/106153947/lou-at-sunrise",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106153947_medium_1559060006.jpg?cache=1736880129",
+   "title": "Lou at sunrise.",
+   "breadcrumb": "Colorado > Gunnison > Black Canyon Of The Gunnison > N Rim Routes > N Chasm View Wall > Hallucinogen Wall ( 5.10 6b 20 VII- 19 E2 5b A3 R)",
+   "coordArea": "N Chasm View Wall",
+   "approx": false,
+   "lat": 38.582,
+   "lng": -107.70883,
+   "addedOn": "2026-12-09",
+   "usedOn": []
+  },
+  {
+   "id": "109981786",
+   "photoUrl": "https://www.mountainproject.com/photo/109981786/great-exposure-on-the-west-ridge-of-pigeon-spire",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/109981786_medium_1494366838.jpg?cache=1768365936",
+   "title": "Great exposure on the west ridge of Pigeon Spire",
+   "breadcrumb": "International > N America > Canada > British Columbia > Columbia-Shushwap > Bugaboos > Pigeon Spire",
+   "coordArea": "Pigeon Spire",
+   "approx": false,
+   "lat": 50.7189,
+   "lng": -116.785,
+   "addedOn": "2026-12-09",
+   "usedOn": []
+  },
+  {
+   "id": "111214049",
+   "photoUrl": "https://www.mountainproject.com/photo/111214049/kristi-at-the-belay-anchors-for-the-first-part-of-monkey-space-this-is-in-the-ca",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/111214049_medium_1494343131.jpg?cache=1778891320",
+   "title": "Kristi at the belay anchors for the first part of Monkey Space. This is in the cave at the back of the monkey's head.",
+   "breadcrumb": "Oregon > Central Oregon > Smith Rock > (s) Monkey Face > Monkey Space ( 5.11b 6c 23 VIII- 23 E3 5c )",
+   "coordArea": "(s) Monkey Face",
+   "approx": false,
+   "lat": 44.37053,
+   "lng": -121.14363,
+   "addedOn": "2026-12-09",
+   "usedOn": []
+  },
+  {
+   "id": "114493458",
+   "photoUrl": "https://www.mountainproject.com/photo/114493458/the-second-pitch-of-the-spring-510b",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/114493458_medium_1529275670.jpg?cache=1665096086",
+   "title": "The second pitch of The Spring - 5.10b",
+   "breadcrumb": "New York > Gunks > Trapps > The Yellow Wall And The Seasons > Spring-Winter ( 5.9 5c 17 VI 17 HVS 5a )",
+   "coordArea": "The Yellow Wall And The Seasons",
+   "approx": false,
+   "lat": 41.74756,
+   "lng": -74.17576,
+   "addedOn": "2026-12-09",
+   "usedOn": []
+  },
+  {
+   "id": "115193816",
+   "photoUrl": "https://www.mountainproject.com/photo/115193816/south-and-east-face-of-diamondback",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/115193816_medium_1536771291_topo.jpg?cache=1748273518",
+   "title": "South and East Face of Diamondback",
+   "breadcrumb": "International > N America > Canada > British Columbia > Okanagan > Skaha Bluffs > Southern Crags > Diamondback > Diamondback South > Tan ( 5.9 5c 17 VI 17 HVS 5a )",
+   "coordArea": "Diamondback South",
+   "approx": false,
+   "lat": 49.4367,
+   "lng": -119.56187,
    "addedOn": "2026-12-09",
    "usedOn": []
   }
