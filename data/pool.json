@@ -28415,6 +28415,21 @@
    "lat": 49.4367,
    "lng": -119.56187,
    "name": null
+  },
+  "https://www.mountainproject.com/area/107408798/great-white-throne": {
+   "lat": 37.26107,
+   "lng": -112.94116,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/105746737/palisade-mountain": {
+   "lat": 40.43666,
+   "lng": -105.31171,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/105734111/indian-rock-park": {
+   "lat": 37.89214,
+   "lng": -122.27301,
+   "name": null
   }
  },
  "rejected": {
@@ -78650,7 +78665,9 @@
    "lat": 39.9318,
    "lng": -105.28121,
    "addedOn": "2026-11-15",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-09"
+   ]
   },
   {
    "id": "109650937",
@@ -91942,7 +91959,9 @@
    "lat": 45.9129,
    "lng": -112.3288,
    "addedOn": "2026-11-20",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-09"
+   ]
   },
   {
    "id": "203924915",
@@ -94175,7 +94194,9 @@
    "lat": 45.88999,
    "lng": -94.57029,
    "addedOn": "2026-11-21",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-09"
+   ]
   },
   {
    "id": "107528352",
@@ -108545,7 +108566,9 @@
    "lat": 40.40708,
    "lng": -105.5356,
    "addedOn": "2026-11-26",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-09"
+   ]
   },
   {
    "id": "106527870",
@@ -122898,7 +122921,9 @@
    "lat": 35.84398,
    "lng": -93.04625,
    "addedOn": "2026-12-01",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-09"
+   ]
   },
   {
    "id": "114328048",
@@ -139812,6 +139837,110 @@
    "approx": false,
    "lat": 49.4367,
    "lng": -119.56187,
+   "addedOn": "2026-12-09",
+   "usedOn": []
+  },
+  {
+   "id": "106279128",
+   "photoUrl": "https://www.mountainproject.com/photo/106279128/the-high-spur-robbers-roost-ut",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106279128_medium_1494093852.jpg?cache=1763049649",
+   "title": "The high spur. Robbers Roost, UT.",
+   "breadcrumb": "Utah",
+   "coordArea": "Utah",
+   "approx": false,
+   "lat": 40.65659,
+   "lng": -111.76966,
+   "addedOn": "2026-12-09",
+   "usedOn": []
+  },
+  {
+   "id": "106701989",
+   "photoUrl": "https://www.mountainproject.com/photo/106701989/daniel-mcclure-fa-of-false-determination-photo-goomba-john-sanders-james-crump-c",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106701989_medium_1494133463.jpg?cache=1794836095",
+   "title": "Daniel McClure, FA of False Determination, Photo Goomba John Sanders, James Crump Collection. <br> False Determination, 5.11, 1978, Enchanted Rock, Texas",
+   "breadcrumb": "Texas > Enchanted Rock State Natural Area",
+   "coordArea": "Enchanted Rock State Natural Area",
+   "approx": false,
+   "lat": 30.5032,
+   "lng": -98.8213,
+   "addedOn": "2026-12-09",
+   "usedOn": []
+  },
+  {
+   "id": "106701991",
+   "photoUrl": "https://www.mountainproject.com/photo/106701991/climber-on-torpedo",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106701991_medium_1494133464.jpg?cache=1719419793",
+   "title": "Climber on Torpedo",
+   "breadcrumb": "Arizona > Northern Arizona > Sycamore Canyon > Paradise Forks > Davidson Wall",
+   "coordArea": "Davidson Wall",
+   "approx": false,
+   "lat": 35.1388,
+   "lng": -112.02461,
+   "addedOn": "2026-12-09",
+   "usedOn": []
+  },
+  {
+   "id": "107414693",
+   "photoUrl": "https://www.mountainproject.com/photo/107414693/brian-cabe-following-the-3rd-pitch",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107414693_medium_1494187505.jpg?cache=1790819380",
+   "title": "Brian Cabe following the 3rd pitch",
+   "breadcrumb": "Utah > Southwest Utah > Zion NP > Great White Throne > S Face Diagonal ( 5.9 5c 17 VI 17 HVS 5a PG13)",
+   "coordArea": "Great White Throne",
+   "approx": false,
+   "lat": 37.26107,
+   "lng": -112.94116,
+   "addedOn": "2026-12-09",
+   "usedOn": []
+  },
+  {
+   "id": "107519271",
+   "photoUrl": "https://www.mountainproject.com/photo/107519271/the-approach-slabs-photo-by-tim-baer",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107519271_medium_1494194827.jpg?cache=1781814024",
+   "title": "The Approach Slabs.  Photo by Tim Baer",
+   "breadcrumb": "Nevada > Southern Nevada > Red Rocks > Juniper Canyon > Brownstone Wall",
+   "coordArea": "Brownstone Wall",
+   "approx": false,
+   "lat": 36.11483,
+   "lng": -115.4957,
+   "addedOn": "2026-12-09",
+   "usedOn": []
+  },
+  {
+   "id": "108306738",
+   "photoUrl": "https://www.mountainproject.com/photo/108306738/saddle-tower-and-fairview-wall",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/108306738_medium_1494275179.jpg?cache=1701318186",
+   "title": "Saddle Tower and Fairview Wall.",
+   "breadcrumb": "Colorado > Estes Park Valley > Big Thompson Canyon > Palisade Mountain",
+   "coordArea": "Palisade Mountain",
+   "approx": false,
+   "lat": 40.43666,
+   "lng": -105.31171,
+   "addedOn": "2026-12-09",
+   "usedOn": []
+  },
+  {
+   "id": "113784568",
+   "photoUrl": "https://www.mountainproject.com/photo/113784568/from-pg-57-of-rock-climbing-western-oregon-mtn-n-air-books-harold-hall-leading-t",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/113784568_medium_1509810860.jpg?cache=1702072710",
+   "title": "from pg. 57 of Rock Climbing Western Oregon, Mtn. 'N Air Books. Harold Hall leading the first on-site ascent of the Peregrine Traverse, Pitch 2 in heavy cloud cover, August 1997. This was our third pioneered route on Acker that August after completing Maltese Falcon and Black Magic. g orton",
+   "breadcrumb": "Oregon > Southwest Oregon > Acker Rock > Peregrine Traverse ( 5.7 5a 15 V+ 13 MVS 4b )",
+   "coordArea": "Acker Rock",
+   "approx": false,
+   "lat": 43.05188,
+   "lng": -122.64633,
+   "addedOn": "2026-12-09",
+   "usedOn": []
+  },
+  {
+   "id": "120396367",
+   "photoUrl": "https://www.mountainproject.com/photo/120396367/cool-to-look-at-how-it-was-back-in-1809",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/120396367_medium_1615846901.jpg?cache=1772207854",
+   "title": "Cool to look at how it was back in 1809",
+   "breadcrumb": "California > San Francisco Bay Area > E Bay Area > Berkeley > Indian Rock Park",
+   "coordArea": "Indian Rock Park",
+   "approx": false,
+   "lat": 37.89214,
+   "lng": -122.27301,
    "addedOn": "2026-12-09",
    "usedOn": []
   }
