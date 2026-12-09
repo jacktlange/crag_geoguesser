@@ -28080,6 +28080,21 @@
    "lat": 45.05998,
    "lng": -111.18899,
    "name": null
+  },
+  "https://www.mountainproject.com/area/120081238/gravity-boulder": {
+   "lat": 39.33605,
+   "lng": -110.74023,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/106492815/whites-ledge": {
+   "lat": 44.09467,
+   "lng": -71.22605,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/109432465/as-de-pique": {
+   "lat": 47.65043,
+   "lng": -69.73471,
+   "name": null
   }
  },
  "rejected": {
@@ -28641,7 +28656,8 @@
   "107102971": "filtered: ice, mixed, or snow route (grade or area)",
   "105879780": "filtered: ice, mixed, or snow route (grade or area)",
   "114559922": "filtered: ice, mixed, or snow route (grade or area)",
-  "111956729": "filtered: ice, mixed, or snow route (grade or area)"
+  "111956729": "filtered: ice, mixed, or snow route (grade or area)",
+  "114503723": "filtered: looks like a map, topo, or drawing (caption)"
  },
  "photos": [
   {
@@ -138016,6 +138032,84 @@
    "approx": false,
    "lat": 45.05998,
    "lng": -111.18899,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "106066799",
+   "photoUrl": "https://www.mountainproject.com/photo/106066799/mike-on-the-2nd-hold-of-the-problem-this-problem-comes-up-the-upper-face-section",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106066799_medium_1558470217.jpg?cache=1765433178",
+   "title": "Mike on the 2nd hold of the problem.  This problem comes up the upper face section a couple of feet to the left of the bright orange section.",
+   "breadcrumb": "Utah > Central Utah > Triassic > Land Of A Thousand Boulders > Gravity Boulder > Good ( V4 6B )",
+   "coordArea": "Gravity Boulder",
+   "approx": false,
+   "lat": 39.33605,
+   "lng": -110.74023,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "111056146",
+   "photoUrl": "https://www.mountainproject.com/photo/111056146/trying-to-hang-on-for-the-crux",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/111056146_medium_1494338846.jpg?cache=1780583032",
+   "title": "Trying to hang on for the crux",
+   "breadcrumb": "Arkansas > Northeast Arkansas Region > Jamestown Crag > Amateur Route Area > Grunge Fest ( 5.11c/d 7a 24 VIII 25 E4 6a )",
+   "coordArea": "Amateur Route Area",
+   "approx": false,
+   "lat": 35.66603,
+   "lng": -91.75768,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "113060628",
+   "photoUrl": "https://www.mountainproject.com/photo/113060628/half-way-up-pine-line",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/113060628_medium_1496343339.jpg?cache=1702072468",
+   "title": "Half way up pine line.",
+   "breadcrumb": "California > Yosemite NP > Yosemite Valley > Valley N Side > B. El Capitan > 1. Base Routes > Southwest Base > Moby Dick And Pterodactyl Terrace > Pine Line ( 5.7 5a 15 V+ 13 MVS 4b )",
+   "coordArea": "Moby Dick And Pterodactyl Terrace",
+   "approx": false,
+   "lat": 37.72875,
+   "lng": -119.63724,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "113720820",
+   "photoUrl": "https://www.mountainproject.com/photo/113720820/david-lottmann-jams-up-the-crack-pitch-on-a-beautiful-fall-day",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/113720820_medium_1508333509.jpg?cache=1791163509",
+   "title": "David Lottmann jams up the crack pitch on a beautiful Fall day.",
+   "breadcrumb": "New Hampshire > Wm Bartlett Jackson Area > White's Ledge > Endeavor ( 5.7+ 5a 15 V+ 13 MVS 4b )",
+   "coordArea": "White's Ledge",
+   "approx": false,
+   "lat": 44.09467,
+   "lng": -71.22605,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "118038596",
+   "photoUrl": "https://www.mountainproject.com/photo/118038596/pulling-the-crux",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/118038596_medium_1573646475.jpg?cache=1742847986",
+   "title": "pulling the crux",
+   "breadcrumb": "International > N America > Canada > Quebec > Bas Saint Laurent > Saint Andre De Kamouraska > L'Amphitheatre > 07. As de pique > Moby Dick ( 5.11b 6c 23 VIII- 23 E3 5c )",
+   "coordArea": "07. As de pique",
+   "approx": false,
+   "lat": 47.65043,
+   "lng": -69.73471,
+   "addedOn": "2026-12-08",
+   "usedOn": []
+  },
+  {
+   "id": "122032662",
+   "photoUrl": "https://www.mountainproject.com/photo/122032662/josh-leading-skinny-dip",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/122032662_medium_1646285200.jpg?cache=1794414952",
+   "title": "Josh leading Skinny Dip",
+   "breadcrumb": "Utah > Southeast Utah > San Juan County > Indian Creek > Beach > Skinny Dip ( 5.9 5c 17 VI 17 HVS 5a )",
+   "coordArea": "Beach",
+   "approx": false,
+   "lat": 38.16148,
+   "lng": -109.58228,
    "addedOn": "2026-12-08",
    "usedOn": []
   }
