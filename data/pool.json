@@ -28665,6 +28665,16 @@
    "lat": 37.51821,
    "lng": -118.57169,
    "name": null
+  },
+  "https://www.mountainproject.com/area/105874281/palisades-state-park": {
+   "lat": 43.6901,
+   "lng": -96.5147,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/123903230/white-bowser-boulder": {
+   "lat": 33.98052,
+   "lng": -117.39545,
+   "name": null
   }
  },
  "rejected": {
@@ -141478,6 +141488,84 @@
    "approx": false,
    "lat": 41.73755,
    "lng": -74.18693,
+   "addedOn": "2026-12-09",
+   "usedOn": []
+  },
+  {
+   "id": "105794026",
+   "photoUrl": "https://www.mountainproject.com/photo/105794026/the-upper-stripes-of-childhoods",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/105794026_medium_1557856518.jpg?cache=1708125597",
+   "title": "the upper stripes of childhoods",
+   "breadcrumb": "Colorado > S Platte > Big Rock Candy Mountain > Childhood's End ( 5.12- 7a+ 25 VIII+ 25 E5 6a R)",
+   "coordArea": "Big Rock Candy Mountain",
+   "approx": false,
+   "lat": 39.1314,
+   "lng": -105.32229,
+   "addedOn": "2026-12-09",
+   "usedOn": []
+  },
+  {
+   "id": "105960460",
+   "photoUrl": "https://www.mountainproject.com/photo/105960460/overview",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/105960460_medium_1558030253.jpg?cache=1701314935",
+   "title": "Overview",
+   "breadcrumb": "S Dakota > E Side SD > Palisades SP",
+   "coordArea": "Palisades SP",
+   "approx": false,
+   "lat": 43.6901,
+   "lng": -96.5147,
+   "addedOn": "2026-12-09",
+   "usedOn": []
+  },
+  {
+   "id": "106040310",
+   "photoUrl": "https://www.mountainproject.com/photo/106040310/seneca-creek-in-evening-fall-colors",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106040310_medium_1558466056.jpg?cache=1737500826",
+   "title": "Seneca Creek in evening fall colors.",
+   "breadcrumb": "W Virginia > Seneca Rocks",
+   "coordArea": "Seneca Rocks",
+   "approx": false,
+   "lat": 38.8338,
+   "lng": -79.3663,
+   "addedOn": "2026-12-09",
+   "usedOn": []
+  },
+  {
+   "id": "110268372",
+   "photoUrl": "https://www.mountainproject.com/photo/110268372/1973-jim-bridwell-george-homer-and-nancy-richard-machardy-brit-campsite",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/110268372_medium_1494369596.jpg?cache=1769313209",
+   "title": "1973 Jim Bridwell ,George Homer and Nancy ,Richard MacHardy ... Brit Campsite.",
+   "breadcrumb": "California > Yosemite NP",
+   "coordArea": "Yosemite NP",
+   "approx": false,
+   "lat": 37.73967,
+   "lng": -119.57294,
+   "addedOn": "2026-12-09",
+   "usedOn": []
+  },
+  {
+   "id": "111355869",
+   "photoUrl": "https://www.mountainproject.com/photo/111355869/hensel-up-high",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/111355869_medium_1494348920.jpg?cache=1679417200",
+   "title": "Hensel up high.",
+   "breadcrumb": "California > Inland Empire > Riverside Area > Mt Rubidoux > Wild W Area > White Bowser Boulder > White Bowser ( V6 7A )",
+   "coordArea": "White Bowser Boulder",
+   "approx": false,
+   "lat": 33.98052,
+   "lng": -117.39545,
+   "addedOn": "2026-12-09",
+   "usedOn": []
+  },
+  {
+   "id": "118077157",
+   "photoUrl": "https://www.mountainproject.com/photo/118077157/evening-light-from-lower-precipice-lake-sept-2017",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/118077157_medium_1574433735.jpg?cache=1747255522",
+   "title": "Evening light from Lower Precipice Lake - Sept 2017",
+   "breadcrumb": "California > High Sierra",
+   "coordArea": "High Sierra",
+   "approx": false,
+   "lat": 37.27549,
+   "lng": -118.6765,
    "addedOn": "2026-12-09",
    "usedOn": []
   }
