@@ -28675,6 +28675,11 @@
    "lat": 33.98052,
    "lng": -117.39545,
    "name": null
+  },
+  "https://www.mountainproject.com/area/107838875/the-dungeon": {
+   "lat": 39.51707,
+   "lng": -105.39664,
+   "name": null
   }
  },
  "rejected": {
@@ -29243,7 +29248,8 @@
   "121966329": "filtered: ice, mixed, or snow route (grade or area)",
   "122019782": "filtered: ice, mixed, or snow route (grade or area)",
   "105937109": "filtered: ice or snow (caption)",
-  "110003244": "filtered: ice or snow (caption)"
+  "110003244": "filtered: ice or snow (caption)",
+  "113438182": "filtered: ice or snow (caption)"
  },
  "photos": [
   {
@@ -40036,7 +40042,9 @@
    "lat": 40.86956,
    "lng": -74.46406,
    "addedOn": "2026-11-03",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-10"
+   ]
   },
   {
    "id": "114000324",
@@ -52381,7 +52389,9 @@
    "lat": 38.236,
    "lng": -80.8553,
    "addedOn": "2026-11-07",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-10"
+   ]
   },
   {
    "id": "106152834",
@@ -64256,7 +64266,9 @@
    "lat": 37.7323,
    "lng": -119.56492,
    "addedOn": "2026-11-11",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-10"
+   ]
   },
   {
    "id": "112853184",
@@ -91021,7 +91033,9 @@
    "lat": 48.99027,
    "lng": -120.18882,
    "addedOn": "2026-11-20",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-10"
+   ]
   },
   {
    "id": "120395352",
@@ -130268,7 +130282,9 @@
    "lat": 39.63494,
    "lng": -76.64893,
    "addedOn": "2026-12-05",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-10"
+   ]
   },
   {
    "id": "106255537",
@@ -141567,6 +141583,84 @@
    "lat": 37.27549,
    "lng": -118.6765,
    "addedOn": "2026-12-09",
+   "usedOn": []
+  },
+  {
+   "id": "105872193",
+   "photoUrl": "https://www.mountainproject.com/photo/105872193/kayte-knower-midway-on-upper-d-flake-route-can-be-seen-to-the-right",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/105872193_medium_1557935844.jpg?cache=1741284265",
+   "title": "Kayte Knower midway on Upper D. Flake Route can be seen to the right.",
+   "breadcrumb": "Wisconsin > Baraboo Range > Devil's Lake > East Bluff 04 East Rampart > Pedestal Buttress > Upper Diagonal ( 5.9 5c 17 VI 17 HVS 5a )",
+   "coordArea": "Pedestal Buttress",
+   "approx": false,
+   "lat": 43.41359,
+   "lng": -89.71252,
+   "addedOn": "2026-12-10",
+   "usedOn": []
+  },
+  {
+   "id": "106672935",
+   "photoUrl": "https://www.mountainproject.com/photo/106672935/plush-bivy-20-ft-from-the-top-well-worth-an-extra-night",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106672935_medium_1494130890.jpg?cache=1766343754",
+   "title": "Plush bivy 20 ft from the top.  Well worth an extra night.",
+   "breadcrumb": "California > Yosemite NP > Yosemite Valley > Valley S Side > Leaning Tower Area > Leaning Tower > W Face ( 5.7 5a 15 V+ 13 MVS 4b C2)",
+   "coordArea": "Leaning Tower",
+   "approx": false,
+   "lat": 37.71281,
+   "lng": -119.64769,
+   "addedOn": "2026-12-10",
+   "usedOn": []
+  },
+  {
+   "id": "108368861",
+   "photoUrl": "https://www.mountainproject.com/photo/108368861/in-the-crux-on-tanuki-vying-for-the-2nd-ascent",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/108368861_medium_1494279114.jpg?cache=1749009107",
+   "title": "In the crux on Tanuki vying for the 2nd ascent.",
+   "breadcrumb": "Colorado > S Platte > Staunton SP > Staunton Rocks > Dungeon > Tanuki ( 5.13 8a 29 X- 30 E7 6c )",
+   "coordArea": "Dungeon",
+   "approx": false,
+   "lat": 39.51707,
+   "lng": -105.39664,
+   "addedOn": "2026-12-10",
+   "usedOn": []
+  },
+  {
+   "id": "112386595",
+   "photoUrl": "https://www.mountainproject.com/photo/112386595/photo-tyler-casey-wwwtylercaseyphotosquarespacecom",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/112386595_medium_1494301891.jpg?cache=1757615663",
+   "title": "Photo: Tyler Casey <br>  <br> www.tylercaseyphoto.squarespace.com",
+   "breadcrumb": "Utah > Southwest Utah > Saint George > Welcome Springs > Cathedral > Speaking In Tongues ( 5.12b 7b 26 VIII+ 26 E5 6b )",
+   "coordArea": "Cathedral",
+   "approx": false,
+   "lat": 37.10116,
+   "lng": -113.89875,
+   "addedOn": "2026-12-10",
+   "usedOn": []
+  },
+  {
+   "id": "115419493",
+   "photoUrl": "https://www.mountainproject.com/photo/115419493/michael-swarts-putting-in-work-from-far-away",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/115419493_medium_1539531810.jpg?cache=1749095092",
+   "title": "Michael Swarts putting in work from far away",
+   "breadcrumb": "New Hampshire > Rumney > Orange Crush > Predator ( 5.13b 8a 29 IX+ 30 E7 6c )",
+   "coordArea": "Orange Crush",
+   "approx": false,
+   "lat": 43.80293,
+   "lng": -71.83513,
+   "addedOn": "2026-12-10",
+   "usedOn": []
+  },
+  {
+   "id": "124572278",
+   "photoUrl": "https://www.mountainproject.com/photo/124572278/mike-on-the-steep-shared-start-for-levee-moby-dickclosed-project-and-the-barnacl",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/124572278_medium_1689100961.jpg?cache=1786075774",
+   "title": "Mike on the steep shared start for Levee, Moby Dick(closed project) and The Barnacle",
+   "breadcrumb": "Washington > Central West Cascades Seattle > Skykomish Valley > Index > Cheeks > (1) Upper Cheeks > (c) The Beach > When the Levee Breaks ( 5.11- 6c 22 VIII- 22 E3 5c )",
+   "coordArea": "(c) The Beach",
+   "approx": false,
+   "lat": 47.82399,
+   "lng": -121.56549,
+   "addedOn": "2026-12-10",
    "usedOn": []
   }
  ],
