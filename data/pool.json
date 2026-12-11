@@ -28940,6 +28940,16 @@
    "lat": 40.0682,
    "lng": -75.22034,
    "name": null
+  },
+  "https://www.mountainproject.com/area/105847819/the-dungeon": {
+   "lat": 35.86907,
+   "lng": -106.35692,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/105796582/diablo-canyon": {
+   "lat": 35.80517,
+   "lng": -106.13898,
+   "name": null
   }
  },
  "rejected": {
@@ -29512,7 +29522,8 @@
   "113438182": "filtered: ice or snow (caption)",
   "203755942": "filtered: looks like a map, topo, or drawing (caption)",
   "106355459": "filtered: ice or snow (caption)",
-  "122139064": "filtered: ice, mixed, or snow route (grade or area)"
+  "122139064": "filtered: ice, mixed, or snow route (grade or area)",
+  "106761923": "filtered: ice, mixed, or snow route (grade or area)"
  },
  "photos": [
   {
@@ -143223,6 +143234,84 @@
    "approx": false,
    "lat": 40.0682,
    "lng": -75.22034,
+   "addedOn": "2026-12-10",
+   "usedOn": []
+  },
+  {
+   "id": "1203198",
+   "photoUrl": "https://www.mountainproject.com/photo/1203198/marga-powell-pulling-onto-the-chicken-heads-on-the-first-pitch",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/1203198_medium_1557526359.jpg?cache=1784656488",
+   "title": "Marga Powell pulling onto the chicken heads on the first pitch.",
+   "breadcrumb": "Colorado > Boulder > Boulder Canyon > Dome > Owl ( 5.7+ 5a 15 V+ 13 MVS 4b )",
+   "coordArea": "Dome",
+   "approx": false,
+   "lat": 40.0139,
+   "lng": -105.30787,
+   "addedOn": "2026-12-10",
+   "usedOn": []
+  },
+  {
+   "id": "105861861",
+   "photoUrl": "https://www.mountainproject.com/photo/105861861/angela-arp-pauses-to-find-some-crystals-for-her-feet-halfway-up-pitch-one",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/105861861_medium_1557864873.jpg?cache=1708129233",
+   "title": "Angela Arp pauses to find some crystals for her feet halfway up pitch one.",
+   "breadcrumb": "S Dakota > Custer SP > Sylvan Lake > Outlets > Outer Outlet > Conn Diagonal ( 5.7 5a 15 V+ 13 MVS 4b )",
+   "coordArea": "Outer Outlet",
+   "approx": false,
+   "lat": 43.84828,
+   "lng": -103.56827,
+   "addedOn": "2026-12-10",
+   "usedOn": []
+  },
+  {
+   "id": "107029742",
+   "photoUrl": "https://www.mountainproject.com/photo/107029742/jenna-lupia-cruising-through-the-bottom-of-meltdown",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107029742_medium_1494160301.jpg?cache=1779673236",
+   "title": "Jenna Lupia cruising through the bottom of Meltdown",
+   "breadcrumb": "New Mexico > Los Alamos White Rock > Dungeon",
+   "coordArea": "Dungeon",
+   "approx": false,
+   "lat": 35.86907,
+   "lng": -106.35692,
+   "addedOn": "2026-12-10",
+   "usedOn": []
+  },
+  {
+   "id": "107252198",
+   "photoUrl": "https://www.mountainproject.com/photo/107252198/paintbrush-photo-by-blitzo",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107252198_medium_1494176521.jpg?cache=1777225524",
+   "title": "Paintbrush. <br> Photo by Blitzo.",
+   "breadcrumb": "California > Eastern Sierra > Bishop Area > Buttermilk Country",
+   "coordArea": "Buttermilk Country",
+   "approx": false,
+   "lat": 37.32799,
+   "lng": -118.57762,
+   "addedOn": "2026-12-10",
+   "usedOn": []
+  },
+  {
+   "id": "110315022",
+   "photoUrl": "https://www.mountainproject.com/photo/110315022/just-after-getting-on-the-face-from-the-horizontal-horn-start-which-i-recommend-",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/110315022_medium_1494370741_topo.jpg?cache=1761168482",
+   "title": "Just after getting on the face from the \"horizontal horn\" start, which I recommend. Stay right of large gully.",
+   "breadcrumb": "Colorado > Boulder > Flatirons > North > First Flatiron > E Face N Side ( 5.3 3+ 10 III 9 VD 3a R)",
+   "coordArea": "First Flatiron",
+   "approx": false,
+   "lat": 39.9908,
+   "lng": -105.2928,
+   "addedOn": "2026-12-10",
+   "usedOn": []
+  },
+  {
+   "id": "110842801",
+   "photoUrl": "https://www.mountainproject.com/photo/110842801/morning-after-climbing-at-diablo-canyon",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/110842801_medium_1494355591.jpg?cache=1775661596",
+   "title": "Morning after climbing at Diablo Canyon",
+   "breadcrumb": "New Mexico > Santa Fe Area > Diablo Canyon",
+   "coordArea": "Diablo Canyon",
+   "approx": false,
+   "lat": 35.80517,
+   "lng": -106.13898,
    "addedOn": "2026-12-10",
    "usedOn": []
   }
