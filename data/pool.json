@@ -29220,6 +29220,16 @@
    "lat": 38.11825,
    "lng": -81.13169,
    "name": null
+  },
+  "https://www.mountainproject.com/area/105799050/big-rock-area": {
+   "lat": 33.84151,
+   "lng": -117.16667,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/105956324/superratic-pillar": {
+   "lat": 44.14305,
+   "lng": -107.25785,
+   "name": null
   }
  },
  "rejected": {
@@ -48382,7 +48392,9 @@
    "lat": 25.74726,
    "lng": -80.20564,
    "addedOn": "2026-11-06",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-11"
+   ]
   },
   {
    "id": "113016587",
@@ -63103,7 +63115,7 @@
   {
    "id": "111754566",
    "photoUrl": "https://www.mountainproject.com/photo/111754566/the-final-crack-that-takes-you-to-the-top-of-the-final-pitch",
-   "imageUrl": "https://mountainproject.com/assets/photos/climb/111754566_medium_1494302942.jpg?cache=1794151971",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/111754566_medium_1494302942.jpg?cache=1796387008",
    "title": "The final crack that takes you to the top of the final pitch.",
    "breadcrumb": "Kentucky > Red River Gorge > Northern Gorge > Eagle Point Buttress > Foxfire ( 5.7 5a 15 V+ 13 MVS 4b R)",
    "coordArea": "Eagle Point Buttress",
@@ -63111,7 +63123,9 @@
    "lat": 37.82621,
    "lng": -83.5621,
    "addedOn": "2026-11-10",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-11"
+   ]
   },
   {
    "id": "113376914",
@@ -89395,7 +89409,9 @@
    "lat": 39.9312,
    "lng": -105.28518,
    "addedOn": "2026-11-19",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-11"
+   ]
   },
   {
    "id": "106918934",
@@ -89668,7 +89684,9 @@
    "lat": 64.73659,
    "lng": -150.73238,
    "addedOn": "2026-11-19",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-11"
+   ]
   },
   {
    "id": "107313806",
@@ -135360,7 +135378,9 @@
    "lat": 48.16136,
    "lng": -121.63795,
    "addedOn": "2026-12-07",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-11"
+   ]
   },
   {
    "id": "107049232",
@@ -144966,6 +144986,84 @@
    "approx": false,
    "lat": 38.11825,
    "lng": -81.13169,
+   "addedOn": "2026-12-11",
+   "usedOn": []
+  },
+  {
+   "id": "1301423",
+   "photoUrl": "https://www.mountainproject.com/photo/1301423/painted-wall-porcelain-arete-etc",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/1301423_medium_1557850459.jpg?cache=1783343443",
+   "title": "Painted Wall, Porcelain Arete, etc.",
+   "breadcrumb": "Colorado > Gunnison > Black Canyon Of The Gunnison",
+   "coordArea": "Black Canyon Of The Gunnison",
+   "approx": false,
+   "lat": 38.57701,
+   "lng": -107.73207,
+   "addedOn": "2026-12-11",
+   "usedOn": []
+  },
+  {
+   "id": "105929615",
+   "photoUrl": "https://www.mountainproject.com/photo/105929615/the-lake-on-a-hazy-day-lake-perris-sra",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/105929615_medium_1557950752.jpg?cache=1734753895",
+   "title": "The lake on a hazy day, Lake Perris SRA",
+   "breadcrumb": "California > Inland Empire > Perris Area > Lake Perris SRA > Big Rock Area",
+   "coordArea": "Big Rock Area",
+   "approx": false,
+   "lat": 33.84151,
+   "lng": -117.16667,
+   "addedOn": "2026-12-11",
+   "usedOn": []
+  },
+  {
+   "id": "106497280",
+   "photoUrl": "https://www.mountainproject.com/photo/106497280/the-western-shoulder-of-lone-pine-peak-feels-a-little-lunar-mount-leconte-right-",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106497280_medium_1494114372.jpg?cache=1749052788",
+   "title": "The western shoulder of Lone Pine Peak feels a little lunar. Mount LeConte (right) and the Corcoran Pinnacles in the background.",
+   "breadcrumb": "California > High Sierra > 14 Whitney Surrounding Peaks > Lone Pine Peak",
+   "coordArea": "Lone Pine Peak",
+   "approx": false,
+   "lat": 36.5616,
+   "lng": -118.2251,
+   "addedOn": "2026-12-11",
+   "usedOn": []
+  },
+  {
+   "id": "106748638",
+   "photoUrl": "https://www.mountainproject.com/photo/106748638/the-fishers-and-la-sals",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106748638_medium_1494137609.jpg?cache=1773712823",
+   "title": "The Fishers and La Sals",
+   "breadcrumb": "Utah > Southeast Utah > Grand County > Fisher Towers",
+   "coordArea": "Fisher Towers",
+   "approx": false,
+   "lat": 38.724,
+   "lng": -109.3083,
+   "addedOn": "2026-12-11",
+   "usedOn": []
+  },
+  {
+   "id": "111099847",
+   "photoUrl": "https://www.mountainproject.com/photo/111099847/k-town-boulder-l-gtr-angler-v2105880426-amtrak-v4107934901-feels-like-grit-v8105",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/111099847_medium_1494339973_topo.jpg?cache=1794525048",
+   "title": "K-Town Boulder <br> L-&gt;R  <br> <a href='https://www.mountainproject.com/route/105880426/the-angler'>Angler V2</a> <br> <a href='https://www.mountainproject.com/route/107934901/amtrak'>Amtrak V4</a> <br> <a href='https://www.mountainproject.com/route/105938571/feels-like-grit'>Feels Like Grit V8</a> <br> <a href='https://www.mountainproject.com/route/107937786/shit'>Shit V4</a> <br> <a href='https://www.mountainproject.com/route/107937793/k-town'>K-Town V4</a> <br> <a href='https://www.mountainproject.com/route/107177426/k-town-v1-right'>K-Town V1 Left V1</a> <br> <a href='https://www.mountainproject.com/route/107177419/k-town-v1-left'>K-Town V1 Right V1</a> <br> <a href='https://www.mountainproject.com/route/107937799/b-town'>B-Town V3</a> <br> Downclimb",
+   "breadcrumb": "Utah > Central Utah > Joe's Valley > Left Fork > Riverside Boulders > B-Town ( V2- 5+ )",
+   "coordArea": "Riverside Boulders",
+   "approx": false,
+   "lat": 39.27864,
+   "lng": -111.22785,
+   "addedOn": "2026-12-11",
+   "usedOn": []
+  },
+  {
+   "id": "119649911",
+   "photoUrl": "https://www.mountainproject.com/photo/119649911/debbie-entering-the-crux",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/119649911_medium_1601403832.jpg?cache=1778691997",
+   "title": "Debbie entering the crux",
+   "breadcrumb": "Wyoming > Ten Sleep Canyon > Valhalla > Superratic Pillar > Kyberspace ( 5.13a 7c+ 29 IX+ 29 E6 6c )",
+   "coordArea": "Superratic Pillar",
+   "approx": false,
+   "lat": 44.14305,
+   "lng": -107.25785,
    "addedOn": "2026-12-11",
    "usedOn": []
   }
