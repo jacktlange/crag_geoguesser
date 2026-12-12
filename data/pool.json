@@ -29460,6 +29460,21 @@
    "lat": 33.0128,
    "lng": -116.97782,
    "name": null
+  },
+  "https://www.mountainproject.com/area/105894876/mount-darwin": {
+   "lat": 37.16689,
+   "lng": -118.6715,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/105714345/middle-marker": {
+   "lat": 43.88241,
+   "lng": -103.46227,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/105841123/swan-slab": {
+   "lat": 37.74499,
+   "lng": -119.5999,
+   "name": null
   }
  },
  "rejected": {
@@ -30046,7 +30061,8 @@
   "112787763": "filtered: ice, mixed, or snow route (grade or area)",
   "125610530": "filtered: ice, mixed, or snow route (grade or area)",
   "114519553": "filtered: ice or snow (caption)",
-  "112571316": "filtered: ice, mixed, or snow route (grade or area)"
+  "112571316": "filtered: ice, mixed, or snow route (grade or area)",
+  "105976276": "filtered: ice, mixed, or snow route (grade or area)"
  },
  "photos": [
   {
@@ -45641,7 +45657,7 @@
   {
    "id": "204165976",
    "photoUrl": "https://www.mountainproject.com/photo/204165976/devolution-of-man-tuesday-2026-05-19-big-sur-california",
-   "imageUrl": "https://mountainproject.com/assets/photos/climb/204165976_medium_1793855298.jpg?cache=1793856931",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/204165976_medium_1793855298.jpg?cache=1794239564",
    "title": "Devolution of man? Tuesday, 2026-05-19 | Big Sur, California",
    "breadcrumb": "California > Central Coast > Big Sur",
    "coordArea": "Big Sur",
@@ -45649,7 +45665,9 @@
    "lat": 35.8386,
    "lng": -121.4012,
    "addedOn": "2026-11-05",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-12"
+   ]
   },
   {
    "id": "109021354",
@@ -53030,7 +53048,9 @@
    "lat": 37.71848,
    "lng": -119.70799,
    "addedOn": "2026-11-07",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-12"
+   ]
   },
   {
    "id": "114947905",
@@ -94060,7 +94080,9 @@
    "lat": 39.94304,
    "lng": -105.2884,
    "addedOn": "2026-11-20",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-12"
+   ]
   },
   {
    "id": "124766150",
@@ -114862,7 +114884,7 @@
   {
    "id": "204314330",
    "photoUrl": "https://www.mountainproject.com/photo/204314330/nick-navigating-the-p2-crux",
-   "imageUrl": "https://mountainproject.com/assets/photos/climb/204314330_medium_1795834639.jpg?cache=1795834641",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/204314330_medium_1795834639.jpg?cache=1796054030",
    "title": "Nick navigating the p2 crux",
    "breadcrumb": "Georgia > N E Georgia Region > Turtle > Main Wall > Blood Shot Eyes ( 5.10 6b 20 VII- 19 E2 5b )",
    "coordArea": "Main Wall",
@@ -114870,7 +114892,9 @@
    "lat": 34.72794,
    "lng": -83.37032,
    "addedOn": "2026-11-28",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-12"
+   ]
   },
   {
    "id": "125611837",
@@ -136787,7 +136811,9 @@
    "lat": 41.74756,
    "lng": -74.17576,
    "addedOn": "2026-12-07",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-12"
+   ]
   },
   {
    "id": "200529168",
@@ -146679,6 +146705,97 @@
    "approx": false,
    "lat": 33.0128,
    "lng": -116.97782,
+   "addedOn": "2026-12-12",
+   "usedOn": []
+  },
+  {
+   "id": "106420036",
+   "photoUrl": "https://www.mountainproject.com/photo/106420036/brooke-climbing-the-third-pitch-dihedral-in-excellent-form",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106420036_medium_1494107094.jpg?cache=1732590356",
+   "title": "Brooke climbing the third pitch dihedral in excellent form.",
+   "breadcrumb": "Colorado > Boulder > Eldorado Canyon SP > Redgarden Wall > Redgarden Tower One > Yellow Spur ( 5.9+ 5c 17 VI 17 E1 5a )",
+   "coordArea": "Redgarden Tower One",
+   "approx": false,
+   "lat": 39.93194,
+   "lng": -105.28603,
+   "addedOn": "2026-12-12",
+   "usedOn": []
+  },
+  {
+   "id": "107642248",
+   "photoUrl": "https://www.mountainproject.com/photo/107642248/leaving-the-evolution-basin-after-an-evening-storm-mt-huxley-the-last-summit-in-",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107642248_medium_1494202002.jpg?cache=1749228477",
+   "title": "Leaving the Evolution Basin after an evening storm. Mt Huxley, the last summit in the traverse, is the main peak in the background.",
+   "breadcrumb": "California > High Sierra > 08 Bishop Pass Evolution > Mt Darwin",
+   "coordArea": "Mt Darwin",
+   "approx": false,
+   "lat": 37.16689,
+   "lng": -118.6715,
+   "addedOn": "2026-12-12",
+   "usedOn": []
+  },
+  {
+   "id": "108063407",
+   "photoUrl": "https://www.mountainproject.com/photo/108063407/becky-and-harrison-on-a-chilly-day",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/108063407_medium_1494260605.jpg?cache=1774373603",
+   "title": "Becky and Harrison on a chilly day",
+   "breadcrumb": "S Dakota > The Needles Of Rushmore > Mount Rushmore National Memorial > Magna Carta > Marker > Middle Marker > Deja' Vu Prophecy ( 5.10c 6b 20 VII 20 E2 5b )",
+   "coordArea": "Middle Marker",
+   "approx": false,
+   "lat": 43.88241,
+   "lng": -103.46227,
+   "addedOn": "2026-12-12",
+   "usedOn": []
+  },
+  {
+   "id": "108314841",
+   "photoUrl": "https://www.mountainproject.com/photo/108314841/surprisingly-huge-cave-near-pipe-dream",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/108314841_medium_1494275638.jpg?cache=1758637244",
+   "title": "surprisingly huge cave near pipe dream",
+   "breadcrumb": "Utah > Central Utah > Maple Canyon > Right Fork > Pipe Dream",
+   "coordArea": "Pipe Dream",
+   "approx": false,
+   "lat": 39.56569,
+   "lng": -111.69639,
+   "addedOn": "2026-12-12",
+   "usedOn": []
+  },
+  {
+   "id": "108727016",
+   "photoUrl": "https://www.mountainproject.com/photo/108727016/stroken-the-chicken-and-surrounding-routes",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/108727016_medium_1494294313.jpg?cache=1729299110",
+   "title": "Stroken' the Chicken and surrounding routes",
+   "breadcrumb": "Washington > Central Region > Frenchman Coulee Vantage > Echo Basin > Sunshine Wall > (c) King Pins > Stroken' the Chicken ( 5.7 5a 15 V+ 13 MVS 4b )",
+   "coordArea": "(c) King Pins",
+   "approx": false,
+   "lat": 47.0231,
+   "lng": -119.97494,
+   "addedOn": "2026-12-12",
+   "usedOn": []
+  },
+  {
+   "id": "112002595",
+   "photoUrl": "https://www.mountainproject.com/photo/112002595/when-i-dragged-my-mom-up-the-gully-one-of-my-favorite-photos-i-have-taken-while-",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/112002595_medium_1494315827.jpg?cache=1771516167",
+   "title": "When I dragged my mom up the gully. One of my favorite photos I have taken while climbing.",
+   "breadcrumb": "California > Yosemite NP > Yosemite Valley > Valley N Side > Yosemite Falls Area > A. Swan Slab > Swan Slab Gully ( 5.6 4c 14 V 12 S 4b )",
+   "coordArea": "A. Swan Slab",
+   "approx": false,
+   "lat": 37.74499,
+   "lng": -119.5999,
+   "addedOn": "2026-12-12",
+   "usedOn": []
+  },
+  {
+   "id": "201847887",
+   "photoUrl": "https://www.mountainproject.com/photo/201847887/route-overlay-the-grack-center",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/201847887_medium_1760055928.jpg?cache=1795478832",
+   "title": "Route Overlay The Grack Center.",
+   "breadcrumb": "California > Yosemite NP > Yosemite Valley > Valley S Side > Glacier Point Apron > 3. The Grack Area > Grack - Center ( 5.6 4c 14 V 12 S 4b )",
+   "coordArea": "3. The Grack Area",
+   "approx": false,
+   "lat": 37.72993,
+   "lng": -119.56355,
    "addedOn": "2026-12-12",
    "usedOn": []
   }
