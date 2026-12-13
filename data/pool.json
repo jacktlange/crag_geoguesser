@@ -29475,6 +29475,11 @@
    "lat": 37.74499,
    "lng": -119.5999,
    "name": null
+  },
+  "https://www.mountainproject.com/area/111663812/warm-up-traverse-area": {
+   "lat": 39.65102,
+   "lng": -105.1866,
+   "name": null
   }
  },
  "rejected": {
@@ -146796,6 +146801,84 @@
    "approx": false,
    "lat": 37.72993,
    "lng": -119.56355,
+   "addedOn": "2026-12-12",
+   "usedOn": []
+  },
+  {
+   "id": "105937400",
+   "photoUrl": "https://www.mountainproject.com/photo/105937400/even-when-soloing-at-zion-you-can-sometimes-have-company",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/105937400_medium_1557951870.jpg?cache=1790202422",
+   "title": "Even when soloing at Zion you can sometimes have company!",
+   "breadcrumb": "Utah > Southwest Utah > Zion NP",
+   "coordArea": "Zion NP",
+   "approx": false,
+   "lat": 37.25928,
+   "lng": -112.97265,
+   "addedOn": "2026-12-12",
+   "usedOn": []
+  },
+  {
+   "id": "108851317",
+   "photoUrl": "https://www.mountainproject.com/photo/108851317/fiddlin-in-another-thin-wire-1994",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/108851317_medium_1494297972.jpg?cache=1702796138",
+   "title": "Fiddlin' in another thin wire. 1994",
+   "breadcrumb": "Utah > Wasatch Range > Central Wasatch > Little Cottonwood Canyon > Green Adjective Gully > Green Adjective ( 5.9+ 5c 17 VI 17 E1 5a )",
+   "coordArea": "Green Adjective Gully",
+   "approx": false,
+   "lat": 40.5741,
+   "lng": -111.7543,
+   "addedOn": "2026-12-12",
+   "usedOn": []
+  },
+  {
+   "id": "109576076",
+   "photoUrl": "https://www.mountainproject.com/photo/109576076/ben-zeigerhaag-onsighting",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/109576076_medium_1494354061.jpg?cache=1781552174",
+   "title": "Ben ZeigerHaag onsighting",
+   "breadcrumb": "California > Yosemite NP > Yosemite Valley > Valley S Side > Sentinel Creek Area > Manana ( 5.10d 6b+ 21 VII+ 21 E3 5b )",
+   "coordArea": "Sentinel Creek Area",
+   "approx": false,
+   "lat": 37.72396,
+   "lng": -119.60637,
+   "addedOn": "2026-12-12",
+   "usedOn": []
+  },
+  {
+   "id": "111376632",
+   "photoUrl": "https://www.mountainproject.com/photo/111376632/the-left-crack-v0111376618-part-of-a-warm-up-traverse-v1106042568-high-gravity-a",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/111376632_medium_1494349577_topo.jpg?cache=1701319199",
+   "title": "<a href='https://www.mountainproject.com/route/111376618/the-left-crack'>The Left Crack, V0</a>;  <br> <a href='https://www.mountainproject.com/route/106042568/part-of-a-warmup-traverse'>Part of a Warm-up Traverse, V1+</a>; <br> <a href='https://www.mountainproject.com/route/106042265/slots'>High Gravity aka Slots, V4</a>;  <br> <a href='https://www.mountainproject.com/route/106360348/terribilita'>Terribilitá, V4+</a>.",
+   "breadcrumb": "Colorado > Morrisonevergreenlittleton > Morrison Boulders > Dark Side > Warm Up Traverse Area > Left Crack ( V0 4 )",
+   "coordArea": "Warm Up Traverse Area",
+   "approx": false,
+   "lat": 39.65102,
+   "lng": -105.1866,
+   "addedOn": "2026-12-12",
+   "usedOn": []
+  },
+  {
+   "id": "112869396",
+   "photoUrl": "https://www.mountainproject.com/photo/112869396/sarah-michaels-makes-a-long-clip-in-preparation-for-the-impending-crux-of-39supe",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/112869396_medium_1494319427.jpg?cache=1758666767",
+   "title": "Sarah Michaels makes a long clip in preparation for the impending crux of &#39;Supercruiser&#39; <br>  <br> Photo by Jacob Bodkin",
+   "breadcrumb": "Texas > Austin Area > Reimers Ranch > Sex Canyon > Super Cruiser ( 5.13a 7c+ 29 IX+ 29 E6 6c )",
+   "coordArea": "Sex Canyon",
+   "approx": false,
+   "lat": 30.36309,
+   "lng": -98.12424,
+   "addedOn": "2026-12-12",
+   "usedOn": []
+  },
+  {
+   "id": "113616099",
+   "photoUrl": "https://www.mountainproject.com/photo/113616099/eric-leading",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/113616099_medium_1506027988.jpg?cache=1764656905",
+   "title": "eric leading",
+   "breadcrumb": "Minnesota > N Shore Rock > Tettegouche Sp North Shore > Palisade Head > Soli Deo Gloria ( 5.12a 7a+ 25 VIII+ 25 E5 6a )",
+   "coordArea": "Palisade Head",
+   "approx": false,
+   "lat": 47.32016,
+   "lng": -91.21086,
    "addedOn": "2026-12-12",
    "usedOn": []
   }
