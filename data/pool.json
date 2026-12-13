@@ -29785,6 +29785,16 @@
    "lat": 37.52662,
    "lng": -118.57462,
    "name": null
+  },
+  "https://www.mountainproject.com/area/107340314/big-wall": {
+   "lat": 44.158,
+   "lng": -71.68536,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/109455297/sunset-alley": {
+   "lat": 37.13387,
+   "lng": -113.84426,
+   "name": null
   }
  },
  "rejected": {
@@ -148493,6 +148503,84 @@
    "lat": 42.07115,
    "lng": -73.06671,
    "addedOn": "2026-12-12",
+   "usedOn": []
+  },
+  {
+   "id": "107029537",
+   "photoUrl": "https://www.mountainproject.com/photo/107029537/tehipite-dome-middle-fork-of-the-kings-river-canyon",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107029537_medium_1494160284.jpg?cache=1750709493",
+   "title": "Tehipite Dome, Middle Fork of The Kings River Canyon.",
+   "breadcrumb": "California > Sequoia Kings Canyon Np > Kings Canyon",
+   "coordArea": "Kings Canyon",
+   "approx": false,
+   "lat": 36.7893,
+   "lng": -118.67289,
+   "addedOn": "2026-12-13",
+   "usedOn": []
+  },
+  {
+   "id": "109405323",
+   "photoUrl": "https://www.mountainproject.com/photo/109405323/entering-the-11-section-of-p2",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/109405323_medium_1494349177.jpg?cache=1765547345",
+   "title": "entering the 11- section of p2",
+   "breadcrumb": "New Hampshire > Cannon Cliff > Big Wall > Benedictus/Masterpiece ( 5.11c 6c+ 24 VIII- 24 E4 6a )",
+   "coordArea": "Big Wall",
+   "approx": false,
+   "lat": 44.158,
+   "lng": -71.68536,
+   "addedOn": "2026-12-13",
+   "usedOn": []
+  },
+  {
+   "id": "109407885",
+   "photoUrl": "https://www.mountainproject.com/photo/109407885/route-overlay-for-mythical-kings-and-iguanas",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/109407885_medium_1494349270.jpg?cache=1749484338",
+   "title": "Route Overlay for Mythical Kings And Iguanas",
+   "breadcrumb": "Utah > Southwest Utah > Zion NP > Watchman > Mythical Kings & Iguanas ( 5.10- 6a 18 VI+ 18 E1 5a )",
+   "coordArea": "Watchman",
+   "approx": false,
+   "lat": 37.18464,
+   "lng": -112.97954,
+   "addedOn": "2026-12-13",
+   "usedOn": []
+  },
+  {
+   "id": "111615443",
+   "photoUrl": "https://www.mountainproject.com/photo/111615443/buddy-mike-following-the-5th-pitch-definitely-doing-the-uprising-next-time",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/111615443_medium_1494297076.jpg?cache=1778078970",
+   "title": "buddy Mike following the 5th pitch. definitely doing the uprising next time.",
+   "breadcrumb": "California > Yosemite NP > Yosemite Valley > Lower Merced River Canyon > Ba. The Rostrum > N Face ( 5.11c 6c+ 24 VIII- 24 E4 6a )",
+   "coordArea": "Ba. The Rostrum",
+   "approx": false,
+   "lat": 37.71848,
+   "lng": -119.70799,
+   "addedOn": "2026-12-13",
+   "usedOn": []
+  },
+  {
+   "id": "114416408",
+   "photoUrl": "https://www.mountainproject.com/photo/114416408/sunset-alley-51918",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/114416408_medium_1527531572.jpg?cache=1771799299",
+   "title": "Sunset Alley <br> 5/19/18",
+   "breadcrumb": "Utah > Southwest Utah > Saint George > Beaver Dam Rd > Sunset Alley",
+   "coordArea": "Sunset Alley",
+   "approx": false,
+   "lat": 37.13387,
+   "lng": -113.84426,
+   "addedOn": "2026-12-13",
+   "usedOn": []
+  },
+  {
+   "id": "116509515",
+   "photoUrl": "https://www.mountainproject.com/photo/116509515/sawyer-trying-hard",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/116509515_medium_1549248144.jpg?cache=1784397173",
+   "title": "Sawyer trying hard",
+   "breadcrumb": "Kentucky > Red River Gorge > Pmrp Pendergrass Murray Recreational Preserve > Drive-Bob Parking > Drive-By Crag > Breakfast Burrito ( 5.10c/d 6b+ 21 VII+ 21 E3 5b )",
+   "coordArea": "Drive-By Crag",
+   "approx": false,
+   "lat": 37.65291,
+   "lng": -83.72495,
+   "addedOn": "2026-12-13",
    "usedOn": []
   }
  ],
