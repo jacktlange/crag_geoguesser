@@ -29795,6 +29795,11 @@
    "lat": 37.13387,
    "lng": -113.84426,
    "name": null
+  },
+  "https://www.mountainproject.com/area/111467527/jumble-hotel": {
+   "lat": 41.14541,
+   "lng": -74.16459,
+   "name": null
   }
  },
  "rejected": {
@@ -41144,7 +41149,9 @@
    "lat": 40.9693,
    "lng": -75.11129,
    "addedOn": "2026-11-03",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-13"
+   ]
   },
   {
    "id": "106447887",
@@ -65781,7 +65788,9 @@
    "lat": 42.08358,
    "lng": -113.72075,
    "addedOn": "2026-11-11",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-13"
+   ]
   },
   {
    "id": "126591605",
@@ -77636,7 +77645,9 @@
    "lat": 34.04385,
    "lng": -116.14306,
    "addedOn": "2026-11-14",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-13"
+   ]
   },
   {
    "id": "106659896",
@@ -83617,7 +83628,9 @@
    "lat": 34.0013,
    "lng": -106.99046,
    "addedOn": "2026-11-17",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-13"
+   ]
   },
   {
    "id": "114074234",
@@ -140690,7 +140703,9 @@
    "lat": 35.04632,
    "lng": -82.70837,
    "addedOn": "2026-12-09",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-13"
+   ]
   },
   {
    "id": "1202086",
@@ -148580,6 +148595,84 @@
    "approx": false,
    "lat": 37.65291,
    "lng": -83.72495,
+   "addedOn": "2026-12-13",
+   "usedOn": []
+  },
+  {
+   "id": "106109621",
+   "photoUrl": "https://www.mountainproject.com/photo/106109621/dan-levison-starting-the-business-on-the-crunch-photo-by-bill-trull",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106109621_medium_1558649173.jpg?cache=1701315221",
+   "title": "Dan Levison starting the business on The Crunch.  Photo by Bill Trull.",
+   "breadcrumb": "Colorado > Boulder > Eldorado Canyon SP > Redgarden Wall > Redgarden Below Lower Ramp > Captain Crunch ( 5.13a/b 8a 29 IX+ 29 E7 6c )",
+   "coordArea": "Redgarden Below Lower Ramp",
+   "approx": false,
+   "lat": 39.9309,
+   "lng": -105.28548,
+   "addedOn": "2026-12-13",
+   "usedOn": []
+  },
+  {
+   "id": "107393885",
+   "photoUrl": "https://www.mountainproject.com/photo/107393885/at-the-top-before-sunset",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107393885_medium_1494186116.jpg?cache=1773712132",
+   "title": "at the top before sunset",
+   "breadcrumb": "Utah > Southeast Utah > San Juan County > Indian Creek > Broken Tooth > Inflictor ( 5.12- 7a+ 25 VIII+ 25 E5 6a )",
+   "coordArea": "Broken Tooth",
+   "approx": false,
+   "lat": 38.10072,
+   "lng": -109.56618,
+   "addedOn": "2026-12-13",
+   "usedOn": []
+  },
+  {
+   "id": "108692445",
+   "photoUrl": "https://www.mountainproject.com/photo/108692445/nearing-the-top-of-route-66",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/108692445_medium_1494293213.jpg?cache=1795536796",
+   "title": "Nearing the top of Route 66",
+   "breadcrumb": "California > Joshua Tree NP > Wonderland Of Rocks > Wonderland North > North Wonderland Approach > Gilligan's Island > Mary Ann's Face > Route 66 ( 5.4 4a 12 IV 10 VD 3c )",
+   "coordArea": "Mary Ann's Face",
+   "approx": false,
+   "lat": 34.05664,
+   "lng": -116.17796,
+   "addedOn": "2026-12-13",
+   "usedOn": []
+  },
+  {
+   "id": "110044115",
+   "photoUrl": "https://www.mountainproject.com/photo/110044115/nearing-summit",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/110044115_medium_1494368083.jpg?cache=1701318790",
+   "title": "Nearing summit",
+   "breadcrumb": "California > High Sierra > 14 Whitney Surrounding Peaks > Mt Russell > Fishhook Arête ( 5.9 5c 17 VI 17 HVS 5a )",
+   "coordArea": "Mt Russell",
+   "approx": false,
+   "lat": 36.58999,
+   "lng": -118.29099,
+   "addedOn": "2026-12-13",
+   "usedOn": []
+  },
+  {
+   "id": "113676039",
+   "photoUrl": "https://www.mountainproject.com/photo/113676039/oooooo",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/113676039_medium_1507324177.jpg?cache=1776447410",
+   "title": "Oooooo",
+   "breadcrumb": "Utah > Southeast Utah > San Juan County > Indian Creek > Cliffs of Insanity > M.C.'s Hammer ( 5.11- 6c 22 VIII- 22 E3 5c )",
+   "coordArea": "Cliffs of Insanity",
+   "approx": false,
+   "lat": 38.15145,
+   "lng": -109.59834,
+   "addedOn": "2026-12-13",
+   "usedOn": []
+  },
+  {
+   "id": "200628634",
+   "photoUrl": "https://www.mountainproject.com/photo/200628634/view-of-the-namesake-scientology-building-aka-sheraton-mahwah-from-the-top-of-th",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/200628634_medium_1742344566.jpg?cache=1786037055",
+   "title": "View of the namesake Scientology Building (aka Sheraton Mahwah) from the top of the route. Catch the view while you can - it's set for demolition soon. Photo taken 3/18/25.",
+   "breadcrumb": "New York > Powerlinez > Perched Ramparts > 6. Jumble Hotel > Scientology Building ( 5.8 5b 16 VI- 15 HVS 4c )",
+   "coordArea": "6. Jumble Hotel",
+   "approx": false,
+   "lat": 41.14541,
+   "lng": -74.16459,
    "addedOn": "2026-12-13",
    "usedOn": []
   }
