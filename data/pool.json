@@ -30110,6 +30110,11 @@
    "lat": 32.9987,
    "lng": -98.4583,
    "name": null
+  },
+  "https://www.mountainproject.com/area/116681308/whiskey-north-face": {
+   "lat": 36.03509,
+   "lng": -115.46344,
+   "name": null
   }
  },
  "rejected": {
@@ -150298,6 +150303,84 @@
    "approx": false,
    "lat": 30.49941,
    "lng": -98.8222,
+   "addedOn": "2026-12-13",
+   "usedOn": []
+  },
+  {
+   "id": "1204399",
+   "photoUrl": "https://www.mountainproject.com/photo/1204399/the-final-moves-at-sunset",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/1204399_medium_1557527518.jpg?cache=1773110939",
+   "title": "The final moves at sunset.",
+   "breadcrumb": "Colorado > Estes Park Valley > Lumpy Ridge > Left Book > Zingando ( 5.5 4b 13 IV+ 11 MS 4a )",
+   "coordArea": "Left Book",
+   "approx": false,
+   "lat": 40.40708,
+   "lng": -105.5356,
+   "addedOn": "2026-12-13",
+   "usedOn": []
+  },
+  {
+   "id": "5200250",
+   "photoUrl": "https://www.mountainproject.com/photo/5200250/josh-climbs-p4-of-triassic-sands",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/5200250_medium_1557853901.jpg?cache=1774625428",
+   "title": "Josh climbs p4 of Triassic Sands",
+   "breadcrumb": "Nevada > Southern Nevada > Red Rocks > Black Velvet Canyon > Whiskey Peak > Whiskey N Face > Triassic Sands ( 5.10 6b 20 VII- 19 E2 5b )",
+   "coordArea": "Whiskey N Face",
+   "approx": false,
+   "lat": 36.03509,
+   "lng": -115.46344,
+   "addedOn": "2026-12-13",
+   "usedOn": []
+  },
+  {
+   "id": "10200038",
+   "photoUrl": "https://www.mountainproject.com/photo/10200038/angela-nearing-the-top-of-lander-turkey-shoot",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/10200038_medium_1557855574.jpg?cache=1701314615",
+   "title": "Angela nearing the top of Lander Turkey Shoot.",
+   "breadcrumb": "S Dakota > Custer SP > Sylvan Lake > Outlets > Inner Outlet > Lander Turkey Shoot ( 5.6 4c 14 V 12 S 4b )",
+   "coordArea": "Inner Outlet",
+   "approx": false,
+   "lat": 43.84786,
+   "lng": -103.56751,
+   "addedOn": "2026-12-13",
+   "usedOn": []
+  },
+  {
+   "id": "105869392",
+   "photoUrl": "https://www.mountainproject.com/photo/105869392/pigeon-spire-east-face",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/105869392_medium_1557935456.jpg?cache=1786664404",
+   "title": "Pigeon Spire east face.",
+   "breadcrumb": "International > N America > Canada > British Columbia > Columbia-Shushwap > Bugaboos > Pigeon Spire",
+   "coordArea": "Pigeon Spire",
+   "approx": false,
+   "lat": 50.7189,
+   "lng": -116.785,
+   "addedOn": "2026-12-13",
+   "usedOn": []
+  },
+  {
+   "id": "109429085",
+   "photoUrl": "https://www.mountainproject.com/photo/109429085/sunset-from-the-rim-of-the-owens-river-gorge-sierra-eastside",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/109429085_medium_1494349842.jpg?cache=1776421448",
+   "title": "Sunset from the rim of the Owens River Gorge, Sierra Eastside",
+   "breadcrumb": "California > Eastern Sierra > Bishop Area",
+   "coordArea": "Bishop Area",
+   "approx": false,
+   "lat": 37.36119,
+   "lng": -118.39539,
+   "addedOn": "2026-12-13",
+   "usedOn": []
+  },
+  {
+   "id": "112108394",
+   "photoUrl": "https://www.mountainproject.com/photo/112108394/tyler-following-up-on-the-4th-pitch",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/112108394_medium_1494321660.jpg?cache=1776800284",
+   "title": "Tyler following up on the 4th pitch.",
+   "breadcrumb": "California > Southern Sierra Nevada Western Slope > Hwy 168Tollhouse Shaver Lake Courtright > Courtright Reservoir > Power Dome > W Face > Welcome to Courtright ( 5.9 5c 17 VI 17 HVS 5a )",
+   "coordArea": "W Face",
+   "approx": false,
+   "lat": 37.07266,
+   "lng": -118.96683,
    "addedOn": "2026-12-13",
    "usedOn": []
   }
