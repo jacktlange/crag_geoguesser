@@ -30355,6 +30355,21 @@
    "lat": 37.27435,
    "lng": -112.94437,
    "name": null
+  },
+  "https://www.mountainproject.com/area/105721187/atom-smasher-boulders": {
+   "lat": 34.07326,
+   "lng": -116.15748,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/107345627/west-side": {
+   "lat": 38.87785,
+   "lng": -104.88069,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/105793046/gibraltar-rock": {
+   "lat": 34.4771,
+   "lng": -119.6802,
+   "name": null
   }
  },
  "rejected": {
@@ -30967,7 +30982,8 @@
   "204374371": "filtered: ice, mixed, or snow route (grade or area)",
   "204374348": "filtered: ice or snow (caption)",
   "200620962": "filtered: looks like a map, topo, or drawing (caption)",
-  "200607952": "filtered: looks like a map, topo, or drawing (caption)"
+  "200607952": "filtered: looks like a map, topo, or drawing (caption)",
+  "114500559": "filtered: looks like a map, topo, or drawing (caption)"
  },
  "photos": [
   {
@@ -151923,6 +151939,58 @@
    "approx": false,
    "lat": 37.27435,
    "lng": -112.94437,
+   "addedOn": "2026-12-14",
+   "usedOn": []
+  },
+  {
+   "id": "105866639",
+   "photoUrl": "https://www.mountainproject.com/photo/105866639/steep-slab-and-rusty-leepers-on-quantum-mechanics-511b-joshua-tree-np-jim-hammer",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/105866639_medium_1557935239.jpg?cache=1744165463",
+   "title": "Steep slab and rusty Leepers on Quantum Mechanics (5.11b), Joshua Tree NP <br>  <br> Jim Hammerle belayed by Tim Fearn (April 1988)",
+   "breadcrumb": "California > Joshua Tree NP > Wonderland Of Rocks > Wonderland North > Atom Smasher Area > Atom Smasher Boulders > Quantum Mechanics ( 5.11b 6c 23 VIII- 23 E3 5c )",
+   "coordArea": "Atom Smasher Boulders",
+   "approx": false,
+   "lat": 34.07326,
+   "lng": -116.15748,
+   "addedOn": "2026-12-14",
+   "usedOn": []
+  },
+  {
+   "id": "107152944",
+   "photoUrl": "https://www.mountainproject.com/photo/107152944/sun-cresting-over-the-southern-gateway",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107152944_medium_1494169775.jpg?cache=1797198690",
+   "title": "Sun cresting over the southern Gateway.",
+   "breadcrumb": "Colorado > Colorado Springs > Garden of the Gods > S Gateway Rock > W Side > W Point Crack ( 5.8 5b 16 VI- 15 HVS 4c R)",
+   "coordArea": "W Side",
+   "approx": false,
+   "lat": 38.87785,
+   "lng": -104.88069,
+   "addedOn": "2026-12-14",
+   "usedOn": []
+  },
+  {
+   "id": "107372993",
+   "photoUrl": "https://www.mountainproject.com/photo/107372993/on-denalis-west-buttress-6112007-photo-joel-schenk",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107372993_medium_1494184730.jpg?cache=1773144359",
+   "title": "On Denali's West Buttress 6/11/2007.  Photo: Joel Schenk",
+   "breadcrumb": "Alaska > Interior Alaskaalaska Range > Denali NP > Denali > W Buttress (Mod. Snow)",
+   "coordArea": "Denali",
+   "approx": false,
+   "lat": 63.0724,
+   "lng": -150.9467,
+   "addedOn": "2026-12-14",
+   "usedOn": []
+  },
+  {
+   "id": "107611595",
+   "photoUrl": "https://www.mountainproject.com/photo/107611595/so-good",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107611595_medium_1494200135.jpg?cache=1701317469",
+   "title": "so good.",
+   "breadcrumb": "California > Central Coast > Santa Barbara > Gibraltar Area > Gibraltar Rock > Self Reflection ( 5.11b/c 6c+ 23 VIII- 24 E4 6a )",
+   "coordArea": "Gibraltar Rock",
+   "approx": false,
+   "lat": 34.4771,
+   "lng": -119.6802,
    "addedOn": "2026-12-14",
    "usedOn": []
   }
