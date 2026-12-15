@@ -30370,6 +30370,21 @@
    "lat": 34.4771,
    "lng": -119.6802,
    "name": null
+  },
+  "https://www.mountainproject.com/area/106555766/runway-lower-tier": {
+   "lat": 35.80524,
+   "lng": -106.14249,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/126228682/balcony-helvetia": {
+   "lat": 37.02037,
+   "lng": 26.96592,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/202777918/bolt-pinnacle-and-space-ranger-buttress": {
+   "lat": 34.99919,
+   "lng": -85.35541,
+   "name": null
   }
  },
  "rejected": {
@@ -59930,7 +59945,9 @@
    "lat": 47.53985,
    "lng": -121.52493,
    "addedOn": "2026-11-09",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-14"
+   ]
   },
   {
    "id": "5200063",
@@ -78103,7 +78120,9 @@
    "lat": 61.21059,
    "lng": -149.24977,
    "addedOn": "2026-11-14",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-14"
+   ]
   },
   {
    "id": "109638175",
@@ -87244,7 +87263,9 @@
    "lat": 43.12038,
    "lng": -71.18257,
    "addedOn": "2026-11-18",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-14"
+   ]
   },
   {
    "id": "123966902",
@@ -99634,7 +99655,9 @@
    "lat": 37.83546,
    "lng": -119.4577,
    "addedOn": "2026-11-22",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-14"
+   ]
   },
   {
    "id": "116123768",
@@ -130272,7 +130295,9 @@
    "lat": 42.13537,
    "lng": -113.67,
    "addedOn": "2026-12-04",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-14"
+   ]
   },
   {
    "id": "113090679",
@@ -151991,6 +152016,97 @@
    "approx": false,
    "lat": 34.4771,
    "lng": -119.6802,
+   "addedOn": "2026-12-14",
+   "usedOn": []
+  },
+  {
+   "id": "1204680",
+   "photoUrl": "https://www.mountainproject.com/photo/1204680/luke-at-the-p1-crux-this-is-quite-hard-maybe-9-luke-has-his-leg-hooked-around-th",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/1204680_medium_1557527807.jpg?cache=1796417799",
+   "title": "Luke at the P1 crux. This is quite hard, maybe 9+. Luke has his leg hooked around the corner for a rest.",
+   "breadcrumb": "Colorado > Boulder > Flatirons > South > Maiden > W Overhang ( 5.11b/c 6c+ 23 VIII- 24 E4 6a )",
+   "coordArea": "Maiden",
+   "approx": false,
+   "lat": 39.95002,
+   "lng": -105.28719,
+   "addedOn": "2026-12-14",
+   "usedOn": []
+  },
+  {
+   "id": "106938612",
+   "photoUrl": "https://www.mountainproject.com/photo/106938612/the-runway-lettered-routes-in-the-middle-of-the-wall-a-la-naris-b-mocos-locos-c-",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106938612_medium_1494152604.jpg?cache=1766190062",
+   "title": "The Runway (lettered routes in the middle of the wall):  <br> A - La Naris <br> B - Mocos Locos <br> C - Boarding Pass <br> D - Flight Simulator <br> E - Aerostar <br> F - Top Gun <br> G - Aviatrix <br> Numbered routes are the same as in the beta photo for the Early Wall (Right End): <br> Lower Tier---- <br> 13 - Ergo <br> 15 - Drunk Rednecks with Golf Clubs <br> 16 - Clip Art <br> 16a - A Day with Dr. Diablo <br> Upper Tier--- <br> 14 - You're Scaring the Horses <br> 18 - Airbus <br> 17 - Lichening the Serpent <br> 20 - Solar Eclipse",
+   "breadcrumb": "New Mexico > Santa Fe Area > Diablo Canyon > Early Wall > Runway (Lower Tier)",
+   "coordArea": "Runway (Lower Tier)",
+   "approx": false,
+   "lat": 35.80524,
+   "lng": -106.14249,
+   "addedOn": "2026-12-14",
+   "usedOn": []
+  },
+  {
+   "id": "107815509",
+   "photoUrl": "https://www.mountainproject.com/photo/107815509/jake-on-the-end-of-mythos",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107815509_medium_1494213260.jpg?cache=1738854810",
+   "title": "Jake on The End of Mythos",
+   "breadcrumb": "International > Europe > Greece > Kalymnos > Arhi > Balcony Helvetia > End of Mythos ( 5.11b 6c 23 VIII- 23 E3 5c )",
+   "coordArea": "Balcony Helvetia",
+   "approx": false,
+   "lat": 37.02037,
+   "lng": 26.96592,
+   "addedOn": "2026-12-14",
+   "usedOn": []
+  },
+  {
+   "id": "108773591",
+   "photoUrl": "https://www.mountainproject.com/photo/108773591/this-little-guy-was-definitely-in-our-way-as-we-tried-the-right-hand-side-of-gri",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/108773591_medium_1494295767.jpg?cache=1720230768",
+   "title": "This little guy was definitely in our way as we tried the right hand side of Grit Wall.",
+   "breadcrumb": "Colorado > Grand Junction Area > Unaweep Canyon > Nine Mile Hill > Nine Mile Roped > Grit Wall",
+   "coordArea": "Grit Wall",
+   "approx": false,
+   "lat": 38.9104,
+   "lng": -108.4935,
+   "addedOn": "2026-12-14",
+   "usedOn": []
+  },
+  {
+   "id": "113041236",
+   "photoUrl": "https://www.mountainproject.com/photo/113041236/getting-past-the-wide-section-on-broemels",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/113041236_medium_1496188636.jpg?cache=1782517638",
+   "title": "Getting past the wide section on Broemel's!",
+   "breadcrumb": "Tennessee > Sunset Park > Sunset North > Bolt Pinnacle And Space Ranger Buttress > Broemel's Route ( 5.8+ 5b 16 VI- 15 HVS 4c )",
+   "coordArea": "Bolt Pinnacle And Space Ranger Buttress",
+   "approx": false,
+   "lat": 34.99919,
+   "lng": -85.35541,
+   "addedOn": "2026-12-14",
+   "usedOn": []
+  },
+  {
+   "id": "113186763",
+   "photoUrl": "https://www.mountainproject.com/photo/113186763/three-historically-classic-guidebooks-from-the-golden-days-of-climbing-on-the-re",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/113186763_medium_1497999042.jpg?cache=1777398514",
+   "title": "Three historically classic guidebooks from the golden days of climbing on The Refuge and Quartz Mountain.   Southern Exposure written by Duane Raleigh and Bill Thomas, was published in 1980.  Oklahoma On The Rocks written by Jon Frank and Jack Wurster, was published in 1986. Oklahoma On The Rocks II written by Jon Frank, Jack Wurster and Duane Raleigh, was published in 1989!  Great classics for anyone who can get your hands on them!",
+   "breadcrumb": "Oklahoma > Wichita Mountains Wildlife Refuge",
+   "coordArea": "Wichita Mountains Wildlife Refuge",
+   "approx": false,
+   "lat": 34.7108,
+   "lng": -98.6233,
+   "addedOn": "2026-12-14",
+   "usedOn": []
+  },
+  {
+   "id": "117393641",
+   "photoUrl": "https://www.mountainproject.com/photo/117393641/got-to-hang-out-with-rick-cashmere-at-the-base-of-bolt-route-511b-legend",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/117393641_medium_1563829440.jpg?cache=1741666284",
+   "title": "Got to hang out with Rick Cashmere at the base of Bolt Route (5.11b). Legend!",
+   "breadcrumb": "California > San Francisco Bay Area > E Bay Area > Mt Diablo SP > Boy Scout Rocks > Lower Tier",
+   "coordArea": "Lower Tier",
+   "approx": false,
+   "lat": 37.8471,
+   "lng": -121.9258,
    "addedOn": "2026-12-14",
    "usedOn": []
   }
