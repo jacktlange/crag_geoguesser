@@ -30635,6 +30635,16 @@
    "lat": 37.32817,
    "lng": -118.57477,
    "name": null
+  },
+  "https://www.mountainproject.com/area/109830809/wild-wall": {
+   "lat": 40.67691,
+   "lng": -105.4312,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/202386425/canyon-tree-frog-wall-aka-frog-wall": {
+   "lat": 34.60155,
+   "lng": -112.39958,
+   "name": null
   }
  },
  "rejected": {
@@ -31251,7 +31261,9 @@
   "114500559": "filtered: looks like a map, topo, or drawing (caption)",
   "107195024": "filtered: ice or snow (caption)",
   "123850348": "filtered: ice, mixed, or snow route (grade or area)",
-  "106394431": "filtered: ice, mixed, or snow route (grade or area)"
+  "106394431": "filtered: ice, mixed, or snow route (grade or area)",
+  "105922854": "filtered: ice or snow (caption)",
+  "108151823": "filtered: ice, mixed, or snow route (grade or area)"
  },
  "photos": [
   {
@@ -153660,6 +153672,71 @@
    "approx": false,
    "lat": 45.91441,
    "lng": -68.91153,
+   "addedOn": "2026-12-15",
+   "usedOn": []
+  },
+  {
+   "id": "1206780",
+   "photoUrl": "https://www.mountainproject.com/photo/1206780/eli-milks-the-tenuous-jams-on-whimsical-dreams",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/1206780_medium_1557849972.jpg?cache=1781557504",
+   "title": "Eli milks the tenuous jams on Whimsical Dreams.",
+   "breadcrumb": "Colorado > S Platte > Turkey Rocks > Turkey Tail > Whimsical Dreams ( 5.11b 6c 23 VIII- 23 E3 5c )",
+   "coordArea": "Turkey Tail",
+   "approx": false,
+   "lat": 39.11911,
+   "lng": -105.23949,
+   "addedOn": "2026-12-15",
+   "usedOn": []
+  },
+  {
+   "id": "106452514",
+   "photoUrl": "https://www.mountainproject.com/photo/106452514/bearing-down-at-the-crux",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106452514_medium_1494109925.jpg?cache=1701315802",
+   "title": "Bearing down at the crux.",
+   "breadcrumb": "Colorado > S Platte > W Creek > Thunder Ridge > For Real Canyon > Real Black Velvet ( 5.11c 6c+ 24 VIII- 24 E4 6a )",
+   "coordArea": "For Real Canyon",
+   "approx": false,
+   "lat": 39.19908,
+   "lng": -105.22081,
+   "addedOn": "2026-12-15",
+   "usedOn": []
+  },
+  {
+   "id": "109830864",
+   "photoUrl": "https://www.mountainproject.com/photo/109830864/jt-getting-into-the-business-on-wild-and-scenic-12d",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/109830864_medium_1494363788.jpg?cache=1789230489",
+   "title": "JT getting into the business on Wild and Scenic, 12d.",
+   "breadcrumb": "Colorado > Ft Collins > Poudre Canyon > Narrows > Twilight Area > Wild Wall > Wild & Scenic ( 5.12d 7c 28 IX 28 E6 6b )",
+   "coordArea": "Wild Wall",
+   "approx": false,
+   "lat": 40.67691,
+   "lng": -105.4312,
+   "addedOn": "2026-12-15",
+   "usedOn": []
+  },
+  {
+   "id": "113815014",
+   "photoUrl": "https://www.mountainproject.com/photo/113815014/alex-halfway-up-potstash",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/113815014_medium_1510531994.jpg?cache=1774058518",
+   "title": "Alex halfway up Potstash",
+   "breadcrumb": "Utah > Southeast Utah > Grand County > Potash Rd > Wall Street > Potstash ( 5.9 5c 17 VI 17 HVS 5a )",
+   "coordArea": "Wall Street",
+   "approx": false,
+   "lat": 38.54668,
+   "lng": -109.59959,
+   "addedOn": "2026-12-15",
+   "usedOn": []
+  },
+  {
+   "id": "202386599",
+   "photoUrl": "https://www.mountainproject.com/photo/202386599/another-canyon-tree-frog-we-found-do-your-best-to-give-them-room-if-you-see-them",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/202386599_medium_1769395443.jpg?cache=1785957573",
+   "title": "Another canyon tree frog we found. Do your best to give them room if you see them on route, they backflip away before remembering how high up they are.",
+   "breadcrumb": "Arizona > Central Arizona > *Prescott Area > Granite Dells > Crags Along The Peavine Trail > Canyon Wren Canyon > Canyon Tree Frog Wall Aka Frog Wall",
+   "coordArea": "Canyon Tree Frog Wall Aka Frog Wall",
+   "approx": false,
+   "lat": 34.60155,
+   "lng": -112.39958,
    "addedOn": "2026-12-15",
    "usedOn": []
   }
