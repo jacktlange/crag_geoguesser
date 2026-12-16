@@ -30655,6 +30655,16 @@
    "lat": 21.0294,
    "lng": 105.8402,
    "name": null
+  },
+  "https://www.mountainproject.com/area/120256725/jaws-vicinity": {
+   "lat": 33.00579,
+   "lng": -116.96748,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/106025129/solo-rock": {
+   "lat": 34.21039,
+   "lng": -117.04994,
+   "name": null
   }
  },
  "rejected": {
@@ -31273,7 +31283,8 @@
   "123850348": "filtered: ice, mixed, or snow route (grade or area)",
   "106394431": "filtered: ice, mixed, or snow route (grade or area)",
   "105922854": "filtered: ice or snow (caption)",
-  "108151823": "filtered: ice, mixed, or snow route (grade or area)"
+  "108151823": "filtered: ice, mixed, or snow route (grade or area)",
+  "116566380": "filtered: looks like a map, topo, or drawing (caption)"
  },
  "photos": [
   {
@@ -153836,6 +153847,71 @@
    "lat": 21.0294,
    "lng": 105.8402,
    "addedOn": "2026-12-15",
+   "usedOn": []
+  },
+  {
+   "id": "105866038",
+   "photoUrl": "https://www.mountainproject.com/photo/105866038/the-narrows-of-the-upper-red-river-gorge-clifty-wilderness",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/105866038_medium_1557935180.jpg?cache=1757861031",
+   "title": "The Narrows of the Upper Red River Gorge, Clifty WIlderness",
+   "breadcrumb": "Kentucky > Red River Gorge",
+   "coordArea": "Red River Gorge",
+   "approx": false,
+   "lat": 37.67745,
+   "lng": -83.68217,
+   "addedOn": "2026-12-16",
+   "usedOn": []
+  },
+  {
+   "id": "106082452",
+   "photoUrl": "https://www.mountainproject.com/photo/106082452/sonja-djuricin-on-jaws",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106082452_medium_1558472593.jpg?cache=1776491008",
+   "title": "Sonja Djuricin on Jaws",
+   "breadcrumb": "California > San Diego County > N San Diego County > Mt Woodson > Jaws Boulder Area > Jaws Vicinity > Jaws ( 5.11a 6c 22 VII+ 22 E3 5c V1 5 )",
+   "coordArea": "Jaws Vicinity",
+   "approx": false,
+   "lat": 33.00579,
+   "lng": -116.96748,
+   "addedOn": "2026-12-16",
+   "usedOn": []
+  },
+  {
+   "id": "106800002",
+   "photoUrl": "https://www.mountainproject.com/photo/106800002/joan-bertini-on-solo-crack",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106800002_medium_1494141720.jpg?cache=1701316387",
+   "title": "Joan Bertini on \"Solo Crack\"",
+   "breadcrumb": "California > San Bernardino Mountains > Running Springs Area > Keller Peak > Childrens Forest > Solo Rock > Solo Crack ( 5.8 5b 16 VI- 15 HVS 4c V0 4 )",
+   "coordArea": "Solo Rock",
+   "approx": false,
+   "lat": 34.21039,
+   "lng": -117.04994,
+   "addedOn": "2026-12-16",
+   "usedOn": []
+  },
+  {
+   "id": "112393355",
+   "photoUrl": "https://www.mountainproject.com/photo/112393355/moki-steps-hidden-high-in-the-fins-above-moab-people-have-been-climbing-here-for",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/112393355_medium_1494302261.jpg?cache=1710257988",
+   "title": "Moki Steps hidden high in the fins above Moab. People have been climbing here for a long time...chipping too, apparently. February 2013",
+   "breadcrumb": "Utah > Southeast Utah",
+   "coordArea": "Southeast Utah",
+   "approx": false,
+   "lat": 38.56318,
+   "lng": -109.542,
+   "addedOn": "2026-12-16",
+   "usedOn": []
+  },
+  {
+   "id": "119014947",
+   "photoUrl": "https://www.mountainproject.com/photo/119014947/the-sidewalk-as-seen-from-the-summit",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/119014947_medium_1591762355.jpg?cache=1773712746",
+   "title": "The Sidewalk as seen from the summit",
+   "breadcrumb": "Utah > Southeast Utah > Grand County > Fisher Towers > Ancient Art > Stolen Chimney ( 5.10 6b 20 VII- 19 E2 5b A0)",
+   "coordArea": "Ancient Art",
+   "approx": false,
+   "lat": 38.72161,
+   "lng": -109.30434,
+   "addedOn": "2026-12-16",
    "usedOn": []
   }
  ],
