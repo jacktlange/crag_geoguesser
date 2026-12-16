@@ -30920,6 +30920,21 @@
    "lat": 40.2645,
    "lng": -111.6232,
    "name": null
+  },
+  "https://www.mountainproject.com/area/107330172/rock-ii-north-face": {
+   "lat": 35.7266,
+   "lng": -117.9667,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/106505473/trout-creek": {
+   "lat": 44.80052,
+   "lng": -121.10855,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/107819425/the-kingdom": {
+   "lat": 34.5504,
+   "lng": -111.231,
+   "name": null
   }
  },
  "rejected": {
@@ -155575,6 +155590,84 @@
    "approx": false,
    "lat": 44.31194,
    "lng": -68.18919,
+   "addedOn": "2026-12-16",
+   "usedOn": []
+  },
+  {
+   "id": "106104244",
+   "photoUrl": "https://www.mountainproject.com/photo/106104244/wall-steet-on-a-beautiful-and-rare-rainy-day-jaycee-campground-is-just-right-of-",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106104244_medium_1558648297.jpg?cache=1774058570",
+   "title": "Wall Steet on a beautiful, and rare rainy day. Jaycee campground is just right of this photo.",
+   "breadcrumb": "Utah > Southeast Utah > Grand County > Potash Rd > Wall Street",
+   "coordArea": "Wall Street",
+   "approx": false,
+   "lat": 38.54668,
+   "lng": -109.59959,
+   "addedOn": "2026-12-16",
+   "usedOn": []
+  },
+  {
+   "id": "107330256",
+   "photoUrl": "https://www.mountainproject.com/photo/107330256/el-centro-showing-the-descent-approach-and-the-approximate-route",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107330256_medium_1494182025.jpg?cache=1782183927",
+   "title": "El Centro.  Showing the descent-approach and the approximate route.",
+   "breadcrumb": "California > Eastern Sierra > Southern Area > Indian Wells Canyon > Owens Ridge > Owens Ridge N Face > Rock II - N Face > El Centro ( 5.5 4b 13 IV+ 11 MS 4a R)",
+   "coordArea": "Rock II - N Face",
+   "approx": false,
+   "lat": 35.7266,
+   "lng": -117.9667,
+   "addedOn": "2026-12-16",
+   "usedOn": []
+  },
+  {
+   "id": "107491340",
+   "photoUrl": "https://www.mountainproject.com/photo/107491340/piano-ridge-unknown-roof-with-three-approximate-routes-north-arete-roof-crack-an",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107491340_medium_1494192899.jpg?cache=1701317337",
+   "title": "Piano Ridge \"Unknown Roof\" with three approximate routes: North Arete, Roof Crack, and South Face.  Many variations not shown.",
+   "breadcrumb": "Colorado > Ft Collins > Horsetooth Reservoir > Piano Ridge > N Arete (Unknown Roof) ( V1- 5- )",
+   "coordArea": "Piano Ridge",
+   "approx": false,
+   "lat": 40.53517,
+   "lng": -105.14181,
+   "addedOn": "2026-12-16",
+   "usedOn": []
+  },
+  {
+   "id": "107689410",
+   "photoUrl": "https://www.mountainproject.com/photo/107689410/main-wall",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107689410_medium_1494205087.jpg?cache=1794667781",
+   "title": "Main Wall",
+   "breadcrumb": "Oregon > Central Oregon > Trout Creek",
+   "coordArea": "Trout Creek",
+   "approx": false,
+   "lat": 44.80052,
+   "lng": -121.10855,
+   "addedOn": "2026-12-16",
+   "usedOn": []
+  },
+  {
+   "id": "107824027",
+   "photoUrl": "https://www.mountainproject.com/photo/107824027/the-turtles",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107824027_medium_1494213738.jpg?cache=1766190057",
+   "title": "The Turtles",
+   "breadcrumb": "Arizona > Northern Arizona > Northern Az Bouldering > E Mogollon Rim > Kingdom",
+   "coordArea": "Kingdom",
+   "approx": false,
+   "lat": 34.5504,
+   "lng": -111.231,
+   "addedOn": "2026-12-16",
+   "usedOn": []
+  },
+  {
+   "id": "111849773",
+   "photoUrl": "https://www.mountainproject.com/photo/111849773/andy-milauskus-crushing-up-the-roof-on-the-first-pitch-of-challenger",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/111849773_medium_1494307747.jpg?cache=1741284379",
+   "title": "Andy Milauskus crushing up the roof on the first pitch of Challenger!",
+   "breadcrumb": "Nevada > Southern Nevada > Red Rocks > Pine Creek Canyon > Challenger Wall > Challenger ( 5.10d 6b+ 21 VII+ 21 E3 5b PG13)",
+   "coordArea": "Challenger Wall",
+   "approx": false,
+   "lat": 36.1187,
+   "lng": -115.49655,
    "addedOn": "2026-12-16",
    "usedOn": []
   }
