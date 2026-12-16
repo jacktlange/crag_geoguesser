@@ -30645,6 +30645,16 @@
    "lat": 34.60155,
    "lng": -112.39958,
    "name": null
+  },
+  "https://www.mountainproject.com/area/105788282/el-rito-sport-area": {
+   "lat": 36.39246,
+   "lng": -106.19555,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/107058176/vietnam": {
+   "lat": 21.0294,
+   "lng": 105.8402,
+   "name": null
   }
  },
  "rejected": {
@@ -35460,7 +35470,9 @@
    "lat": 41.54045,
    "lng": -73.20415,
    "addedOn": "2026-11-01",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-15"
+   ]
   },
   {
    "id": "109921096",
@@ -39686,7 +39698,9 @@
    "lat": 36.14947,
    "lng": -115.42673,
    "addedOn": "2026-11-03",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-15"
+   ]
   },
   {
    "id": "110491727",
@@ -49891,7 +49905,9 @@
    "lat": 38.93997,
    "lng": -120.12315,
    "addedOn": "2026-11-06",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-15"
+   ]
   },
   {
    "id": "105863095",
@@ -118919,7 +118935,9 @@
    "lat": 40.2585,
    "lng": -105.61933,
    "addedOn": "2026-11-29",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-15"
+   ]
   },
   {
    "id": "106347246",
@@ -138045,7 +138063,9 @@
    "lat": 38.45877,
    "lng": -79.13165,
    "addedOn": "2026-12-07",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-15"
+   ]
   },
   {
    "id": "109359370",
@@ -153737,6 +153757,84 @@
    "approx": false,
    "lat": 34.60155,
    "lng": -112.39958,
+   "addedOn": "2026-12-15",
+   "usedOn": []
+  },
+  {
+   "id": "108492948",
+   "photoUrl": "https://www.mountainproject.com/photo/108492948/looking-glass-at-night",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/108492948_medium_1494286332.jpg?cache=1773711419",
+   "title": "Looking Glass at night",
+   "breadcrumb": "Utah > Southeast Utah > San Juan County > 191 South > Looking Glass Rock",
+   "coordArea": "Looking Glass Rock",
+   "approx": false,
+   "lat": 38.2754,
+   "lng": -109.4052,
+   "addedOn": "2026-12-15",
+   "usedOn": []
+  },
+  {
+   "id": "112869400",
+   "photoUrl": "https://www.mountainproject.com/photo/112869400/aicacia-young-on-39scorpion-child39-photo-by-jacob-bodkin",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/112869400_medium_1494319428.jpg?cache=1665020081",
+   "title": "Aicacia Young on &#39;Scorpion Child&#39; <br>  <br> Photo by Jacob Bodkin",
+   "breadcrumb": "Texas > Austin Area > Reimers Ranch > Insect Wall Including Block Party > Scorpion Child ( 5.12c 7b+ 27 IX- 27 E6 6b )",
+   "coordArea": "Insect Wall Including Block Party",
+   "approx": false,
+   "lat": 30.36097,
+   "lng": -98.12548,
+   "addedOn": "2026-12-15",
+   "usedOn": []
+  },
+  {
+   "id": "113137379",
+   "photoUrl": "https://www.mountainproject.com/photo/113137379/el-rito-sport-climbing-area-overview-from-gary-clarks-el-rito-sport-climbing-pdf",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/113137379_medium_1497281317.jpg?cache=1788794980",
+   "title": "El Rito sport climbing area overview from Gary Clark's <a href=\"http://lamountaineers.org/Elrito/sport.htm\" rel='nofollow' target=\"blank\">El Rito Sport Climbing PDF</a>",
+   "breadcrumb": "New Mexico > El Rito > El Rito Sport Area",
+   "coordArea": "El Rito Sport Area",
+   "approx": false,
+   "lat": 36.39246,
+   "lng": -106.19555,
+   "addedOn": "2026-12-15",
+   "usedOn": []
+  },
+  {
+   "id": "113756878",
+   "photoUrl": "https://www.mountainproject.com/photo/113756878/blaise-learning-to-fly-on-calamity-jane",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/113756878_medium_1509119748.jpg?cache=1756484159",
+   "title": "Blaise learning to fly on Calamity Jane",
+   "breadcrumb": "Wyoming > Lander Area > Wild Iris > OK Corral > Left Side Lunarscape Tribal War Poker Face Lone Pilgrim > Poker Face Alice > Calamity Jane ( 5.13a 7c+ 29 IX+ 29 E6 6c )",
+   "coordArea": "Poker Face Alice",
+   "approx": false,
+   "lat": 42.57479,
+   "lng": -108.717,
+   "addedOn": "2026-12-15",
+   "usedOn": []
+  },
+  {
+   "id": "120849229",
+   "photoUrl": "https://www.mountainproject.com/photo/120849229/some-folks-at-green-wall-the-hunk-on-the-left-photo-tooken-in-winter-of-2019",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/120849229_medium_1623214464.jpg?cache=1640490364",
+   "title": "Some folks at Green Wall. The Hunk on the left. Photo tooken in winter of 2019.",
+   "breadcrumb": "California > Eastern Sierra > Bishop Area > Buttermilk Country > Buttermilks Main > Green Wall Boulder",
+   "coordArea": "Green Wall Boulder",
+   "approx": false,
+   "lat": 37.32873,
+   "lng": -118.57534,
+   "addedOn": "2026-12-15",
+   "usedOn": []
+  },
+  {
+   "id": "125066383",
+   "photoUrl": "https://www.mountainproject.com/photo/125066383/dws-in-lan-ha-bay",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/125066383_medium_1696634609.jpg?cache=1786080575",
+   "title": "DWS in Lan Ha Bay",
+   "breadcrumb": "International > Asia > Vietnam",
+   "coordArea": "Vietnam",
+   "approx": false,
+   "lat": 21.0294,
+   "lng": 105.8402,
    "addedOn": "2026-12-15",
    "usedOn": []
   }
