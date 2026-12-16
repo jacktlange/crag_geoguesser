@@ -30915,6 +30915,11 @@
    "lat": 41.65854,
    "lng": -117.54267,
    "name": null
+  },
+  "https://www.mountainproject.com/area/105739706/ed-and-terry-wall": {
+   "lat": 40.2645,
+   "lng": -111.6232,
+   "name": null
   }
  },
  "rejected": {
@@ -31541,7 +31546,8 @@
   "202384084": "filtered: ice, mixed, or snow route (grade or area)",
   "106082847": "filtered: ice or snow (caption)",
   "107174015": "filtered: ice, mixed, or snow route (grade or area)",
-  "200880394": "filtered: looks like a map, topo, or drawing (caption)"
+  "200880394": "filtered: looks like a map, topo, or drawing (caption)",
+  "106117830": "filtered: ice, mixed, or snow route (grade or area)"
  },
  "photos": [
   {
@@ -52354,7 +52360,9 @@
    "lat": 40.96715,
    "lng": -75.11733,
    "addedOn": "2026-11-07",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-16"
+   ]
   },
   {
    "id": "107471928",
@@ -87017,7 +87025,9 @@
    "lat": 34.4477,
    "lng": -119.68,
    "addedOn": "2026-11-18",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-16"
+   ]
   },
   {
    "id": "107860170",
@@ -88845,7 +88855,9 @@
    "lat": 47.43045,
    "lng": -121.62089,
    "addedOn": "2026-11-18",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-16"
+   ]
   },
   {
    "id": "109243695",
@@ -101261,7 +101273,9 @@
    "lat": 44.59048,
    "lng": -104.71507,
    "addedOn": "2026-11-22",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-16"
+   ]
   },
   {
    "id": "111726522",
@@ -139646,7 +139660,9 @@
    "lat": 39.32862,
    "lng": -120.64765,
    "addedOn": "2026-12-08",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-16"
+   ]
   },
   {
    "id": "116112993",
@@ -155468,6 +155484,97 @@
    "approx": false,
    "lat": 40.2396,
    "lng": -76.45422,
+   "addedOn": "2026-12-16",
+   "usedOn": []
+  },
+  {
+   "id": "106067570",
+   "photoUrl": "https://www.mountainproject.com/photo/106067570/view-from-behind-east-of-seneca-rocks-on-north-fork-mountain",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106067570_medium_1558470367.jpg?cache=1701315133",
+   "title": "View from behind (east of) Seneca Rocks on North Fork Mountain.",
+   "breadcrumb": "W Virginia > Seneca Rocks",
+   "coordArea": "Seneca Rocks",
+   "approx": false,
+   "lat": 38.8338,
+   "lng": -79.3663,
+   "addedOn": "2026-12-16",
+   "usedOn": []
+  },
+  {
+   "id": "107040488",
+   "photoUrl": "https://www.mountainproject.com/photo/107040488/awesome-photo-of-one-of-the-free-range-ponies-found-in-the-highlands-area-by-der",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107040488_medium_1494161261.jpg?cache=1751732739",
+   "title": "Awesome photo of one of the free range ponies found in the Highlands Area by Derek Olson, who is based out of Asheville North Carolina. <br>  <br> -Make sure to double click this one to see the full size photo-",
+   "breadcrumb": "Virginia > Southwest Virginia Appalachia > Grayson Highlands SP",
+   "coordArea": "Grayson Highlands SP",
+   "approx": false,
+   "lat": 36.61218,
+   "lng": -81.49118,
+   "addedOn": "2026-12-16",
+   "usedOn": []
+  },
+  {
+   "id": "107640796",
+   "photoUrl": "https://www.mountainproject.com/photo/107640796/topping-out",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107640796_medium_1494201921.jpg?cache=1785257207",
+   "title": "Topping out.",
+   "breadcrumb": "Colorado > Estes Park Valley > Lumpy Ridge > Sundance Buttress > Kor's Flake ( 5.8- 5b 16 VI- 14 VS 4c )",
+   "coordArea": "Sundance Buttress",
+   "approx": false,
+   "lat": 40.41269,
+   "lng": -105.5516,
+   "addedOn": "2026-12-16",
+   "usedOn": []
+  },
+  {
+   "id": "107859105",
+   "photoUrl": "https://www.mountainproject.com/photo/107859105/end-of-a-fine-fall-day-at-shelf",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107859105_medium_1494215952.jpg?cache=1792384218",
+   "title": "End of a fine fall day at Shelf.",
+   "breadcrumb": "Colorado > Canon City > Shelf Rd",
+   "coordArea": "Shelf Rd",
+   "approx": false,
+   "lat": 38.6296,
+   "lng": -105.223,
+   "addedOn": "2026-12-16",
+   "usedOn": []
+  },
+  {
+   "id": "108602453",
+   "photoUrl": "https://www.mountainproject.com/photo/108602453/right-between-the-eyes",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/108602453_medium_1494290302.jpg?cache=1795224020",
+   "title": "Right Between the Eyes",
+   "breadcrumb": "California > Joshua Tree NP > Central Joshua Tree > Echo Rock Area > Little Hunk > Little Hunk Sw Face > Sw Face Right Monkey Business Wall > Right Between the Eyes ( 5.7 5a 15 V+ 13 MVS 4b )",
+   "coordArea": "Sw Face Right Monkey Business Wall",
+   "approx": false,
+   "lat": 34.0261,
+   "lng": -116.1507,
+   "addedOn": "2026-12-16",
+   "usedOn": []
+  },
+  {
+   "id": "112171547",
+   "photoUrl": "https://www.mountainproject.com/photo/112171547/about-to-pass-the-last-bolt-before-placing-protection",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/112171547_medium_1494325040.jpg?cache=1756297695",
+   "title": "About to pass the last bolt before placing protection",
+   "breadcrumb": "Utah > Wasatch Range > Southern Wasatch > Rock Canyon > Ed & Terry Wall > Real McCoy ( 5.8 5b 16 VI- 15 HVS 4c )",
+   "coordArea": "Ed & Terry Wall",
+   "approx": false,
+   "lat": 40.2645,
+   "lng": -111.6232,
+   "addedOn": "2026-12-16",
+   "usedOn": []
+  },
+  {
+   "id": "119195148",
+   "photoUrl": "https://www.mountainproject.com/photo/119195148/sunset-at-otter-cliffs",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/119195148_medium_1594494346.jpg?cache=1785255213",
+   "title": "Sunset at Otter Cliffs",
+   "breadcrumb": "Maine > -Acadia NP > Otter Cliffs",
+   "coordArea": "Otter Cliffs",
+   "approx": false,
+   "lat": 44.31194,
+   "lng": -68.18919,
    "addedOn": "2026-12-16",
    "usedOn": []
   }
