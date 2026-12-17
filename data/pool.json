@@ -31795,6 +31795,16 @@
    "lat": 34.85796,
    "lng": -111.73265,
    "name": null
+  },
+  "https://www.mountainproject.com/area/105734054/goat-rock": {
+   "lat": 37.2282,
+   "lng": -122.1079,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/105798348/storm-mountain-picnic-area": {
+   "lat": 40.62507,
+   "lng": -111.74489,
+   "name": null
   }
  },
  "rejected": {
@@ -160777,6 +160787,84 @@
    "approx": false,
    "lat": 34.62908,
    "lng": -112.56665,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "105973454",
+   "photoUrl": "https://www.mountainproject.com/photo/105973454/as-with-the-rest-of-the-northern-plains-the-devils-tower-area-can-be-subject-to-",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/105973454_medium_1558385519.jpg?cache=1744117414",
+   "title": "As with the rest of the Northern Plains, the Devil's Tower area can be subject to sudden and violent storms. This was a hint that it was time to go hit the bar... Photo by Tony Bubb 7/01.",
+   "breadcrumb": "Wyoming > Devils Tower",
+   "coordArea": "Devils Tower",
+   "approx": false,
+   "lat": 44.59048,
+   "lng": -104.71507,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "106189142",
+   "photoUrl": "https://www.mountainproject.com/photo/106189142/trailside-sunflowers-riverside-quarry",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106189142_medium_1494086612.jpg?cache=1783021352",
+   "title": "Trailside sunflowers, Riverside Quarry",
+   "breadcrumb": "California > Inland Empire > Riverside Area > Riverside Quarry",
+   "coordArea": "Riverside Quarry",
+   "approx": false,
+   "lat": 34.0169,
+   "lng": -117.41657,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "113350171",
+   "photoUrl": "https://www.mountainproject.com/photo/113350171/trying-hard-before-entering-the-knee-bar-at-the-red-cobble-thanks-jonathan-vicke",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/113350171_medium_1500432903.jpg?cache=1733097169",
+   "title": "trying hard before entering the knee-bar at \"the red cobble\" Thanks Jonathan Vickers for the pic!",
+   "breadcrumb": "Utah > Central Utah > Maple Canyon > Right Fork > Pipe Dream > Millennium ( 5.13d 8b 31 X 32 E8 7a )",
+   "coordArea": "Pipe Dream",
+   "approx": false,
+   "lat": 39.56569,
+   "lng": -111.69639,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "120533889",
+   "photoUrl": "https://www.mountainproject.com/photo/120533889/takes-cam-in-crack-the-14-is-iffy",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/120533889_medium_1618194919.jpg?cache=1797523113",
+   "title": "Takes cam in crack. The 1/4\" is iffy.",
+   "breadcrumb": "California > San Francisco Bay Area > S Bay Area > Castle Rock And Sanborn Area > Goat Rock Area > Goat Rock > Great Roof ( 5.10b 6a+ 19 VII- 19 E2 5b )",
+   "coordArea": "Goat Rock",
+   "approx": false,
+   "lat": 37.2282,
+   "lng": -122.1079,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "122365466",
+   "photoUrl": "https://www.mountainproject.com/photo/122365466/classic-rock-wall-facing-the-parking-lot-routes-are-listed-on-the-right-end-of-t",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/122365466_medium_1652058465_topo.jpg?cache=1770410592",
+   "title": "Classic Rock wall facing the parking lot, routes are listed on the right end of the area.",
+   "breadcrumb": "Nevada > Southern Nevada > Red Rocks > First Pullout Calico I > Classic Rock Wall > Classic Rock Right Sw > Another Bolt in the Wall ( 5.11a/b 6c 23 VIII- 23 E3 5c )",
+   "coordArea": "Classic Rock Right Sw",
+   "approx": false,
+   "lat": 36.14566,
+   "lng": -115.42811,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "126400180",
+   "photoUrl": "https://www.mountainproject.com/photo/126400180/looking-over-from-psychobabble",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/126400180_medium_1718888650.jpg?cache=1786061265",
+   "title": "Looking over from Psychobabble.",
+   "breadcrumb": "Utah > Wasatch Range > Central Wasatch > Big Cottonwood Canyon > Storm Mtn Picnic Area",
+   "coordArea": "Storm Mtn Picnic Area",
+   "approx": false,
+   "lat": 40.62507,
+   "lng": -111.74489,
    "addedOn": "2026-12-17",
    "usedOn": []
   }
