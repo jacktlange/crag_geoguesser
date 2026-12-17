@@ -32050,6 +32050,16 @@
    "lat": 33.28963,
    "lng": -111.07792,
    "name": null
+  },
+  "https://www.mountainproject.com/area/105738164/new-wave-wall": {
+   "lat": 32.36737,
+   "lng": -110.71451,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/105948980/acadia-national-park": {
+   "lat": 44.33958,
+   "lng": -68.25807,
+   "name": null
   }
  },
  "rejected": {
@@ -162413,6 +162423,84 @@
    "approx": false,
    "lat": 35.06512,
    "lng": -106.46885,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "106233379",
+   "photoUrl": "https://www.mountainproject.com/photo/106233379/my-dad-on-one-of-the-many-exposed-traverses",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106233379_medium_1494090214.jpg?cache=1733186763",
+   "title": "my dad on one of the many exposed traverses",
+   "breadcrumb": "Wyoming > Wind River Range > Cirque Of The Towers > Wolfs Head > E Ridge ( 5.6 4c 14 V 12 S 4b )",
+   "coordArea": "Wolfs Head",
+   "approx": false,
+   "lat": 42.7802,
+   "lng": -109.233,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "108045382",
+   "photoUrl": "https://www.mountainproject.com/photo/108045382/a-free-solo-of-kloof-by-matt-lloyd-photo-by-mike-sakas",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/108045382_medium_1494259342.jpg?cache=1779913436",
+   "title": "A free solo of Kloof by Matt Lloyd.... <br>  <br> Photo by Mike Sakas.",
+   "breadcrumb": "Colorado > Boulder > Eldorado Canyon SP > Kloof Alcove > Kloof ( 5.11a 6c 22 VII+ 22 E3 5c )",
+   "coordArea": "Kloof Alcove",
+   "approx": false,
+   "lat": 39.93163,
+   "lng": -105.28704,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "109211593",
+   "photoUrl": "https://www.mountainproject.com/photo/109211593/finishing-the-roof",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/109211593_medium_1494341850.jpg?cache=1756409991",
+   "title": "finishing the roof",
+   "breadcrumb": "New York > Gunks > Trapps > Strictly The Ceiling > Strictly From Nowhere ( 5.7 5a 15 V+ 13 MVS 4b )",
+   "coordArea": "Strictly The Ceiling",
+   "approx": false,
+   "lat": 41.73894,
+   "lng": -74.18478,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "111938621",
+   "photoUrl": "https://www.mountainproject.com/photo/111938621/black-wall",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/111938621_medium_1494312550.jpg?cache=1702071841",
+   "title": "Black Wall",
+   "breadcrumb": "California > Central Coast > Hwy 33/Ojai > Sespe Gorge (Black Wall)",
+   "coordArea": "Sespe Gorge (Black Wall)",
+   "approx": false,
+   "lat": 34.5776,
+   "lng": -119.2579,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "112935346",
+   "photoUrl": "https://www.mountainproject.com/photo/112935346/sticking-the-crux-move-on-tsunami-photo-by-mark-mellott",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/112935346_medium_1495570615.jpg?cache=1717450005",
+   "title": "Sticking the crux move on Tsunami, Photo by: Mark Mellott",
+   "breadcrumb": "Arizona > Southern Arizona > Mount Lemmon Santa Catalina Mountains > Mount Lemmon Catalina Highway > 3 Windy Point East > New Wave Wall > Tsunami ( 5.12 7b+ 27 VIII+ 26 E6 6b )",
+   "coordArea": "New Wave Wall",
+   "approx": false,
+   "lat": 32.36737,
+   "lng": -110.71451,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "115135278",
+   "photoUrl": "https://www.mountainproject.com/photo/115135278/equinox-guiding-service-in-acadia-national-park",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/115135278_medium_1535367744.jpg?cache=1752789185",
+   "title": "Equinox Guiding Service in Acadia National Park",
+   "breadcrumb": "Maine > -Acadia NP",
+   "coordArea": "-Acadia NP",
+   "approx": false,
+   "lat": 44.33958,
+   "lng": -68.25807,
    "addedOn": "2026-12-17",
    "usedOn": []
   }
