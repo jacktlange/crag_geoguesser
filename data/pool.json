@@ -31195,6 +31195,26 @@
    "lat": 44.5086,
    "lng": -109.1719,
    "name": null
+  },
+  "https://www.mountainproject.com/area/116973579/western-royal-arches": {
+   "lat": 37.74872,
+   "lng": -119.57264,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/110008379/sleepy-hollow": {
+   "lat": 34.02557,
+   "lng": -116.14595,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/107937968/torre-delago": {
+   "lat": 46.47615,
+   "lng": 11.66049,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/106169626/continental-ranch": {
+   "lat": 29.80319,
+   "lng": -101.44009,
+   "name": null
   }
  },
  "rejected": {
@@ -157233,6 +157253,84 @@
    "approx": false,
    "lat": 44.5086,
    "lng": -109.1719,
+   "addedOn": "2026-12-16",
+   "usedOn": []
+  },
+  {
+   "id": "106315937",
+   "photoUrl": "https://www.mountainproject.com/photo/106315937/eyebrows-over-rainbow-mountain",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106315937_medium_1494096924.jpg?cache=1766892469",
+   "title": "eyebrows over rainbow mountain",
+   "breadcrumb": "Nevada > Southern Nevada > Red Rocks",
+   "coordArea": "Red Rocks",
+   "approx": false,
+   "lat": 36.13128,
+   "lng": -115.42451,
+   "addedOn": "2026-12-16",
+   "usedOn": []
+  },
+  {
+   "id": "110076311",
+   "photoUrl": "https://www.mountainproject.com/photo/110076311/last-moves-of-the-crux-on-p3",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/110076311_medium_1494368733.jpg?cache=1793798731",
+   "title": "Last moves of the crux on P3",
+   "breadcrumb": "California > Yosemite NP > Yosemite Valley > Valley N Side > Royal Arches Area > Royal Arches > Western Royal Arches > Serenity Crack ( 5.10d 6b+ 21 VII+ 21 E3 5b PG13)",
+   "coordArea": "Western Royal Arches",
+   "approx": false,
+   "lat": 37.74872,
+   "lng": -119.57264,
+   "addedOn": "2026-12-16",
+   "usedOn": []
+  },
+  {
+   "id": "110405608",
+   "photoUrl": "https://www.mountainproject.com/photo/110405608/brandt-allen-on-the-exit-moves-to-bewitched",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/110405608_medium_1494349762.jpg?cache=1704594215",
+   "title": "Brandt Allen on the exit moves to Bewitched",
+   "breadcrumb": "California > Joshua Tree NP > Central Joshua Tree > Barker Dam Area > Sleepy Hollow > Bewitched ( 5.8 5b 16 VI- 15 HVS 4c )",
+   "coordArea": "Sleepy Hollow",
+   "approx": false,
+   "lat": 34.02557,
+   "lng": -116.14595,
+   "addedOn": "2026-12-16",
+   "usedOn": []
+  },
+  {
+   "id": "118910205",
+   "photoUrl": "https://www.mountainproject.com/photo/118910205/big-rock-after-one-of-the-plattes-spontaneous-rain-showers",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/118910205_medium_1590167773.jpg?cache=1796927549",
+   "title": "Big Rock after one of the Platte's spontaneous rain showers.",
+   "breadcrumb": "Colorado > S Platte > Big Rock Candy Mountain",
+   "coordArea": "Big Rock Candy Mountain",
+   "approx": false,
+   "lat": 39.1314,
+   "lng": -105.32229,
+   "addedOn": "2026-12-16",
+   "usedOn": []
+  },
+  {
+   "id": "123057711",
+   "photoUrl": "https://www.mountainproject.com/photo/123057711/the-stellar-arete-on-p2",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/123057711_medium_1663180062.jpg?cache=1766544836",
+   "title": "the stellar arete on P2",
+   "breadcrumb": "International > Europe > Italy > Dolomites > Catinaccio Rosengarten Group > Vajolet Towers > Torre Delago > Southwest Arete (Dela… ( 5.7 5a 15 V+ 13 MVS 4b PG13)",
+   "coordArea": "Torre Delago",
+   "approx": false,
+   "lat": 46.47615,
+   "lng": 11.66049,
+   "addedOn": "2026-12-16",
+   "usedOn": []
+  },
+  {
+   "id": "123800187",
+   "photoUrl": "https://www.mountainproject.com/photo/123800187/sunset-on-the-weir-dam-from-above",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/123800187_medium_1677105079.jpg?cache=1786085843",
+   "title": "Sunset on the Weir Dam from above",
+   "breadcrumb": "Texas > Continental Ranch",
+   "coordArea": "Continental Ranch",
+   "approx": false,
+   "lat": 29.80319,
+   "lng": -101.44009,
    "addedOn": "2026-12-16",
    "usedOn": []
   }
