@@ -31780,6 +31780,21 @@
    "lat": 41.43488,
    "lng": -105.34163,
    "name": null
+  },
+  "https://www.mountainproject.com/area/105924046/pirates-cove-aka-the-beach-or-corona-del-mar": {
+   "lat": 33.5947,
+   "lng": -117.87816,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/113525603/emigrant-labor": {
+   "lat": 38.16494,
+   "lng": -119.81077,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/106172258/lost-canyon": {
+   "lat": 34.85796,
+   "lng": -111.73265,
+   "name": null
   }
  },
  "rejected": {
@@ -32432,7 +32447,9 @@
   "105955380": "filtered: ice or snow (caption)",
   "113943240": "filtered: ice, mixed, or snow route (grade or area)",
   "114083831": "filtered: ice, mixed, or snow route (grade or area)",
-  "125641456": "filtered: ice, mixed, or snow route (grade or area)"
+  "125641456": "filtered: ice, mixed, or snow route (grade or area)",
+  "106521769": "filtered: looks like a map, topo, or drawing (caption)",
+  "107926529": "filtered: looks like a map, topo, or drawing (caption)"
  },
  "photos": [
   {
@@ -160682,6 +160699,84 @@
    "approx": false,
    "lat": 41.43488,
    "lng": -105.34163,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "106623886",
+   "photoUrl": "https://www.mountainproject.com/photo/106623886/mt-whitney-photo-by-blitzo",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106623886_medium_1494126405.jpg?cache=1787710328",
+   "title": "Mt. Whitney. <br> Photo by Blitzo.",
+   "breadcrumb": "California > High Sierra > 14 Whitney Surrounding Peaks > Mt Whitney",
+   "coordArea": "Mt Whitney",
+   "approx": false,
+   "lat": 36.57844,
+   "lng": -118.29228,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "106755913",
+   "photoUrl": "https://www.mountainproject.com/photo/106755913/diamond-man",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106755913_medium_1494138218.jpg?cache=1795203671",
+   "title": "Diamond Man",
+   "breadcrumb": "California > Los Angeles Basin > Beaches > Corona Del Mar > Pirates Cove Aka The Beach Or Corona Del Mar > Diamond Man ( V4 6B )",
+   "coordArea": "Pirates Cove Aka The Beach Or Corona Del Mar",
+   "approx": false,
+   "lat": 33.5947,
+   "lng": -117.87816,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "111670643",
+   "photoUrl": "https://www.mountainproject.com/photo/111670643/emigrant-labor",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/111670643_medium_1494299372.jpg?cache=1756574479",
+   "title": "Emigrant Labor",
+   "breadcrumb": "California > Sonora Pass Highway 108 > Emigrant Wilderness > Emigrant Labor > Emigrant Labor ( 5.9+ 5c 17 VI 17 E1 5a )",
+   "coordArea": "Emigrant Labor",
+   "approx": false,
+   "lat": 38.16494,
+   "lng": -119.81077,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "113474349",
+   "photoUrl": "https://www.mountainproject.com/photo/113474349/summit-photo-with-joshua-kasumovic",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/113474349_medium_1502831199.jpg?cache=1757291765",
+   "title": "Summit photo with Joshua Kasumovic.",
+   "breadcrumb": "Colorado > Alpine Rock > Capitol Peak > Northwest Buttress ( 5.9 5c 17 VI 17 HVS 5a )",
+   "coordArea": "Capitol Peak",
+   "approx": false,
+   "lat": 39.1503,
+   "lng": -107.082,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "114035669",
+   "photoUrl": "https://www.mountainproject.com/photo/114035669/the-amazing-pitch-2-layback",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/114035669_medium_1516819870.jpg?cache=1791315393",
+   "title": "The amazing pitch 2 layback!",
+   "breadcrumb": "Arizona > Northern Arizona > Sedona Area > Sedona > Lost Canyon > Shangri-La ( 5.12+ 7c 28 IX 27 E6 6b )",
+   "coordArea": "Lost Canyon",
+   "approx": false,
+   "lat": 34.85796,
+   "lng": -111.73265,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "114059277",
+   "photoUrl": "https://www.mountainproject.com/photo/114059277/mountain-magazine-issue-118-1987",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/114059277_medium_1517530681.jpg?cache=1761308184",
+   "title": "Mountain Magazine issue #118  <br> 1987",
+   "breadcrumb": "Arizona > Central Arizona > *Prescott Area > Granite Mountain > Middle Section > Twin Cracks ( 5.12b 7b 26 VIII+ 26 E5 6b )",
+   "coordArea": "Middle Section",
+   "approx": false,
+   "lat": 34.62908,
+   "lng": -112.56665,
    "addedOn": "2026-12-17",
    "usedOn": []
   }
