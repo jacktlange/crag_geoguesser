@@ -31480,6 +31480,11 @@
    "lat": 63.0649,
    "lng": -151.17191,
    "name": null
+  },
+  "https://www.mountainproject.com/area/107301619/handley-rock-park": {
+   "lat": 37.4657,
+   "lng": -122.2694,
+   "name": null
   }
  },
  "rejected": {
@@ -32124,7 +32129,9 @@
   "112408215": "filtered: ice, mixed, or snow route (grade or area)",
   "127311951": "filtered: ice, mixed, or snow route (grade or area)",
   "123865692": "filtered: ice, mixed, or snow route (grade or area)",
-  "109266192": "filtered: ice, mixed, or snow route (grade or area)"
+  "109266192": "filtered: ice, mixed, or snow route (grade or area)",
+  "106064865": "filtered: looks like a map, topo, or drawing (caption)",
+  "110909245": "filtered: looks like a map, topo, or drawing (caption)"
  },
  "photos": [
   {
@@ -158909,6 +158916,84 @@
    "lat": 63.0649,
    "lng": -151.17191,
    "addedOn": "2026-12-16",
+   "usedOn": []
+  },
+  {
+   "id": "107412097",
+   "photoUrl": "https://www.mountainproject.com/photo/107412097/upper-level-of-handley-rock-image-stolen-from-rockclimbingcom",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107412097_medium_1494187334.jpg?cache=1734452156",
+   "title": "Upper level of Handley Rock. Image stolen from rockclimbing.com.",
+   "breadcrumb": "California > San Francisco Bay Area > S Bay Area > Handley Rock Park",
+   "coordArea": "Handley Rock Park",
+   "approx": false,
+   "lat": 37.4657,
+   "lng": -122.2694,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "110756123",
+   "photoUrl": "https://www.mountainproject.com/photo/110756123/jason-coming-up-the-crux-of-pitch-1-on-a-surprisingly-cold-morning-june-2014",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/110756123_medium_1494353183.jpg?cache=1747426121",
+   "title": "Jason coming up the crux of pitch 1 on a surprisingly cold morning <br>  <br> June 2014",
+   "breadcrumb": "Utah > Wasatch Range > Central Wasatch > Lone Peak Cirque > S Summit Wall > Center Thumb ( 5.9 5c 17 VI 17 HVS 5a )",
+   "coordArea": "S Summit Wall",
+   "approx": false,
+   "lat": 40.52624,
+   "lng": -111.75564,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "111621112",
+   "photoUrl": "https://www.mountainproject.com/photo/111621112/getting-ready-to-pull-the-roof",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/111621112_medium_1494297356.jpg?cache=1774663417",
+   "title": "Getting ready to pull the roof",
+   "breadcrumb": "Utah > Southeast Utah > Grand County > Potash Rd > Day Canyon > Right Side (sunny) > Right Side Cragging > Pocket Rocket ( 5.10c 6b 20 VII 20 E2 5b )",
+   "coordArea": "Right Side Cragging",
+   "approx": false,
+   "lat": 38.5714,
+   "lng": -109.65944,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "114064667",
+   "photoUrl": "https://www.mountainproject.com/photo/114064667/finishing-p2",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/114064667_medium_1517772908.jpg?cache=1781472823",
+   "title": "Finishing P2",
+   "breadcrumb": "Nevada > Southern Nevada > Red Rocks > Juniper Canyon > Brownstone Wall > Nightcrawler ( 5.10+ 6b+ 21 VII+ 20 E3 5b )",
+   "coordArea": "Brownstone Wall",
+   "approx": false,
+   "lat": 36.11483,
+   "lng": -115.4957,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "114255109",
+   "photoUrl": "https://www.mountainproject.com/photo/114255109/out-of-this-world",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/114255109_medium_1523589794.jpg?cache=1774058763",
+   "title": "Out of this world",
+   "breadcrumb": "Utah > Southeast Utah > San Juan County > Indian Creek > Sparks Wall > Jupiter Crack ( 5.11b 6c 23 VIII- 23 E3 5c )",
+   "coordArea": "Sparks Wall",
+   "approx": false,
+   "lat": 38.04022,
+   "lng": -109.59149,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "118808560",
+   "photoUrl": "https://www.mountainproject.com/photo/118808560/canyonlands-near-ic",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/118808560_medium_1588144548.jpg?cache=1755372057",
+   "title": "Canyonlands near IC",
+   "breadcrumb": "Utah > Southeast Utah > Indian Creek",
+   "coordArea": "Indian Creek",
+   "approx": false,
+   "lat": 38.02574,
+   "lng": -109.53987,
+   "addedOn": "2026-12-17",
    "usedOn": []
   }
  ],
