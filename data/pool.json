@@ -32060,6 +32060,16 @@
    "lat": 44.33958,
    "lng": -68.25807,
    "name": null
+  },
+  "https://www.mountainproject.com/area/105818929/california-crag": {
+   "lat": 36.16118,
+   "lng": -115.44733,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/106510895/trapps-bouldering": {
+   "lat": 41.70942,
+   "lng": -74.19378,
+   "name": null
   }
  },
  "rejected": {
@@ -162501,6 +162511,84 @@
    "approx": false,
    "lat": 44.33958,
    "lng": -68.25807,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "105880586",
+   "photoUrl": "https://www.mountainproject.com/photo/105880586/childhoods-end-1984-me-and-mlada-bukovansky-on-pitch-5-john-catto-took-the-photo",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/105880586_medium_1557936801.jpg?cache=1777854911",
+   "title": "Childhood's End, 1984. <br> Me and Mlada Bukovansky on pitch 5.  <br> John Catto took the photo.",
+   "breadcrumb": "Colorado > S Platte > Big Rock Candy Mountain > Childhood's End ( 5.12- 7a+ 25 VIII+ 25 E5 6a R)",
+   "coordArea": "Big Rock Candy Mountain",
+   "approx": false,
+   "lat": 39.1314,
+   "lng": -105.32229,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "107426563",
+   "photoUrl": "https://www.mountainproject.com/photo/107426563/nate-snatching-the-jug-above-the-crux-roof-december-2011",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107426563_medium_1494188387.jpg?cache=1731770607",
+   "title": "Nate snatching the jug above the crux roof. December 2011.",
+   "breadcrumb": "Nevada > Southern Nevada > Red Rocks > Sandstone Quarry > Calico Hills Trail > California Crag > Quicksand ( 5.11d 7a 24 VIII 25 E5 6a )",
+   "coordArea": "California Crag",
+   "approx": false,
+   "lat": 36.16118,
+   "lng": -115.44733,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "108222232",
+   "photoUrl": "https://www.mountainproject.com/photo/108222232/pulling-the-roof-on-the-final-512-pitch",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/108222232_medium_1494270301.jpg?cache=1792443579",
+   "title": "Pulling the roof on the final 5.12 pitch.",
+   "breadcrumb": "California > High Sierra > 02 The Sawtooth Ridge > Incredible Hulk > Venturi Effect ( 5.12c 7b+ 27 IX- 27 E6 6b )",
+   "coordArea": "Incredible Hulk",
+   "approx": false,
+   "lat": 38.12188,
+   "lng": -119.41522,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "110903987",
+   "photoUrl": "https://www.mountainproject.com/photo/110903987/nature-nazi-traverse",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/110903987_medium_1494357945_topo.jpg?cache=1760195753",
+   "title": "Nature Nazi Traverse",
+   "breadcrumb": "California > San Francisco Bay Area > S Bay Area > Castle Rock And Sanborn Area > Castle And Sanborn Area Bouldering > Indian Rock Bouldering Area > Nature Boulders Area > Nature Boulder > Nature Traverse ( V4+ 6B+ )",
+   "coordArea": "Nature Boulder",
+   "approx": false,
+   "lat": 37.23108,
+   "lng": -122.09482,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "112851566",
+   "photoUrl": "https://www.mountainproject.com/photo/112851566/a-very-nice-piece-of-stone",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/112851566_medium_1494318556.jpg?cache=1751508629",
+   "title": "A very nice piece of stone",
+   "breadcrumb": "Idaho > Central Idaho > Sawtooth Range > Elephant's Perch",
+   "coordArea": "Elephant's Perch",
+   "approx": false,
+   "lat": 44.06857,
+   "lng": -114.97445,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "114122035",
+   "photoUrl": "https://www.mountainproject.com/photo/114122035/bouldering-at-the-swimming-hole-timed-self-portrate",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/114122035_medium_1520022008.jpg?cache=1749739453",
+   "title": "\"Bouldering\" at the swimming hole [timed self-portrate]",
+   "breadcrumb": "New York > Gunks > Trapps Bouldering",
+   "coordArea": "Trapps Bouldering",
+   "approx": false,
+   "lat": 41.70942,
+   "lng": -74.19378,
    "addedOn": "2026-12-17",
    "usedOn": []
   }
