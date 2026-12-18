@@ -32070,6 +32070,116 @@
    "lat": 41.70942,
    "lng": -74.19378,
    "name": null
+  },
+  "https://www.mountainproject.com/area/119499628/main-left": {
+   "lat": 39.31926,
+   "lng": -120.32243,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/111283819/giant-boulder": {
+   "lat": 36.16599,
+   "lng": -115.41585,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/118709433/quartz-stripe-boulder": {
+   "lat": 33.22652,
+   "lng": -116.45183,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/106355556/chube-boulder": {
+   "lat": 34.02838,
+   "lng": -116.14524,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/106181415/the-textbooks": {
+   "lat": 44.37036,
+   "lng": -121.13093,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/105791690/tower-two-area": {
+   "lat": 33.0053,
+   "lng": -116.96449,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/109221587/bandit-buttress": {
+   "lat": 38.77333,
+   "lng": -119.83518,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/105928383/fishermans-buttress-west-face": {
+   "lat": 34.2401,
+   "lng": -116.96929,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/108308353/other-alpine-routes": {
+   "lat": 37.5909,
+   "lng": -119.01399,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/107024854/the-frog": {
+   "lat": 36.4679,
+   "lng": -121.19329,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/106465227/scot-rock": {
+   "lat": 34.2256,
+   "lng": -117.1962,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/204388802/crud-n-mud": {
+   "lat": 36.46849,
+   "lng": -121.19148,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/107782500/near-tors-lizards-eye": {
+   "lat": 64.85342,
+   "lng": -146.27092,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/105721352/afpa-rock": {
+   "lat": 34.03989,
+   "lng": -116.19486,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/106685388/lizards-landing-east-formation": {
+   "lat": 34.07823,
+   "lng": -116.24102,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/105903396/techweeny-buttress": {
+   "lat": 35.20364,
+   "lng": -106.44699,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/111210284/hercules-foot": {
+   "lat": 34.56125,
+   "lng": -117.12235,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/105868100/pistol-ridge": {
+   "lat": 37.86342,
+   "lng": -83.67403,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/105870850/planet-of-the-apes-wall": {
+   "lat": 34.09765,
+   "lng": -118.72905,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/113487183/shooting-gallery-east": {
+   "lat": 34.30221,
+   "lng": -117.21352,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/108159439/gilligans-island": {
+   "lat": 33.21289,
+   "lng": -116.44256,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/110529899/the-nursery": {
+   "lat": 37.64971,
+   "lng": -83.67874,
+   "name": null
   }
  },
  "rejected": {
@@ -32727,7 +32837,9 @@
   "107926529": "filtered: looks like a map, topo, or drawing (caption)",
   "127381485": "filtered: ice or snow (caption)",
   "202629879": "filtered: ice or snow (caption)",
-  "204387538": "filtered: ice, mixed, or snow route (grade or area)"
+  "204387538": "filtered: ice, mixed, or snow route (grade or area)",
+  "116735651": "filtered: ice, mixed, or snow route (grade or area)",
+  "204388797": "filtered: ice, mixed, or snow route (grade or area)"
  },
  "photos": [
   {
@@ -162591,6 +162703,604 @@
    "lng": -74.19378,
    "addedOn": "2026-12-17",
    "usedOn": []
+  },
+  {
+   "id": "1301996",
+   "photoUrl": "https://www.mountainproject.com/photo/1301996/northwest-side-of-the-nautilus-with-baldwins-chimney-opening-up-the-center-and-m",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/1301996_medium_1557850537.jpg?cache=1663790200",
+   "title": "Northwest side of the Nautilus with Baldwin's Chimney opening up the center, and Mother #1 just to the right leading up to the Parabolic Slab.  Taken in the evening from the Central Vedauwoo camping area in June 2002.",
+   "breadcrumb": "Wyoming > Laramie Area > Vedauwoo > Nautilus",
+   "coordArea": "Nautilus",
+   "approx": false,
+   "lat": 41.15478,
+   "lng": -105.37467,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "107104672",
+   "photoUrl": "https://www.mountainproject.com/photo/107104672/starting-the-hand-crack-nice-wide-view-of-route",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107104672_medium_1494166173.jpg?cache=1779538235",
+   "title": "Starting the hand crack (nice wide view of route).",
+   "breadcrumb": "Colorado > Boulder > Boulder Canyon > Dome > Owl ( 5.7+ 5a 15 V+ 13 MVS 4b )",
+   "coordArea": "Dome",
+   "approx": false,
+   "lat": 40.0139,
+   "lng": -105.30787,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "110974871",
+   "photoUrl": "https://www.mountainproject.com/photo/110974871/coming-up-on-p2-im-just-a-tiny-speck-on-a-big-mountain",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/110974871_medium_1494360054.jpg?cache=1762998480",
+   "title": "Coming up on P2. I'm just a tiny speck on a big mountain!",
+   "breadcrumb": "New Hampshire > Cannon Cliff > Whitney Gilman Area > Whitney Gilman Ridge ( 5.7 5a 15 V+ 13 MVS 4b )",
+   "coordArea": "Whitney Gilman Area",
+   "approx": false,
+   "lat": 44.15597,
+   "lng": -71.68713,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "113410225",
+   "photoUrl": "https://www.mountainproject.com/photo/113410225/this-photo-shows-the-first-pitch-there-are-several-routes-up-this-slab-the-grani",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/113410225_medium_1501525823.jpg?cache=1785605008",
+   "title": "This photo shows the first pitch.  There are several routes up this slab.  The granite is well jointed (cracked), so there is protection running in a grid pattern. Maria is climbing in this photo.",
+   "breadcrumb": "California > Lake Tahoe > I-80 Corridor > Donner Summit > School Rock > 1. Main - Left > Kindergarten Crack ( 5.5 4b 13 IV+ 11 MS 4a )",
+   "coordArea": "1. Main - Left",
+   "approx": false,
+   "lat": 39.31926,
+   "lng": -120.32243,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "117786772",
+   "photoUrl": "https://www.mountainproject.com/photo/117786772/crux-deadpoint",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/117786772_medium_1569347094.jpg?cache=1765756274",
+   "title": "Crux deadpoint",
+   "breadcrumb": "Kentucky > Red River Gorge > Pmrp Pendergrass Murray Recreational Preserve > Sore Heel Hollow > N 40 > Samurai ( 5.12b 7b 26 VIII+ 26 E5 6b )",
+   "coordArea": "N 40",
+   "approx": false,
+   "lat": 37.6523,
+   "lng": -83.7082,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "118711966",
+   "photoUrl": "https://www.mountainproject.com/photo/118711966/lethal-design-v12",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/118711966_medium_1585544457.jpg?cache=1739300181",
+   "title": "Lethal Design V12",
+   "breadcrumb": "Nevada > Southern Nevada > Red Rock Boulders > Calico Basin Boulders > Gateway Canyon > Swirly Cliff Boulders > Giant Boulder > Lethal Design ( V12 8A+ )",
+   "coordArea": "Giant Boulder",
+   "approx": false,
+   "lat": 36.16599,
+   "lng": -115.41585,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "201299586",
+   "photoUrl": "https://www.mountainproject.com/photo/201299586/grayson-having-fun",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/201299586_medium_1752019711.jpg?cache=1785993919",
+   "title": "Grayson having fun",
+   "breadcrumb": "Wyoming > Devils Tower > S & E Faces > Walt Bailey Memorial ( 5.9 5c 17 VI 17 HVS 5a )",
+   "coordArea": "S & E Faces",
+   "approx": false,
+   "lat": 44.58986,
+   "lng": -104.71457,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "117679828",
+   "photoUrl": "https://www.mountainproject.com/photo/117679828/looking-at-the-boulder-from-the-top-of-octernal",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/117679828_medium_1567403433.jpg?cache=1702073433",
+   "title": "Looking at the boulder from the top of Octernal",
+   "breadcrumb": "Oregon > Willamette Valley > Garden > Garden Boulders > Meth Lab Boulder > E's v7 ( V7 7A+ )",
+   "coordArea": "Meth Lab Boulder",
+   "approx": false,
+   "lat": 44.44109,
+   "lng": -122.57454,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "118709492",
+   "photoUrl": "https://www.mountainproject.com/photo/118709492/quartz-stripe-arete-v-easy-but-good-climb-nonetheless",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/118709492_medium_1585509822.jpg?cache=1620486618",
+   "title": "Quartz Stripe Arete, V-easy but good climb nonetheless.",
+   "breadcrumb": "California > San Diego County > San Diego County Desert Area > Culp Valley > CVPC > Northern Area Bouldering > Quartz Stripe Boulder > Quartz Stripe Arete ( V0- 4- )",
+   "coordArea": "Quartz Stripe Boulder",
+   "approx": false,
+   "lat": 33.22652,
+   "lng": -116.45183,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "3200876",
+   "photoUrl": "https://www.mountainproject.com/photo/3200876/johnny-octane-gettin-ready-to-smack-that-lip",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/3200876_medium_1557852884.jpg?cache=1766105049",
+   "title": "Johnny Octane gettin ready to smack that lip",
+   "breadcrumb": "California > Joshua Tree NP > Joshua Tree Bouldering > Central Joshua Tree Bouldering > Barker Dam Bouldering > Gunsmoke Area > Chube Boulder > Chube ( V2 5+ )",
+   "coordArea": "Chube Boulder",
+   "approx": false,
+   "lat": 34.02838,
+   "lng": -116.14524,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "204388051",
+   "photoUrl": "https://www.mountainproject.com/photo/204388051/center-of-the-photo-straight-up-get-schooled",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/204388051_medium_1797551009.jpg?cache=1797551180",
+   "title": "Center of the photo, straight up. Get Schooled.",
+   "breadcrumb": "Oregon > Central Oregon > Smith Rock > Basalt Rimrock > Student Wall > Textbooks > Chalkboard ( 5.10c/d 6b+ 21 VII+ 21 E3 5b )",
+   "coordArea": "Textbooks",
+   "approx": false,
+   "lat": 44.37036,
+   "lng": -121.13093,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "106392676",
+   "photoUrl": "https://www.mountainproject.com/photo/106392676/smooth-boy-climbs-over-a-cool-roof-on-the-far-right-side-of-the-prophet-wall",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106392676_medium_1494104524.jpg?cache=1701315704",
+   "title": "Smooth Boy climbs over a cool roof on the far right side of the Prophet Wall.",
+   "breadcrumb": "Oregon > Central Oregon > Smith Rock > Christian Brothers > Christian Brothers East Side > Smooth Boy ( 5.13b 8a 29 IX+ 30 E7 6c )",
+   "coordArea": "Christian Brothers East Side",
+   "approx": false,
+   "lat": 44.36598,
+   "lng": -121.14688,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "126295564",
+   "photoUrl": "https://www.mountainproject.com/photo/126295564/yash-having-a-blast-and-a-half",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/126295564_medium_1717443750.jpg?cache=1786060403",
+   "title": "Yash having a blast and a half",
+   "breadcrumb": "California > San Diego County > N San Diego County > Mt Woodson > Tower Two Area > Tower Two Chimney ( 5.8+ 5b 16 VI- 15 HVS 4c )",
+   "coordArea": "Tower Two Area",
+   "approx": false,
+   "lat": 33.0053,
+   "lng": -116.96449,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "122533169",
+   "photoUrl": "https://www.mountainproject.com/photo/122533169/max-resting-at-the-ledge-after-clipping-4th-bolt",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/122533169_medium_1654639892.jpg?cache=1654641161",
+   "title": "Max resting at the ledge after clipping 4th bolt",
+   "breadcrumb": "California > Lake Tahoe > Carson Pass Highway 88 > Woodfords Canyon > Deadwood Crags > Bandit Buttress > Cervesas in Zapata Land ( 5.10a 6a 18 VI+ 18 E1 5a PG13)",
+   "coordArea": "Bandit Buttress",
+   "approx": false,
+   "lat": 38.77333,
+   "lng": -119.83518,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "122569854",
+   "photoUrl": "https://www.mountainproject.com/photo/122569854/erik-vasquez",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/122569854_medium_1655230446.jpg?cache=1655267272",
+   "title": "Erik Vasquez",
+   "breadcrumb": "California > San Bernardino Mountains > Big Bear Lake Area > Big Bear South > Highway 18 Crags > Fishermans Buttress Area > Fishermans Buttress > Fishermans Buttress West Face > Trolling for Tuna ( 5.8 5b 16 VI- 15 HVS 4c )",
+   "coordArea": "Fishermans Buttress West Face",
+   "approx": false,
+   "lat": 34.2401,
+   "lng": -116.96929,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "110578393",
+   "photoUrl": "https://www.mountainproject.com/photo/110578393/a-close-up-of-the-start-of-the-central-gully-on-crystal-crag",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/110578393_medium_1494340668.jpg?cache=1598409910",
+   "title": "A close-up of the start of the central gully on Crystal Crag.",
+   "breadcrumb": "California > Eastern Sierra > Mammoth Lakes Area > Lake George > Crystal Crag > Other Alpine Routes > E Face, Central Gully ( 5.7 5a 15 V+ 13 MVS 4b Mod. Snow)",
+   "coordArea": "Other Alpine Routes",
+   "approx": false,
+   "lat": 37.5909,
+   "lng": -119.01399,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "111655977",
+   "photoUrl": "https://www.mountainproject.com/photo/111655977/clipping",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/111655977_medium_1494298618.jpg?cache=1702071635",
+   "title": "clipping <br>",
+   "breadcrumb": "Kentucky > Red River Gorge > Muir Valley > Bruise Brothers Wall > Rising ( 5.11a 6c 22 VII+ 22 E3 5c )",
+   "coordArea": "Bruise Brothers Wall",
+   "approx": false,
+   "lat": 37.72444,
+   "lng": -83.62657,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "106154632",
+   "photoUrl": "https://www.mountainproject.com/photo/106154632/the-slab-below-the-roof-photo-by-liam-griffin",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106154632_medium_1559060126.jpg?cache=1765756249",
+   "title": "The slab below the roof. <br>  <br> Photo by, Liam Griffin",
+   "breadcrumb": "Kentucky > Red River Gorge > Pmrp Pendergrass Murray Recreational Preserve > Sore Heel Hollow > Gallery > Johnny B. Good ( 5.11a 6c 22 VII+ 22 E3 5c )",
+   "coordArea": "Gallery",
+   "approx": false,
+   "lat": 37.65292,
+   "lng": -83.71772,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "117858734",
+   "photoUrl": "https://www.mountainproject.com/photo/117858734/coming-across-approach-trail-from-far-left-side-of-wall",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/117858734_medium_1570636279.jpg?cache=1702073476",
+   "title": "Coming across approach trail from far left side of wall.",
+   "breadcrumb": "Kentucky > Red River Gorge > Natural Bridge Region > Graining Fork Nature Preserve Aka Roadside Crag",
+   "coordArea": "Graining Fork Nature Preserve Aka Roadside Crag",
+   "approx": false,
+   "lat": 37.73151,
+   "lng": -83.65679,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "204388946",
+   "photoUrl": "https://www.mountainproject.com/photo/204388946/sick-stemming-up-big-holds",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/204388946_medium_1797566349.jpg?cache=1797566354",
+   "title": "Sick stemming up big holds!",
+   "breadcrumb": "California > Central Coast > Pinnacles NP > E Side > Frog > Fast Lane ( 5.8 5b 16 VI- 15 HVS 4c )",
+   "coordArea": "Frog",
+   "approx": false,
+   "lat": 36.4679,
+   "lng": -121.19329,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "112219903",
+   "photoUrl": "https://www.mountainproject.com/photo/112219903/whatever-you-do",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/112219903_medium_1494327344.jpg?cache=1702072061",
+   "title": "whatever you do...",
+   "breadcrumb": "California > High Sierra > 14 Whitney Surrounding Peaks > Mt Russell > Fishhook Arête ( 5.9 5c 17 VI 17 HVS 5a )",
+   "coordArea": "Mt Russell",
+   "approx": false,
+   "lat": 36.58999,
+   "lng": -118.29099,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "116227746",
+   "photoUrl": "https://www.mountainproject.com/photo/116227746/different-angle",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/116227746_medium_1546282494.jpg?cache=1568100076",
+   "title": "Different angle",
+   "breadcrumb": "California > San Diego County > N San Diego County > Lake Ramona > Summit Area > Cataclysm Arete (Right) ( 5.10- 6a 18 VI+ 18 E1 5a )",
+   "coordArea": "Summit Area",
+   "approx": false,
+   "lat": 33.03298,
+   "lng": -116.99852,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "112465851",
+   "photoUrl": "https://www.mountainproject.com/photo/112465851/watching-the-fog-roll-in-from-scot-rock",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/112465851_medium_1494306566.jpg?cache=1702072261",
+   "title": "Watching the fog roll in from Scot Rock",
+   "breadcrumb": "California > San Bernardino Mountains > Lake Arrowhead Area > Scot Rock",
+   "coordArea": "Scot Rock",
+   "approx": false,
+   "lat": 34.2256,
+   "lng": -117.1962,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "204388839",
+   "photoUrl": "https://www.mountainproject.com/photo/204388839/todd-pulling-the-bulge-on-mud-diamond",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/204388839_medium_1797564964.jpg?cache=1797564969",
+   "title": "Todd pulling the bulge on Mud Diamond",
+   "breadcrumb": "California > Central Coast > Pinnacles NP > E Side > Crud N Mud > Mud Diamond ( 5.7 5a 15 V+ 13 MVS 4b )",
+   "coordArea": "Crud N Mud",
+   "approx": false,
+   "lat": 36.46849,
+   "lng": -121.19148,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "204388578",
+   "photoUrl": "https://www.mountainproject.com/photo/204388578/tin-tin-pulling-around-the-roof",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/204388578_medium_1797560523.jpg?cache=1797568184",
+   "title": "Tin Tin pulling around the roof",
+   "breadcrumb": "Alaska > Fairbanks And Vicinity > Granite Tors > Near Tors Lizards Eye > Easy Reach ( 5.7 5a 15 V+ 13 MVS 4b )",
+   "coordArea": "Near Tors Lizards Eye",
+   "approx": false,
+   "lat": 64.85342,
+   "lng": -146.27092,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "204388910",
+   "photoUrl": "https://www.mountainproject.com/photo/204388910/afpa-rock-from-erotic-dome-joshua-tree-np",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/204388910_medium_1797565841.jpg?cache=1797565844",
+   "title": "AFPA Rock from Erotic Dome, Joshua Tree NP",
+   "breadcrumb": "California > Joshua Tree NP > Quail Springs Area > Trashcan Rock Area > AFPA Rock",
+   "coordArea": "AFPA Rock",
+   "approx": false,
+   "lat": 34.03989,
+   "lng": -116.19486,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "106289337",
+   "photoUrl": "https://www.mountainproject.com/photo/106289337/gary-moves-out-of-the-2-camalot-zone-on-roadside-attraction",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106289337_medium_1494094781.jpg?cache=1736138253",
+   "title": "Gary moves out of the #2 Camalot zone on Roadside Attraction.",
+   "breadcrumb": "Kentucky > Red River Gorge > Natural Bridge Region > Graining Fork Nature Preserve Aka Roadside Crag > Rdside Attraction ( 5.7 5a 15 V+ 13 MVS 4b )",
+   "coordArea": "Graining Fork Nature Preserve Aka Roadside Crag",
+   "approx": false,
+   "lat": 37.73151,
+   "lng": -83.65679,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "106600954",
+   "photoUrl": "https://www.mountainproject.com/photo/106600954/sweet-jane",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106600954_medium_1494124088.jpg?cache=1701316043",
+   "title": "Sweet Jane",
+   "breadcrumb": "Kentucky > Red River Gorge > Muir Valley > Bruise Brothers Wall > Sweet Jane ( 5.8- 5b 16 VI- 14 VS 4c )",
+   "coordArea": "Bruise Brothers Wall",
+   "approx": false,
+   "lat": 37.72444,
+   "lng": -83.62657,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "110166937",
+   "photoUrl": "https://www.mountainproject.com/photo/110166937/up-the-steep-sharp-flake-of-teeter-totter-photo-by-lee-mar-2015",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/110166937_medium_1494370682.jpg?cache=1701318818",
+   "title": "Up the steep sharp flake of Teeter Totter.  Photo by Lee.  Mar 2015.",
+   "breadcrumb": "California > Joshua Tree NP > Quail Springs Area > Lizard's Landing > Lizards Landing East Formation > Teeter Totter ( 5.8 5b 16 VI- 15 HVS 4c )",
+   "coordArea": "Lizards Landing East Formation",
+   "approx": false,
+   "lat": 34.07823,
+   "lng": -116.24102,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "119888935",
+   "photoUrl": "https://www.mountainproject.com/photo/119888935/mid-crux-setting-up-for-the-dyno",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/119888935_medium_1604889011.jpg?cache=1765756262",
+   "title": "Mid Crux setting up for the dyno",
+   "breadcrumb": "Kentucky > Red River Gorge > Pmrp Pendergrass Murray Recreational Preserve > Sore Heel Hollow > Gallery > Stucconu ( 5.11+ 7a 24 VIII 24 E4 6a )",
+   "coordArea": "Gallery",
+   "approx": false,
+   "lat": 37.65292,
+   "lng": -83.71772,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "107601588",
+   "photoUrl": "https://www.mountainproject.com/photo/107601588/ryan-starting-up-pitch-1",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107601588_medium_1494199558.jpg?cache=1701317458",
+   "title": "Ryan starting up Pitch 1.",
+   "breadcrumb": "New Mexico > Albuquerque Area > Sandia Mountains West Side > Echo Canyon > Techweeny Buttress > Crackula ( 5.8 5b 16 VI- 15 HVS 4c )",
+   "coordArea": "Techweeny Buttress",
+   "approx": false,
+   "lat": 35.20364,
+   "lng": -106.44699,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "204169838",
+   "photoUrl": "https://www.mountainproject.com/photo/204169838/dan-resting-on-the-ledge-before-the-crux",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/204169838_medium_1793936901.jpg?cache=1794185129",
+   "title": "Dan resting on the ledge before the crux.",
+   "breadcrumb": "Kentucky > Red River Gorge > Crp Cliffview Recreational Preserve > 2nd Dimension > Dino Dad ( 5.12- 7a+ 25 VIII+ 25 E5 6a )",
+   "coordArea": "2nd Dimension",
+   "approx": false,
+   "lat": 37.68924,
+   "lng": -83.66163,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "200938631",
+   "photoUrl": "https://www.mountainproject.com/photo/200938631/emigrant-wall-from-the-west",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/200938631_medium_1746930358.jpg?cache=1747757245",
+   "title": "Emigrant wall from the west",
+   "breadcrumb": "California > Lake Tahoe > Carson Pass Highway 88 > Silver Lake > Emigrant Wall",
+   "coordArea": "Emigrant Wall",
+   "approx": false,
+   "lat": 38.66764,
+   "lng": -120.14898,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "112813483",
+   "photoUrl": "https://www.mountainproject.com/photo/112813483/travis-nears-the-anchor",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/112813483_medium_1494316506.jpg?cache=1702072387",
+   "title": "Travis nears the anchor",
+   "breadcrumb": "California > High Desert > Apple Valley Area > Fairview Mountain > Middle Earth > Hercules' Foot > Hangnail ( 5.11a 6c 22 VII+ 22 E3 5c )",
+   "coordArea": "Hercules' Foot",
+   "approx": false,
+   "lat": 34.56125,
+   "lng": -117.12235,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "202619744",
+   "photoUrl": "https://www.mountainproject.com/photo/202619744/start-of-olyeller",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/202619744_medium_1774139171.jpg?cache=1785963519",
+   "title": "Start of Ol'Yeller",
+   "breadcrumb": "Kentucky > Red River Gorge > Northern Gorge > Pistol Ridge > Ol' Yeller ( 5.7+ 5a 15 V+ 13 MVS 4b )",
+   "coordArea": "Pistol Ridge",
+   "approx": false,
+   "lat": 37.86342,
+   "lng": -83.67403,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "106000106",
+   "photoUrl": "https://www.mountainproject.com/photo/106000106/first-go",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106000106_medium_1558389402.jpg?cache=1701315007",
+   "title": "First go",
+   "breadcrumb": "California > Los Angeles Basin > Santa Monica Mountains > Malibu Creek SP > Ghetto Wall > Urban Struggle ( 5.12a 7a+ 25 VIII+ 25 E5 6a )",
+   "coordArea": "Ghetto Wall",
+   "approx": false,
+   "lat": 34.09524,
+   "lng": -118.73109,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "107378797",
+   "photoUrl": "https://www.mountainproject.com/photo/107378797/garrett-ape-index",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107378797_medium_1494185137.jpg?cache=1701317196",
+   "title": "Garrett. Ape index.",
+   "breadcrumb": "California > Los Angeles Basin > Santa Monica Mountains > Malibu Creek SP > Planet Of The Apes Wall > Planet of the Apes ( 5.11a 6c 22 VII+ 22 E3 5c )",
+   "coordArea": "Planet Of The Apes Wall",
+   "approx": false,
+   "lat": 34.09765,
+   "lng": -118.72905,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "112074676",
+   "photoUrl": "https://www.mountainproject.com/photo/112074676/looking-down-from-the-second-belay-station",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/112074676_medium_1494319958.jpg?cache=1782865914",
+   "title": "Looking down from the second belay station.",
+   "breadcrumb": "Oregon > Mt Hood National Forest > French's Dome > Giant's Staircase ( 5.6 4c 14 V 12 S 4b )",
+   "coordArea": "French's Dome",
+   "approx": false,
+   "lat": 45.39719,
+   "lng": -121.85984,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "106860992",
+   "photoUrl": "https://www.mountainproject.com/photo/106860992/working-the-final-moves-of-different-strokes-11c-photo-by-michael-levato",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106860992_medium_1494146441.jpg?cache=1765756250",
+   "title": "Working the final moves of Different Strokes 11c. Photo by Michael Levato.",
+   "breadcrumb": "Kentucky > Red River Gorge > Pmrp Pendergrass Murray Recreational Preserve > Sore Heel Hollow > Gallery > Different Strokes ( 5.11c 6c+ 24 VIII- 24 E4 6a )",
+   "coordArea": "Gallery",
+   "approx": false,
+   "lat": 37.65292,
+   "lng": -83.71772,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "118346854",
+   "photoUrl": "https://www.mountainproject.com/photo/118346854/short-but-sweet",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/118346854_medium_1581876835.jpg?cache=1581890971",
+   "title": "Short but sweet",
+   "breadcrumb": "California > San Bernardino Mountains > Lake Arrowhead Area > Lake Arrowhead Pinnacles > Shooting Gallery > Shooting Gallery East > Reload ( 5.11c 6c+ 24 VIII- 24 E4 6a )",
+   "coordArea": "Shooting Gallery East",
+   "approx": false,
+   "lat": 34.30221,
+   "lng": -117.21352,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "125954300",
+   "photoUrl": "https://www.mountainproject.com/photo/125954300/lieback-flake",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/125954300_medium_1712792921.jpg?cache=1786069620",
+   "title": "Lieback flake.",
+   "breadcrumb": "California > San Diego County > San Diego County Desert Area > Culp Valley > Gilligan's Island",
+   "coordArea": "Gilligan's Island",
+   "approx": false,
+   "lat": 33.21289,
+   "lng": -116.44256,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "112149682",
+   "photoUrl": "https://www.mountainproject.com/photo/112149682/20160903-sydney-bock-first-outdoor-climb-ever",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/112149682_medium_1494323880.jpg?cache=1765756300",
+   "title": "20160903 - Sydney Bock, first outdoor climb ever",
+   "breadcrumb": "Kentucky > Red River Gorge > Pmrp Pendergrass Murray Recreational Preserve > Sore Heel Hollow > Shire > Pee-Wee ( 5.7 5a 15 V+ 13 MVS 4b )",
+   "coordArea": "Shire",
+   "approx": false,
+   "lat": 37.65214,
+   "lng": -83.70995,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "202557290",
+   "photoUrl": "https://www.mountainproject.com/photo/202557290/crux-move",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/202557290_medium_1773091199.jpg?cache=1785959411",
+   "title": "Crux move",
+   "breadcrumb": "Kentucky > Western Kentucky > Oasis > Opies Alcove > Living in the Moment ( 5.12d 7c 28 IX 28 E6 6b )",
+   "coordArea": "Opies Alcove",
+   "approx": false,
+   "lat": 36.99405,
+   "lng": -86.44532,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "119359829",
+   "photoUrl": "https://www.mountainproject.com/photo/119359829/heres-what-the-current-anchors-do-to-your-rope",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/119359829_medium_1597064713.jpg?cache=1607709319",
+   "title": "Here's what the current anchors do to your rope...",
+   "breadcrumb": "Kentucky > Red River Gorge > Mfrp Miller Fork Recreational Preserve > Nursery > Sierra Alta shuffle ( 5.10a 6a 18 VI+ 18 E1 5a )",
+   "coordArea": "Nursery",
+   "approx": false,
+   "lat": 37.64971,
+   "lng": -83.67874,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "106589385",
+   "photoUrl": "https://www.mountainproject.com/photo/106589385/roadside-attraction",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106589385_medium_1494123043.jpg?cache=1736138226",
+   "title": "Roadside Attraction",
+   "breadcrumb": "Kentucky > Red River Gorge > Natural Bridge Region > Graining Fork Nature Preserve Aka Roadside Crag > Rdside Attraction ( 5.7 5a 15 V+ 13 MVS 4b )",
+   "coordArea": "Graining Fork Nature Preserve Aka Roadside Crag",
+   "approx": false,
+   "lat": 37.73151,
+   "lng": -83.65679,
+   "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "107195706",
+   "photoUrl": "https://www.mountainproject.com/photo/107195706/p2829-super-fun-free-climbing-2500-off-the-ground-yeah",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107195706_medium_1494172575.jpg?cache=1751412691",
+   "title": "P28+29 super fun free climbing 2500' off the ground.  yeah!",
+   "breadcrumb": "California > Yosemite NP > Yosemite Valley > Valley N Side > B. El Capitan > 2. Southwest Face > Nose ( 5.9 5c 17 VI 17 HVS 5a C2)",
+   "coordArea": "2. Southwest Face",
+   "approx": false,
+   "lat": 37.73051,
+   "lng": -119.63828,
+   "addedOn": "2026-12-17",
+   "usedOn": []
   }
  ],
  "failures": {
@@ -162957,7 +163667,14 @@
   "107970775": 1,
   "112002568": 1,
   "106542774": 1,
-  "106130071": 1
+  "106130071": 1,
+  "107966758": 1,
+  "110378506": 1,
+  "108218677": 1,
+  "112084662": 1,
+  "107304770": 1,
+  "106008737": 1,
+  "109484703": 1
  },
  "regions": {
   "105708961": {
