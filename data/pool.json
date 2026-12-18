@@ -32180,6 +32180,21 @@
    "lat": 37.64971,
    "lng": -83.67874,
    "name": null
+  },
+  "https://www.mountainproject.com/area/107295814/wayback-layback-area-ftgu-right": {
+   "lat": 49.28074,
+   "lng": -121.78836,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/106588171/8-mile-area": {
+   "lat": 39.27459,
+   "lng": -111.21415,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/106232716/the-ark": {
+   "lat": 44.13754,
+   "lng": -107.23261,
+   "name": null
   }
  },
  "rejected": {
@@ -76604,7 +76619,9 @@
    "lat": 39.5165,
    "lng": -105.3978,
    "addedOn": "2026-11-14",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-18"
+   ]
   },
   {
    "id": "108101638",
@@ -88128,7 +88145,9 @@
    "lat": 40.0035,
    "lng": -105.3964,
    "addedOn": "2026-11-17",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-18"
+   ]
   },
   {
    "id": "204250694",
@@ -89005,7 +89024,9 @@
    "lat": 33.9931,
    "lng": -116.06899,
    "addedOn": "2026-11-18",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-18"
+   ]
   },
   {
    "id": "106968822",
@@ -118970,7 +118991,9 @@
    "lat": 43.01212,
    "lng": -90.12177,
    "addedOn": "2026-11-28",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-18"
+   ]
   },
   {
    "id": "106749553",
@@ -135817,7 +135840,9 @@
    "lat": 40.00311,
    "lng": -105.29459,
    "addedOn": "2026-12-06",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-18"
+   ]
   },
   {
    "id": "108296630",
@@ -163300,6 +163325,110 @@
    "lat": 37.73051,
    "lng": -119.63828,
    "addedOn": "2026-12-17",
+   "usedOn": []
+  },
+  {
+   "id": "106137026",
+   "photoUrl": "https://www.mountainproject.com/photo/106137026/sheep-rock-acid-rock-baby-helen-northwest-faces",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106137026_medium_1558653326.jpg?cache=1701315274",
+   "title": "Sheep Rock, Acid Rock, & Baby Helen northwest faces.",
+   "breadcrumb": "Colorado > S Platte > Goose Creekmolly Gulch Campground > Sheeprock",
+   "coordArea": "Sheeprock",
+   "approx": false,
+   "lat": 39.18863,
+   "lng": -105.33053,
+   "addedOn": "2026-12-18",
+   "usedOn": []
+  },
+  {
+   "id": "106174126",
+   "photoUrl": "https://www.mountainproject.com/photo/106174126/me-on-wayback-layback",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106174126_medium_1494085467.jpg?cache=1783626364",
+   "title": "Me on Wayback Layback.",
+   "breadcrumb": "International > N America > Canada > British Columbia > Fraser Valley > Harrison Bluffs > From The Ground Up > Wayback Layback Area Ftgu Right > Wayback Layback ( 5.10d 6b+ 21 VII+ 21 E3 5b )",
+   "coordArea": "Wayback Layback Area Ftgu Right",
+   "approx": false,
+   "lat": 49.28074,
+   "lng": -121.78836,
+   "addedOn": "2026-12-18",
+   "usedOn": []
+  },
+  {
+   "id": "106207420",
+   "photoUrl": "https://www.mountainproject.com/photo/106207420/rainbow-at-the-city",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106207420_medium_1494088060.jpg?cache=1701315388",
+   "title": "Rainbow @ the City",
+   "breadcrumb": "Idaho > S Idaho > City of Rocks",
+   "coordArea": "City of Rocks",
+   "approx": false,
+   "lat": 42.0778,
+   "lng": -113.72398,
+   "addedOn": "2026-12-18",
+   "usedOn": []
+  },
+  {
+   "id": "106357787",
+   "photoUrl": "https://www.mountainproject.com/photo/106357787/wham-ridge-in-profile-as-viewed-from-the-east",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106357787_medium_1494101251.jpg?cache=1794109156",
+   "title": "Wham Ridge in profile as viewed from the east.",
+   "breadcrumb": "Colorado > Alpine Rock > San Juans > Grenadiers > Vestal Peak",
+   "coordArea": "Vestal Peak",
+   "approx": false,
+   "lat": 37.6894,
+   "lng": -107.602,
+   "addedOn": "2026-12-18",
+   "usedOn": []
+  },
+  {
+   "id": "106530992",
+   "photoUrl": "https://www.mountainproject.com/photo/106530992/dainty-little-flower-and-polish-high-on-the-route",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106530992_medium_1494117676.jpg?cache=1701315932",
+   "title": "Dainty little flower and polish high on the route.",
+   "breadcrumb": "Colorado > Independence Pass > Monitor Rock > 3. Trailhead Wall > Trooper Traverse ( 5.8 5b 16 VI- 15 HVS 4c PG13)",
+   "coordArea": "3. Trailhead Wall",
+   "approx": false,
+   "lat": 39.0726,
+   "lng": -106.4513,
+   "addedOn": "2026-12-18",
+   "usedOn": []
+  },
+  {
+   "id": "112801609",
+   "photoUrl": "https://www.mountainproject.com/photo/112801609/gettin-the-jug",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/112801609_medium_1494315840.jpg?cache=1625928620",
+   "title": "gettin the jug",
+   "breadcrumb": "Utah > Central Utah > Joe's Valley > Left Fork > 8 Mile Area > Black Sea aka The Dea… ( V8 7B )",
+   "coordArea": "8 Mile Area",
+   "approx": false,
+   "lat": 39.27459,
+   "lng": -111.21415,
+   "addedOn": "2026-12-18",
+   "usedOn": []
+  },
+  {
+   "id": "113175256",
+   "photoUrl": "https://www.mountainproject.com/photo/113175256/rebecca-lewis-on-the-first-ascent-photo-taken-by-matt-enlow",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/113175256_medium_1497812623.jpg?cache=1786980993",
+   "title": "Rebecca Lewis on the first ascent. Photo taken by Matt Enlow.",
+   "breadcrumb": "Wyoming > Ten Sleep Canyon > Mecca > Ark > Happy Pants ( 5.12b 7b 26 VIII+ 26 E5 6b )",
+   "coordArea": "Ark",
+   "approx": false,
+   "lat": 44.13754,
+   "lng": -107.23261,
+   "addedOn": "2026-12-18",
+   "usedOn": []
+  },
+  {
+   "id": "117533024",
+   "photoUrl": "https://www.mountainproject.com/photo/117533024/at-drawingsfordirtbags",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/117533024_medium_1564676146.jpg?cache=1702073399",
+   "title": "@Drawingsfordirtbags",
+   "breadcrumb": "California > Yosemite NP > Yosemite Valley > Valley N Side > B. El Capitan > 2. Southwest Face > Nose ( 5.9 5c 17 VI 17 HVS 5a C2)",
+   "coordArea": "2. Southwest Face",
+   "approx": false,
+   "lat": 37.73051,
+   "lng": -119.63828,
+   "addedOn": "2026-12-18",
    "usedOn": []
   }
  ],
