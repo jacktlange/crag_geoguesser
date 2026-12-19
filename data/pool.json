@@ -32195,6 +32195,16 @@
    "lat": 44.13754,
    "lng": -107.23261,
    "name": null
+  },
+  "https://www.mountainproject.com/area/106635875/lakeside-rock-east-face": {
+   "lat": 34.03086,
+   "lng": -116.14329,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/105746149/parachute-rock": {
+   "lat": 39.17669,
+   "lng": -105.01859,
+   "name": null
   }
  },
  "rejected": {
@@ -67336,7 +67346,9 @@
    "lat": 36.13557,
    "lng": -96.40219,
    "addedOn": "2026-11-10",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-19"
+   ]
   },
   {
    "id": "115122165",
@@ -85377,7 +85389,9 @@
    "lat": 36.09485,
    "lng": -115.48188,
    "addedOn": "2026-11-16",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-19"
+   ]
   },
   {
    "id": "108567669",
@@ -93492,7 +93506,9 @@
    "lat": 40.3753,
    "lng": -105.61598,
    "addedOn": "2026-11-19",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-19"
+   ]
   },
   {
    "id": "117516072",
@@ -107119,7 +107135,9 @@
    "lat": 33.46406,
    "lng": -113.36062,
    "addedOn": "2026-11-24",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-19"
+   ]
   },
   {
    "id": "204289827",
@@ -146332,7 +146350,9 @@
    "lat": 43.48395,
    "lng": -70.45381,
    "addedOn": "2026-12-10",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-19"
+   ]
   },
   {
    "id": "204363527",
@@ -163429,6 +163449,97 @@
    "lat": 37.73051,
    "lng": -119.63828,
    "addedOn": "2026-12-18",
+   "usedOn": []
+  },
+  {
+   "id": "105984259",
+   "photoUrl": "https://www.mountainproject.com/photo/105984259/ufc-unidentified-fuk-nes-clubberbridge-jumping",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/105984259_medium_1558387100.jpg?cache=1734398379",
+   "title": "U.F.C. = unidentified fuk-nes clubber...bridge jumping.",
+   "breadcrumb": "Wisconsin > Baraboo Range > Devil's Lake > East Bluff 04 East Rampart > Pedestal Buttress > D.L.F.A ( 5.11 6c+ 23 VIII- 23 E4 5c )",
+   "coordArea": "Pedestal Buttress",
+   "approx": false,
+   "lat": 43.41359,
+   "lng": -89.71252,
+   "addedOn": "2026-12-19",
+   "usedOn": []
+  },
+  {
+   "id": "106748530",
+   "photoUrl": "https://www.mountainproject.com/photo/106748530/startend-of-approach-ramp-noted",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106748530_medium_1494137590.jpg?cache=1724105187",
+   "title": "start/end of approach ramp noted",
+   "breadcrumb": "California > High Sierra > 14 Whitney Surrounding Peaks > Lone Pine Peak > N Ridge ( 5.6 4c 14 V 12 S 4b )",
+   "coordArea": "Lone Pine Peak",
+   "approx": false,
+   "lat": 36.5616,
+   "lng": -118.2251,
+   "addedOn": "2026-12-19",
+   "usedOn": []
+  },
+  {
+   "id": "110392166",
+   "photoUrl": "https://www.mountainproject.com/photo/110392166/john-yablonski-working-the-moves-with-jeff-constine-belaying-1991",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/110392166_medium_1494349503.jpg?cache=1673553006",
+   "title": "John Yablonski working the moves with Jeff Constine belaying, 1991.",
+   "breadcrumb": "California > Joshua Tree NP > Central Joshua Tree > Barker Dam Area > Lakeside Rock > Lakeside Rock East Face > Father Figure ( 5.12d 7c 28 IX 28 E6 6b )",
+   "coordArea": "Lakeside Rock East Face",
+   "approx": false,
+   "lat": 34.03086,
+   "lng": -116.14329,
+   "addedOn": "2026-12-19",
+   "usedOn": []
+  },
+  {
+   "id": "114109168",
+   "photoUrl": "https://www.mountainproject.com/photo/114109168/photo-tyler-casey",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/114109168_medium_1519417981.jpg?cache=1774058768",
+   "title": "Photo: Tyler Casey",
+   "breadcrumb": "Utah > Southeast Utah > San Juan County > Indian Creek > Sparks Wall > Best in Show (Airwolf) ( V6 7A )",
+   "coordArea": "Sparks Wall",
+   "approx": false,
+   "lat": 38.04022,
+   "lng": -109.59149,
+   "addedOn": "2026-12-19",
+   "usedOn": []
+  },
+  {
+   "id": "114622151",
+   "photoUrl": "https://www.mountainproject.com/photo/114622151/start-of-the-approach-from-the-parking-area-follow-the-loose-gravel-trail-to-a-n",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/114622151_medium_1532365749_topo.jpg?cache=1752611913",
+   "title": "Start of the approach from the parking area. Follow the loose gravel trail to a nice hilltop, and there are some cairns leading north to the formation, ~5 minutes.",
+   "breadcrumb": "Colorado > S Platte > Rampart Range Rd > Parachute Rock",
+   "coordArea": "Parachute Rock",
+   "approx": false,
+   "lat": 39.17669,
+   "lng": -105.01859,
+   "addedOn": "2026-12-19",
+   "usedOn": []
+  },
+  {
+   "id": "119654467",
+   "photoUrl": "https://www.mountainproject.com/photo/119654467/poor-little-lizard-didnt-have-a-chance",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/119654467_medium_1601497384.jpg?cache=1781400107",
+   "title": "Poor little lizard- Didn't have a chance.",
+   "breadcrumb": "California > Eastern Sierra > Bishop Area > Owens River Gorge",
+   "coordArea": "Owens River Gorge",
+   "approx": false,
+   "lat": 37.51191,
+   "lng": -118.57091,
+   "addedOn": "2026-12-19",
+   "usedOn": []
+  },
+  {
+   "id": "119864426",
+   "photoUrl": "https://www.mountainproject.com/photo/119864426/serrated-crack-pitch-8",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/119864426_medium_1604567181.jpg?cache=1695943490",
+   "title": "Serrated Crack - Pitch 8",
+   "breadcrumb": "New Mexico > Albuquerque Area > Sandia Mountains West Side > Juan Tabo Canyon > Shield > Rage Against the Dyin… ( 5.10c 6b 20 VII 20 E2 5b )",
+   "coordArea": "Shield",
+   "approx": false,
+   "lat": 35.23568,
+   "lng": -106.46289,
+   "addedOn": "2026-12-19",
    "usedOn": []
   }
  ],
