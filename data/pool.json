@@ -32205,6 +32205,11 @@
    "lat": 39.17669,
    "lng": -105.01859,
    "name": null
+  },
+  "https://www.mountainproject.com/area/105902439/cat-wall": {
+   "lat": 8.01906,
+   "lng": 98.83089,
+   "name": null
   }
  },
  "rejected": {
@@ -60788,7 +60793,9 @@
    "lat": 38.5515,
    "lng": -78.31058,
    "addedOn": "2026-11-08",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-20"
+   ]
   },
   {
    "id": "106039782",
@@ -61457,7 +61464,9 @@
    "lat": 44.33652,
    "lng": -74.11159,
    "addedOn": "2026-11-08",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-20"
+   ]
   },
   {
    "id": "109279127",
@@ -66644,7 +66653,9 @@
    "lat": 40.13189,
    "lng": -76.69519,
    "addedOn": "2026-11-10",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-20"
+   ]
   },
   {
    "id": "106766887",
@@ -89777,7 +89788,7 @@
   {
    "id": "111869872",
    "photoUrl": "https://www.mountainproject.com/photo/111869872/aaron-livingston-reaching-for-the-lip-of-separate-reality",
-   "imageUrl": "https://mountainproject.com/assets/photos/climb/111869872_medium_1494308792.jpg?cache=1794449978",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/111869872_medium_1494308792.jpg?cache=1797747921",
    "title": "Aaron Livingston reaching for the lip of Separate Reality",
    "breadcrumb": "California > Yosemite NP > Yosemite Valley > Lower Merced River Canyon > Ak Wildcat Falls Above The Cookie > Separate Reality ( 5.12a 7a+ 25 VIII+ 25 E5 6a )",
    "coordArea": "Ak Wildcat Falls Above The Cookie",
@@ -89785,7 +89796,9 @@
    "lat": 37.7202,
    "lng": -119.71946,
    "addedOn": "2026-11-18",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-20"
+   ]
   },
   {
    "id": "114389480",
@@ -149472,7 +149485,9 @@
    "lat": 47.43112,
    "lng": -121.61978,
    "addedOn": "2026-12-12",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-20"
+   ]
   },
   {
    "id": "110279945",
@@ -163540,6 +163555,84 @@
    "lat": 35.23568,
    "lng": -106.46289,
    "addedOn": "2026-12-19",
+   "usedOn": []
+  },
+  {
+   "id": "106036032",
+   "photoUrl": "https://www.mountainproject.com/photo/106036032/bird-of-fire-photo-by-blitzo",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106036032_medium_1558465420.jpg?cache=1764871893",
+   "title": "\"Bird Of Fire\". <br> Photo by Blitzo.",
+   "breadcrumb": "California > Joshua Tree NP > Pinto Basin > Split Rocks > Split Rocks West > Isles in the Sky > Isles In The Sky Northeast Face > Bird of Fire ( 5.10a 6a 18 VI+ 18 E1 5a )",
+   "coordArea": "Isles In The Sky Northeast Face",
+   "approx": false,
+   "lat": 34.0047,
+   "lng": -116.05874,
+   "addedOn": "2026-12-20",
+   "usedOn": []
+  },
+  {
+   "id": "106188364",
+   "photoUrl": "https://www.mountainproject.com/photo/106188364/almost-there",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106188364_medium_1494086522.jpg?cache=1713495760",
+   "title": "Almost there!!",
+   "breadcrumb": "Colorado > Boulder > Flatirons > North > First Flatiron > Fandango ( 5.5 4b 13 IV+ 11 MS 4a )",
+   "coordArea": "First Flatiron",
+   "approx": false,
+   "lat": 39.9908,
+   "lng": -105.2928,
+   "addedOn": "2026-12-20",
+   "usedOn": []
+  },
+  {
+   "id": "106695458",
+   "photoUrl": "https://www.mountainproject.com/photo/106695458/placing-gray-tcu",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106695458_medium_1494132899.jpg?cache=1790740118",
+   "title": "placing gray TCU",
+   "breadcrumb": "California > Yosemite NP > Yosemite Valley > Valley N Side > Yosemite Falls Area > Sunnyside Bench > Lazy Bum ( 5.10d 6b+ 21 VII+ 21 E3 5b )",
+   "coordArea": "Sunnyside Bench",
+   "approx": false,
+   "lat": 37.7507,
+   "lng": -119.59446,
+   "addedOn": "2026-12-20",
+   "usedOn": []
+  },
+  {
+   "id": "108782241",
+   "photoUrl": "https://www.mountainproject.com/photo/108782241/toby-pritchard-starting-the-long-overhanging-rappel-down",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/108782241_medium_1494296118.jpg?cache=1733349092",
+   "title": "Toby Pritchard starting the long, overhanging rappel down",
+   "breadcrumb": "International > Asia > Thailand > South Islands Beaches > Laem Phra Nang Railay Tonsai > Tonsai Bay > Cat Wall > Heart of Darkness ( 5.11c 6c+ 24 VIII- 24 E4 6a )",
+   "coordArea": "Cat Wall",
+   "approx": false,
+   "lat": 8.01906,
+   "lng": 98.83089,
+   "addedOn": "2026-12-20",
+   "usedOn": []
+  },
+  {
+   "id": "114504068",
+   "photoUrl": "https://www.mountainproject.com/photo/114504068/location-of-the-rap-station-go-around-the-backside",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/114504068_medium_1529537699.jpg?cache=1785797531",
+   "title": "Location of the rap station. Go around the backside.",
+   "breadcrumb": "Colorado > Boulder > Eldorado Canyon SP > Wind Tower > Wind Tower Sw Face > Wind Ridge ( 5.7 5a 15 V+ 13 MVS 4b )",
+   "coordArea": "Wind Tower Sw Face",
+   "approx": false,
+   "lat": 39.9315,
+   "lng": -105.283,
+   "addedOn": "2026-12-20",
+   "usedOn": []
+  },
+  {
+   "id": "203617199",
+   "photoUrl": "https://www.mountainproject.com/photo/203617199/the-pot-of-gold",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/203617199_medium_1786326534.jpg?cache=1786771684",
+   "title": "The pot of gold...",
+   "breadcrumb": "Idaho > S Idaho > City of Rocks > Morning Glory Spire",
+   "coordArea": "Morning Glory Spire",
+   "approx": false,
+   "lat": 42.08282,
+   "lng": -113.72147,
+   "addedOn": "2026-12-20",
    "usedOn": []
   }
  ],
