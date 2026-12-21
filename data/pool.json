@@ -32210,6 +32210,26 @@
    "lat": 8.01906,
    "lng": 98.83089,
    "name": null
+  },
+  "https://www.mountainproject.com/area/105744868/beer-barrel-boulder": {
+   "lat": 40.00111,
+   "lng": -105.29705,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/105909708/the-northern-group": {
+   "lat": -36.75024,
+   "lng": 141.83502,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/105887126/the-gun-club": {
+   "lat": 36.22964,
+   "lng": -115.33607,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/118721713/trinidad-norte": {
+   "lat": -41.42514,
+   "lng": -72.09845,
+   "name": null
   }
  },
  "rejected": {
@@ -32869,7 +32889,8 @@
   "202629879": "filtered: ice or snow (caption)",
   "204387538": "filtered: ice, mixed, or snow route (grade or area)",
   "116735651": "filtered: ice, mixed, or snow route (grade or area)",
-  "204388797": "filtered: ice, mixed, or snow route (grade or area)"
+  "204388797": "filtered: ice, mixed, or snow route (grade or area)",
+  "119090720": "filtered: ice, mixed, or snow route (grade or area)"
  },
  "photos": [
   {
@@ -79456,7 +79477,9 @@
    "lat": 37.19743,
    "lng": -113.64353,
    "addedOn": "2026-11-14",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-21"
+   ]
   },
   {
    "id": "106110780",
@@ -84170,7 +84193,7 @@
   {
    "id": "107507621",
    "photoUrl": "https://www.mountainproject.com/photo/107507621/how-i-choose-to-remember-half-dome",
-   "imageUrl": "https://mountainproject.com/assets/photos/climb/107507621_medium_1494194167.jpg?cache=1792342683",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107507621_medium_1494194167.jpg?cache=1795376256",
    "title": "How I choose to remember Half Dome",
    "breadcrumb": "California > Yosemite NP > Yosemite Valley > Valley S Side > D. Half Dome > 1. Northwest Face > Regular Northwest Fac… ( 5.9 5c 17 VI 17 HVS 5a C1)",
    "coordArea": "1. Northwest Face",
@@ -84178,7 +84201,9 @@
    "lat": 37.74685,
    "lng": -119.5336,
    "addedOn": "2026-11-16",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-21"
+   ]
   },
   {
    "id": "200312222",
@@ -104999,7 +105024,9 @@
    "lat": 43.81249,
    "lng": -91.20937,
    "addedOn": "2026-11-23",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-21"
+   ]
   },
   {
    "id": "106301831",
@@ -125686,7 +125713,9 @@
    "lat": 44.05202,
    "lng": -71.16753,
    "addedOn": "2026-11-30",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-21"
+   ]
   },
   {
    "id": "204333209",
@@ -141525,7 +141554,9 @@
    "lat": 60.9834,
    "lng": -149.58971,
    "addedOn": "2026-12-08",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-21"
+   ]
   },
   {
    "id": "121276693",
@@ -163633,6 +163664,97 @@
    "lat": 42.08282,
    "lng": -113.72147,
    "addedOn": "2026-12-20",
+   "usedOn": []
+  },
+  {
+   "id": "106687098",
+   "photoUrl": "https://www.mountainproject.com/photo/106687098/andy-grauch-part-way-up-the-east-gully-of-the-sharkstooth-on-22810",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106687098_medium_1494132190.jpg?cache=1749493410",
+   "title": "Andy Grauch part way up the east gully of the Sharkstooth on 2/28/10.",
+   "breadcrumb": "Colorado > Alpine Rock > RMNP - Rock > Sharkstooth > E Gully ( 5.4 4a 12 IV 10 VD 3c )",
+   "coordArea": "Sharkstooth",
+   "approx": false,
+   "lat": 40.2808,
+   "lng": -105.674,
+   "addedOn": "2026-12-21",
+   "usedOn": []
+  },
+  {
+   "id": "107295614",
+   "photoUrl": "https://www.mountainproject.com/photo/107295614/mike-burdon-sticking-the-dyno",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107295614_medium_1494179561.jpg?cache=1701317097",
+   "title": "Mike Burdon sticking the dyno. <br>",
+   "breadcrumb": "Colorado > Boulder > Flagstaff > Beer Barrel Boulder > Double Clutch ( V8-9 7B+ )",
+   "coordArea": "Beer Barrel Boulder",
+   "approx": false,
+   "lat": 40.00111,
+   "lng": -105.29705,
+   "addedOn": "2026-12-21",
+   "usedOn": []
+  },
+  {
+   "id": "109005176",
+   "photoUrl": "https://www.mountainproject.com/photo/109005176/i-mighta-posed-a-little-bit-does-that-make-me-a-poser",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/109005176_medium_1494302650.jpg?cache=1728188690",
+   "title": "I mighta posed a little bit. Does that make me a poser?",
+   "breadcrumb": "International > Australia > Victoria > Mt Arapiles > The Northern Group > Kachoong ( 5.10c 6b 20 VII 20 E2 5b )",
+   "coordArea": "The Northern Group",
+   "approx": false,
+   "lat": -36.75024,
+   "lng": 141.83502,
+   "addedOn": "2026-12-21",
+   "usedOn": []
+  },
+  {
+   "id": "111353722",
+   "photoUrl": "https://www.mountainproject.com/photo/111353722/view-of-the-small-gun-club-canyon-from-the-parking-lot",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/111353722_medium_1494348874.jpg?cache=1778185766",
+   "title": "View of the small Gun Club canyon from the parking lot.",
+   "breadcrumb": "Nevada > Southern Nevada > La Madre Area > Cheyenne Mountain > Gun Club",
+   "coordArea": "Gun Club",
+   "approx": false,
+   "lat": 36.22964,
+   "lng": -115.33607,
+   "addedOn": "2026-12-21",
+   "usedOn": []
+  },
+  {
+   "id": "111656131",
+   "photoUrl": "https://www.mountainproject.com/photo/111656131/rodolfo-leading-pitch-4",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/111656131_medium_1494298627.jpg?cache=1771096149",
+   "title": "Rodolfo leading pitch 4",
+   "breadcrumb": "International > S America > Chile > Los Lagos Region X > Valle Cochamó > Valle Trinidad > Cerro Trinidad > Trinidad Norte > E.Z. Does It ( 5.10+ 6b+ 21 VII+ 20 E3 5b )",
+   "coordArea": "Trinidad Norte",
+   "approx": false,
+   "lat": -41.42514,
+   "lng": -72.09845,
+   "addedOn": "2026-12-21",
+   "usedOn": []
+  },
+  {
+   "id": "119643894",
+   "photoUrl": "https://www.mountainproject.com/photo/119643894/cleaning-2nd-pitch-of-big-chimney",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/119643894_medium_1601314116.jpg?cache=1712238413",
+   "title": "Cleaning 2nd pitch of Big Chimney",
+   "breadcrumb": "New York > Gunks > Trapps > Jackie And Friends > Big Chimney ( 5.6 4c 14 V 12 S 4b )",
+   "coordArea": "Jackie And Friends",
+   "approx": false,
+   "lat": 41.73755,
+   "lng": -74.18693,
+   "addedOn": "2026-12-21",
+   "usedOn": []
+  },
+  {
+   "id": "120113397",
+   "photoUrl": "https://www.mountainproject.com/photo/120113397/brown-cloud-arete-on-a-sunny-december-day",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/120113397_medium_1609031394.jpg?cache=1765984037",
+   "title": "Brown Cloud Arête on a sunny December day.",
+   "breadcrumb": "Colorado > Golden > North Table Mountaingolden Cliffs > Brown Cloud Rocks > Brown Cloud Arête ( 5.10- 6a 18 VI+ 18 E1 5a )",
+   "coordArea": "Brown Cloud Rocks",
+   "approx": false,
+   "lat": 39.76831,
+   "lng": -105.21562,
+   "addedOn": "2026-12-21",
    "usedOn": []
   }
  ],

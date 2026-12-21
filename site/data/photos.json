@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T05:56:45+00:00",
+ "generated": "2026-12-21T14:59:09+00:00",
  "photos": [
   {
    "id": "105787726",
@@ -816,17 +816,6 @@
    "lng": -71.17689
   },
   {
-   "id": "106067410",
-   "photoUrl": "https://www.mountainproject.com/photo/106067410/paying-my-respects-to-the-late-great-dan-osman-atop-long-canyon",
-   "imageUrl": "https://mountainproject.com/assets/photos/climb/106067410_medium_1558470332.jpg?cache=1771744906",
-   "title": "Paying my respects to the late great Dan Osman atop Long Canyon.",
-   "breadcrumb": "Utah > Southeast Utah > Potash Rd > Long Canyon",
-   "coordArea": "Long Canyon",
-   "approx": false,
-   "lat": 38.54502,
-   "lng": -109.65514
-  },
-  {
    "id": "106067570",
    "photoUrl": "https://www.mountainproject.com/photo/106067570/view-from-behind-east-of-seneca-rocks-on-north-fork-mountain",
    "imageUrl": "https://mountainproject.com/assets/photos/climb/106067570_medium_1558470367.jpg?cache=1701315133",
@@ -902,17 +891,6 @@
    "approx": false,
    "lat": 33.00579,
    "lng": -116.96748
-  },
-  {
-   "id": "106082712",
-   "photoUrl": "https://www.mountainproject.com/photo/106082712/sweet",
-   "imageUrl": "https://mountainproject.com/assets/photos/climb/106082712_medium_1558472647.jpg?cache=1701315166",
-   "title": "Sweet...",
-   "breadcrumb": "Arizona > Southern Arizona > Mount Lemmon Santa Catalina Mountains > Mount Lemmon Catalina Highway > 1 - Lower Highway > Prison Camp Gordon Hirabayashi Area > Jailhouse Rock",
-   "coordArea": "Jailhouse Rock",
-   "approx": false,
-   "lat": 32.33325,
-   "lng": -110.72501
   },
   {
    "id": "106083505",
@@ -3390,6 +3368,17 @@
    "lng": -85.5737
   },
   {
+   "id": "107137371",
+   "photoUrl": "https://www.mountainproject.com/photo/107137371/the-handrail-at-dino-head",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107137371_medium_1494168748.jpg?cache=1701316906",
+   "title": "The handrail at Dino Head.",
+   "breadcrumb": "Alaska > S Central Alaska > Seward Highway > Dino Head",
+   "coordArea": "Dino Head",
+   "approx": false,
+   "lat": 60.9834,
+   "lng": -149.58971
+  },
+  {
    "id": "107139322",
    "photoUrl": "https://www.mountainproject.com/photo/107139322/no-its-not-a-hoax-field-of-dreams-boulder-trapps-area-stateline-what-a-find",
    "imageUrl": "https://mountainproject.com/assets/photos/climb/107139322_medium_1494168871.jpg?cache=1701316908",
@@ -3608,17 +3597,6 @@
    "approx": false,
    "lat": 47.5427,
    "lng": -120.71059
-  },
-  {
-   "id": "107282389",
-   "photoUrl": "https://www.mountainproject.com/photo/107282389/simons-improvisational-gear-placement-in-the-honeymoon-chimney",
-   "imageUrl": "https://mountainproject.com/assets/photos/climb/107282389_medium_1494178586.jpg?cache=1787504138",
-   "title": "Simon's improvisational gear placement in the Honeymoon Chimney.",
-   "breadcrumb": "Utah > Southeast Utah > Grand County > Castle Valley > Priest > Honeymoon Chimney ( 5.11a 6c 22 VII+ 22 E3 5c A0)",
-   "coordArea": "Priest",
-   "approx": false,
-   "lat": 38.6588,
-   "lng": -109.3691
   },
   {
    "id": "107284976",
@@ -3916,6 +3894,17 @@
    "approx": false,
    "lat": 41.6362,
    "lng": -71.736
+  },
+  {
+   "id": "107507621",
+   "photoUrl": "https://www.mountainproject.com/photo/107507621/how-i-choose-to-remember-half-dome",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107507621_medium_1494194167.jpg?cache=1795376256",
+   "title": "How I choose to remember Half Dome",
+   "breadcrumb": "California > Yosemite NP > Yosemite Valley > Valley S Side > D. Half Dome > 1. Northwest Face > Regular Northwest Fac… ( 5.9 5c 17 VI 17 HVS 5a C1)",
+   "coordArea": "1. Northwest Face",
+   "approx": false,
+   "lat": 37.74685,
+   "lng": -119.5336
   },
   {
    "id": "107527296",
@@ -9605,17 +9594,6 @@
    "lng": -92.52106
   },
   {
-   "id": "118664145",
-   "photoUrl": "https://www.mountainproject.com/photo/118664145/dd-cave-single-photos-rarely-do-it-justice",
-   "imageUrl": "https://mountainproject.com/assets/photos/climb/118664145_medium_1584476210.jpg?cache=1584979305",
-   "title": "D&D Cave, single photos rarely do it justice",
-   "breadcrumb": "Connecticut > CT Bouldering > Mattatuck State Forest Bouldering > D&D Cave",
-   "coordArea": "D&D Cave",
-   "approx": false,
-   "lat": 41.64647,
-   "lng": -73.09082
-  },
-  {
    "id": "118680778",
    "photoUrl": "https://www.mountainproject.com/photo/118680778/the-twins",
    "imageUrl": "https://mountainproject.com/assets/photos/climb/118680778_medium_1584844907.jpg?cache=1702073632",
@@ -11420,6 +11398,17 @@
    "lng": -72.44913
   },
   {
+   "id": "123399954",
+   "photoUrl": "https://www.mountainproject.com/photo/123399954/pitch-3-at-golden-hour",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/123399954_medium_1667844265.jpg?cache=1668117318",
+   "title": "Pitch 3 at golden hour.",
+   "breadcrumb": "New Hampshire > Whitehorse Ledge > 02. S Buttress > Wonder Wall > Last Unicorn (Wonder… ( 5.10b 6a+ 19 VII- 19 E2 5b )",
+   "coordArea": "Wonder Wall",
+   "approx": false,
+   "lat": 44.05202,
+   "lng": -71.16753
+  },
+  {
    "id": "123447461",
    "photoUrl": "https://www.mountainproject.com/photo/123447461/kristen-working-the-crimpy-top-section-of-maltese-falcon",
    "imageUrl": "https://mountainproject.com/assets/photos/climb/123447461_medium_1668695024.jpg?cache=1668779865",
@@ -11539,17 +11528,6 @@
    "approx": false,
    "lat": 39.39735,
    "lng": -80.08725
-  },
-  {
-   "id": "123751960",
-   "photoUrl": "https://www.mountainproject.com/photo/123751960/in-this-photo-the-rope-is-on-the-route-to-the-left-you-can-see-the-roof-of-three",
-   "imageUrl": "https://mountainproject.com/assets/photos/climb/123751960_medium_1676230565.jpg?cache=1786085387",
-   "title": "In this photo, the rope is on the route to the left. You can see the roof of Three Amigos on the top right.",
-   "breadcrumb": "Colorado > S Platte > S Park > Badger Mountain > Badger Flats > Valley Of The Chickens > Chicken Rock > Unknown ( 5.10- 6a 18 VI+ 18 E1 5a )",
-   "coordArea": "Chicken Rock",
-   "approx": false,
-   "lat": 39.10057,
-   "lng": -105.52353
   },
   {
    "id": "123768138",
@@ -13497,6 +13475,17 @@
    "approx": false,
    "lat": 39.6577,
    "lng": -79.80212
+  },
+  {
+   "id": "200730855",
+   "photoUrl": "https://www.mountainproject.com/photo/200730855/aidan-l-on-the-thank-god-ledge-jug-rail-photo-taken-by-marshall-dvorak",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/200730855_medium_1743988538.jpg?cache=1785999355",
+   "title": "Aidan L on the \"Thank God Ledge\" jug rail. Photo taken by Marshall Dvorak",
+   "breadcrumb": "Wisconsin > Central > Grandad Bluff > Meader Wall > Pork Tornado ( 5.12b 7b 26 VIII+ 26 E5 6b )",
+   "coordArea": "Meader Wall",
+   "approx": false,
+   "lat": 43.81249,
+   "lng": -91.20937
   },
   {
    "id": "200780283",
@@ -16445,6 +16434,17 @@
    "approx": false,
    "lat": 38.0398,
    "lng": -109.5436
+  },
+  {
+   "id": "2200508",
+   "photoUrl": "https://www.mountainproject.com/photo/2200508/still-doing-routes-after-60-years-of-climbing",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/2200508_medium_1557851862.jpg?cache=1773871604",
+   "title": "Still doing routes after 60+ years of climbing...",
+   "breadcrumb": "Utah > Southwest Utah > Saint George > Snow Canyon SP > Island In The Sky > Circus Wall > Barbarian ( 5.6 4c 14 V 12 S 4b R)",
+   "coordArea": "Circus Wall",
+   "approx": false,
+   "lat": 37.19743,
+   "lng": -113.64353
   },
   {
    "id": "2200655",
