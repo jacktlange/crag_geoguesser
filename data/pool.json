@@ -32230,6 +32230,26 @@
    "lat": -41.42514,
    "lng": -72.09845,
    "name": null
+  },
+  "https://www.mountainproject.com/area/106986097/mount-assiniboine-3618m": {
+   "lat": 50.8697,
+   "lng": -115.6505,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/106088100/the-outrage-wall": {
+   "lat": 25.94802,
+   "lng": -100.47771,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/109078228/space-invaders": {
+   "lat": 38.8828,
+   "lng": -120.01717,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/106707224/jesus-boulder": {
+   "lat": 44.28128,
+   "lng": -90.82607,
+   "name": null
   }
  },
  "rejected": {
@@ -68833,7 +68853,9 @@
    "lat": 49.68259,
    "lng": -123.14368,
    "addedOn": "2026-11-11",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-22"
+   ]
   },
   {
    "id": "111881613",
@@ -77406,7 +77428,9 @@
    "lat": 37.84495,
    "lng": -83.64369,
    "addedOn": "2026-11-14",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-22"
+   ]
   },
   {
    "id": "114424416",
@@ -79282,7 +79306,9 @@
    "lat": 36.0053,
    "lng": -93.2973,
    "addedOn": "2026-11-14",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-22"
+   ]
   },
   {
    "id": "111928414",
@@ -139013,7 +139039,9 @@
    "lat": 43.19831,
    "lng": -71.09716,
    "addedOn": "2026-12-07",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-22"
+   ]
   },
   {
    "id": "123344883",
@@ -150662,7 +150690,9 @@
    "lat": 32.36736,
    "lng": -110.71377,
    "addedOn": "2026-12-12",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-22"
+   ]
   },
   {
    "id": "107433892",
@@ -163755,6 +163785,97 @@
    "lat": 39.76831,
    "lng": -105.21562,
    "addedOn": "2026-12-21",
+   "usedOn": []
+  },
+  {
+   "id": "1324472",
+   "photoUrl": "https://www.mountainproject.com/photo/1324472/anonymous",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/1324472_medium_1557851352.jpg?cache=1701314574",
+   "title": "",
+   "breadcrumb": "Colorado > S Platte > Cathedral Spires Area > Sunshine Wall > Promised Rd ( 5.11c 6c+ 24 VIII- 24 E4 6a )",
+   "coordArea": "Sunshine Wall",
+   "approx": false,
+   "lat": 39.42096,
+   "lng": -105.25683,
+   "addedOn": "2026-12-22",
+   "usedOn": []
+  },
+  {
+   "id": "105969760",
+   "photoUrl": "https://www.mountainproject.com/photo/105969760/first-pitch-in-evening-light-photo-keith-beisner",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/105969760_medium_1558385018.jpg?cache=1779885492",
+   "title": "First Pitch in evening light. Photo Keith Beisner",
+   "breadcrumb": "Utah > Southwest Utah > Saint George > Snow Canyon SP > Island In The Sky > Aftershock Wall > Living On The Edge ( 5.10c 6b 20 VII 20 E2 5b )",
+   "coordArea": "Aftershock Wall",
+   "approx": false,
+   "lat": 37.1967,
+   "lng": -113.6435,
+   "addedOn": "2026-12-22",
+   "usedOn": []
+  },
+  {
+   "id": "107031582",
+   "photoUrl": "https://www.mountainproject.com/photo/107031582/sunset-on-the-north-face-of-mt-assiniboine",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107031582_medium_1494160549.jpg?cache=1782416252",
+   "title": "Sunset on the North Face of Mt. Assiniboine",
+   "breadcrumb": "International > N America > Canada > British Columbia > Rockies > Mount Assiniboine Provincial Park > Mt Assiniboine (3,618m)",
+   "coordArea": "Mt Assiniboine (3,618m)",
+   "approx": false,
+   "lat": 50.8697,
+   "lng": -115.6505,
+   "addedOn": "2026-12-22",
+   "usedOn": []
+  },
+  {
+   "id": "108188619",
+   "photoUrl": "https://www.mountainproject.com/photo/108188619/finished-stringing-together-1st-and-second-pitches-anchored-in-on-a-perfect-sund",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/108188619_medium_1494268150.jpg?cache=1727721468",
+   "title": "Finished stringing together 1st and second pitches.  Anchored in on a perfect Sunday.",
+   "breadcrumb": "New Hampshire > Cathedral Ledge > Thin Air Face > Thin Air ( 5.6 4c 14 V 12 S 4b )",
+   "coordArea": "Thin Air Face",
+   "approx": false,
+   "lat": 44.06342,
+   "lng": -71.16578,
+   "addedOn": "2026-12-22",
+   "usedOn": []
+  },
+  {
+   "id": "110038180",
+   "photoUrl": "https://www.mountainproject.com/photo/110038180/outrageous",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/110038180_medium_1494367958.jpg?cache=1701318789",
+   "title": "Outrageous",
+   "breadcrumb": "International > N America > Mexico > Nuevo Leon > El Potrero Chico > Outrage Wall",
+   "coordArea": "Outrage Wall",
+   "approx": false,
+   "lat": 25.94802,
+   "lng": -100.47771,
+   "addedOn": "2026-12-22",
+   "usedOn": []
+  },
+  {
+   "id": "118868238",
+   "photoUrl": "https://www.mountainproject.com/photo/118868238/the-high-heel-hook-crux",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/118868238_medium_1589409877.jpg?cache=1780442595",
+   "title": "The high heel hook crux.",
+   "breadcrumb": "California > Lake Tahoe > S Shore > Pie Shop > 2. Space Invaders > Space Invaders ( 5.12a 7a+ 25 VIII+ 25 E5 6a )",
+   "coordArea": "2. Space Invaders",
+   "approx": false,
+   "lat": 38.8828,
+   "lng": -120.01717,
+   "addedOn": "2026-12-22",
+   "usedOn": []
+  },
+  {
+   "id": "127278899",
+   "photoUrl": "https://www.mountainproject.com/photo/127278899/in-the-middle",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/127278899_medium_1731199689.jpg?cache=1786041085",
+   "title": "In the middle!",
+   "breadcrumb": "Wisconsin > Central > Black River Falls > Jesus Boulder > Crown Of Thorns ( V8 7B )",
+   "coordArea": "Jesus Boulder",
+   "approx": false,
+   "lat": 44.28128,
+   "lng": -90.82607,
+   "addedOn": "2026-12-22",
    "usedOn": []
   }
  ],

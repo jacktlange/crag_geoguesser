@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T00:51:23+00:00",
+ "generated": "2026-12-22T13:53:22+00:00",
  "photos": [
   {
    "id": "105787726",
@@ -1036,6 +1036,17 @@
    "lng": -106.454
   },
   {
+   "id": "106104306",
+   "photoUrl": "https://www.mountainproject.com/photo/106104306/p2-of-r1",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106104306_medium_1558648313.jpg?cache=1701315209",
+   "title": "P2 of R1",
+   "breadcrumb": "Arizona > Southern Arizona > Mount Lemmon Santa Catalina Mountains > Mount Lemmon Catalina Highway > 3 Windy Point East > Rupley Towers > R-1 ( 5.8+ 5b 16 VI- 15 HVS 4c )",
+   "coordArea": "Rupley Towers",
+   "approx": false,
+   "lat": 32.36736,
+   "lng": -110.71377
+  },
+  {
    "id": "106107766",
    "photoUrl": "https://www.mountainproject.com/photo/106107766/candyland-photo-by-michael-sallade",
    "imageUrl": "https://mountainproject.com/assets/photos/climb/106107766_medium_1558648860.jpg?cache=1701315217",
@@ -1485,17 +1496,6 @@
    "approx": false,
    "lat": 44.0636,
    "lng": -71.16568
-  },
-  {
-   "id": "106244949",
-   "photoUrl": "https://www.mountainproject.com/photo/106244949/double-rainbow-over-the-tower-aug-31-2008",
-   "imageUrl": "https://mountainproject.com/assets/photos/climb/106244949_medium_1494091124.jpg?cache=1724606569",
-   "title": "Double rainbow over the Tower - Aug. 31, 2008.",
-   "breadcrumb": "New Mexico > Enchanted Tower",
-   "coordArea": "Enchanted Tower",
-   "approx": false,
-   "lat": 34.2304,
-   "lng": -107.91698
   },
   {
    "id": "106248775",
@@ -3731,6 +3731,17 @@
    "lng": -80.09347
   },
   {
+   "id": "107369920",
+   "photoUrl": "https://www.mountainproject.com/photo/107369920/twinkie",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107369920_medium_1494184599.jpg?cache=1578933935",
+   "title": "twinkie",
+   "breadcrumb": "Kentucky > Red River Gorge > Northern Gorge > Phantasia > Twinkie ( 5.12a 7a+ 25 VIII+ 25 E5 6a )",
+   "coordArea": "Phantasia",
+   "approx": false,
+   "lat": 37.84495,
+   "lng": -83.64369
+  },
+  {
    "id": "107377316",
    "photoUrl": "https://www.mountainproject.com/photo/107377316/pad-crag",
    "imageUrl": "https://mountainproject.com/assets/photos/climb/107377316_medium_1494185035.jpg?cache=1701317195",
@@ -3894,17 +3905,6 @@
    "approx": false,
    "lat": 34.27101,
    "lng": -118.60312
-  },
-  {
-   "id": "107504160",
-   "photoUrl": "https://www.mountainproject.com/photo/107504160/boulder-in-the-woods-4165284-7172126",
-   "imageUrl": "https://mountainproject.com/assets/photos/climb/107504160_medium_1494193937.jpg?cache=1701317357",
-   "title": "Boulder in the woods <br> 41.65284, -71.72126",
-   "breadcrumb": "Rhode Island > Wickaboxet Management Area",
-   "coordArea": "Wickaboxet Management Area",
-   "approx": false,
-   "lat": 41.6362,
-   "lng": -71.736
   },
   {
    "id": "107507621",
@@ -5095,17 +5095,6 @@
    "lng": -121.14198
   },
   {
-   "id": "108422781",
-   "photoUrl": "https://www.mountainproject.com/photo/108422781/top-out-on-sloper",
-   "imageUrl": "https://mountainproject.com/assets/photos/climb/108422781_medium_1494282368.jpg?cache=1605620259",
-   "title": "Top out on sloper.",
-   "breadcrumb": "Wisconsin > Baraboo Range > Devil's Lake > Devils Lake Bouldering > Burma Rd > Golden Land ( V4 6B )",
-   "coordArea": "Burma Rd",
-   "approx": false,
-   "lat": 43.4,
-   "lng": -89.74329
-  },
-  {
    "id": "108422902",
    "photoUrl": "https://www.mountainproject.com/photo/108422902/dang-those-crimp-are-sharp",
    "imageUrl": "https://mountainproject.com/assets/photos/climb/108422902_medium_1494282375.jpg?cache=1701318273",
@@ -6074,6 +6063,17 @@
    "lng": -105.40813
   },
   {
+   "id": "110328318",
+   "photoUrl": "https://www.mountainproject.com/photo/110328318/connor-dykes-sticking-the-crux-jump-on-his-send-go",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/110328318_medium_1494371048.jpg?cache=1749422204",
+   "title": "Connor Dykes sticking the crux jump on his send go.",
+   "breadcrumb": "Arkansas > North Central Arkansas > Horseshoe Canyon Ranch > W Side > Titanic Boulder > Cradle of the Deep ( 5.13a 7c+ 29 IX+ 29 E6 6c )",
+   "coordArea": "Titanic Boulder",
+   "approx": false,
+   "lat": 36.0053,
+   "lng": -93.2973
+  },
+  {
    "id": "110364635",
    "photoUrl": "https://www.mountainproject.com/photo/110364635/meat-grinder-high-plains-drifter-on-the-shield-wall",
    "imageUrl": "https://mountainproject.com/assets/photos/climb/110364635_medium_1494371850_topo.jpg?cache=1648795535",
@@ -6171,17 +6171,6 @@
    "approx": false,
    "lat": 45.34836,
    "lng": -121.43762
-  },
-  {
-   "id": "110657167",
-   "photoUrl": "https://www.mountainproject.com/photo/110657167/the-final-ridgeline-on-a-summer-evening",
-   "imageUrl": "https://mountainproject.com/assets/photos/climb/110657167_medium_1494342355.jpg?cache=1786751727",
-   "title": "The final ridgeline on a summer evening",
-   "breadcrumb": "California > High Sierra > 07 Humphreys Basin Pine Creek Granite Park > Mt Emerson > Southeast Face (aka t… ( 5.4 4a 12 IV 10 VD 3c )",
-   "coordArea": "Mt Emerson",
-   "approx": false,
-   "lat": 37.24199,
-   "lng": -118.653
   },
   {
    "id": "110657394",
@@ -7579,6 +7568,17 @@
    "approx": false,
    "lat": 34.1799,
    "lng": -85.81795
+  },
+  {
+   "id": "112827744",
+   "photoUrl": "https://www.mountainproject.com/photo/112827744/moe-peace-be-upon-him",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/112827744_medium_1494317283.jpg?cache=1785851555",
+   "title": "Moe,  peace be upon him .",
+   "breadcrumb": "New Hampshire > Southeast Seacoast > Stonehouse Pond > Geezer Wall > Moe Howard Died For O… ( 5.13a 7c+ 29 IX+ 29 E6 6c )",
+   "coordArea": "Geezer Wall",
+   "approx": false,
+   "lat": 43.19831,
+   "lng": -71.09716
   },
   {
    "id": "112850586",
@@ -11508,17 +11508,6 @@
    "lng": -116.14002
   },
   {
-   "id": "123756176",
-   "photoUrl": "https://www.mountainproject.com/photo/123756176/sticking-the-last-hard-move-of-reg-reggio",
-   "imageUrl": "https://mountainproject.com/assets/photos/climb/123756176_medium_1676269038.jpg?cache=1786085415",
-   "title": "Sticking the last hard move of Reg Reggio.",
-   "breadcrumb": "Colorado > Boulder > Flatirons > Central > Elevated Boulder > Reg Reggio ( V9-10 7C+ )",
-   "coordArea": "Elevated Boulder",
-   "approx": false,
-   "lat": 39.97488,
-   "lng": -105.28729
-  },
-  {
    "id": "123764308",
    "photoUrl": "https://www.mountainproject.com/photo/123764308/i-think-that-triangle-roof-is-real-rangers-not-too-sure",
    "imageUrl": "https://mountainproject.com/assets/photos/climb/123764308_medium_1676411673.jpg?cache=1774231520",
@@ -12320,6 +12309,17 @@
    "approx": false,
    "lat": 37.84763,
    "lng": -119.40724
+  },
+  {
+   "id": "125218912",
+   "photoUrl": "https://www.mountainproject.com/photo/125218912/beautiful-position",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/125218912_medium_1698467200.jpg?cache=1698554184",
+   "title": "Beautiful position",
+   "breadcrumb": "International > N America > Canada > British Columbia > Squamish > Stawamus Chief > Sunbeams Wall > Empire in the Sun ( 5.11a 6c 22 VII+ 22 E3 5c )",
+   "coordArea": "Sunbeams Wall",
+   "approx": false,
+   "lat": 49.68259,
+   "lng": -123.14368
   },
   {
    "id": "125248096",
