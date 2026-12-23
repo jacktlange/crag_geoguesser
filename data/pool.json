@@ -32250,6 +32250,21 @@
    "lat": 44.28128,
    "lng": -90.82607,
    "name": null
+  },
+  "https://www.mountainproject.com/area/105739292/rock-canyon": {
+   "lat": 40.2655,
+   "lng": -111.621,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/105814860/shovel-point": {
+   "lat": 47.33938,
+   "lng": -91.18778,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/106099722/potrillo-cliffs": {
+   "lat": 35.7943,
+   "lng": -106.2162,
+   "name": null
   }
  },
  "rejected": {
@@ -32910,7 +32925,9 @@
   "204387538": "filtered: ice, mixed, or snow route (grade or area)",
   "116735651": "filtered: ice, mixed, or snow route (grade or area)",
   "204388797": "filtered: ice, mixed, or snow route (grade or area)",
-  "119090720": "filtered: ice, mixed, or snow route (grade or area)"
+  "119090720": "filtered: ice, mixed, or snow route (grade or area)",
+  "107347713": "filtered: looks like a map, topo, or drawing (caption)",
+  "108908814": "filtered: ice or snow (caption)"
  },
  "photos": [
   {
@@ -46572,7 +46589,9 @@
    "lat": 34.04702,
    "lng": -116.18316,
    "addedOn": "2026-11-05",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-23"
+   ]
   },
   {
    "id": "204165649",
@@ -48129,7 +48148,9 @@
    "lat": 38.7991,
    "lng": -120.1361,
    "addedOn": "2026-11-05",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-23"
+   ]
   },
   {
    "id": "105844421",
@@ -69637,7 +69658,9 @@
    "lat": 38.59818,
    "lng": -90.99526,
    "addedOn": "2026-11-12",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-23"
+   ]
   },
   {
    "id": "106852040",
@@ -78773,7 +78796,9 @@
    "lat": 37.89211,
    "lng": -122.2732,
    "addedOn": "2026-11-14",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-23"
+   ]
   },
   {
    "id": "107614554",
@@ -93128,7 +93153,9 @@
    "lat": 32.37181,
    "lng": -106.59013,
    "addedOn": "2026-11-19",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-23"
+   ]
   },
   {
    "id": "204259574",
@@ -163876,6 +163903,71 @@
    "lat": 44.28128,
    "lng": -90.82607,
    "addedOn": "2026-12-22",
+   "usedOn": []
+  },
+  {
+   "id": "106173287",
+   "photoUrl": "https://www.mountainproject.com/photo/106173287/rock-canyon-mouth-north-side-1-heroin-hut-bouldering-2-106018456-3-105817841-4-1",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106173287_medium_1494085406.jpg?cache=1652796785",
+   "title": "Rock Canyon mouth - North Side <br>  <br> 1. Heroin Hut (bouldering) <br> 2. <a href='https://www.mountainproject.com/area/106018456/bad-bananas'>Bad Bananas</a> <br> 3. <a href='https://www.mountainproject.com/area/105817841/super-bowl-wall'>Super Bowl Wall</a> <br> 4. <a href='https://www.mountainproject.com/area/105846317/the-wasp'>The Wasp</a> <br> 5. <a href='https://www.mountainproject.com/area/105947305/the-jobsite'>The Jobsite</a> Left <br> 6. <a href='https://www.mountainproject.com/area/105947305/the-jobsite'>The Jobsite</a> Right <br> 7. <a href='https://www.mountainproject.com/area/105853667/trilogy-buttress'>Trilogy Buttress</a>",
+   "breadcrumb": "Utah > Wasatch Range > Southern Wasatch > Rock Canyon",
+   "coordArea": "Rock Canyon",
+   "approx": false,
+   "lat": 40.2655,
+   "lng": -111.621,
+   "addedOn": "2026-12-23",
+   "usedOn": []
+  },
+  {
+   "id": "106301067",
+   "photoUrl": "https://www.mountainproject.com/photo/106301067/the-hanging-belay-on-the-great-yawn-56",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106301067_medium_1494095740.jpg?cache=1764656940",
+   "title": "The hanging belay on The Great Yawn. 5.6",
+   "breadcrumb": "Minnesota > N Shore Rock > Tettegouche Sp North Shore > Shovel Point > Great Yawn ( 5.6 4c 14 V 12 S 4b )",
+   "coordArea": "Shovel Point",
+   "approx": false,
+   "lat": 47.33938,
+   "lng": -91.18778,
+   "addedOn": "2026-12-23",
+   "usedOn": []
+  },
+  {
+   "id": "113681586",
+   "photoUrl": "https://www.mountainproject.com/photo/113681586/ryan-jones-on-the-summit-of-the-short-pinnacle-atop-easy-keyhole-with-the-nears-",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/113681586_medium_1507479752.jpg?cache=1783714845",
+   "title": "Ryan Jones on the summit of the short pinnacle atop Easy Keyhole with the Nears in view.",
+   "breadcrumb": "New York > Gunks > Trapps > The Uberfall Left > Easy Keyhole ( 5.3 3+ 10 III 9 VD 3a )",
+   "coordArea": "The Uberfall Left",
+   "approx": false,
+   "lat": 41.737,
+   "lng": -74.18943,
+   "addedOn": "2026-12-23",
+   "usedOn": []
+  },
+  {
+   "id": "121375350",
+   "photoUrl": "https://www.mountainproject.com/photo/121375350/p2-of-route-6",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/121375350_medium_1632780783.jpg?cache=1767727402",
+   "title": "P2 of Route 6",
+   "breadcrumb": "New Mexico > Albuquerque Area > Sandia Mountains West Side > Juan Tabo Canyon > Shield > Route 6 ( 5.6 4c 14 V 12 S 4b )",
+   "coordArea": "Shield",
+   "approx": false,
+   "lat": 35.23568,
+   "lng": -106.46289,
+   "addedOn": "2026-12-23",
+   "usedOn": []
+  },
+  {
+   "id": "123060542",
+   "photoUrl": "https://www.mountainproject.com/photo/123060542/numbering-should-match-the-lam-guide-a-few-routes-for-reference-18-hercules-5758",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/123060542_medium_1663253494.jpg?cache=1762185189",
+   "title": "Numbering should match the LAM Guide. <br> A few routes for reference: <br> 18) Hercules, 5.7/5.8 <br> 20) Cindy's Chimney, 5.7 <br> 22) Chuckwalla, 5.8 <br> 24) Belly Flop, 5.8+ <br> 26) Grandstanding, 5.6 <br> 28) Cave Route, 5.9 <br> 31) Heron's Fissure, 5.8+",
+   "breadcrumb": "New Mexico > Los Alamos White Rock > White Rock > Potrillo Cliffs",
+   "coordArea": "Potrillo Cliffs",
+   "approx": false,
+   "lat": 35.7943,
+   "lng": -106.2162,
+   "addedOn": "2026-12-23",
    "usedOn": []
   }
  ],
