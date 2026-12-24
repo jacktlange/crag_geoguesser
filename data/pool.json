@@ -32265,6 +32265,11 @@
    "lat": 35.7943,
    "lng": -106.2162,
    "name": null
+  },
+  "https://www.mountainproject.com/area/107378037/tomato-wall": {
+   "lat": 47.02389,
+   "lng": -119.9787,
+   "name": null
   }
  },
  "rejected": {
@@ -32927,7 +32932,9 @@
   "204388797": "filtered: ice, mixed, or snow route (grade or area)",
   "119090720": "filtered: ice, mixed, or snow route (grade or area)",
   "107347713": "filtered: looks like a map, topo, or drawing (caption)",
-  "108908814": "filtered: ice or snow (caption)"
+  "108908814": "filtered: ice or snow (caption)",
+  "1200993": "filtered: ice, mixed, or snow route (grade or area)",
+  "115175324": "filtered: looks like a map, topo, or drawing (caption)"
  },
  "photos": [
   {
@@ -81098,7 +81105,9 @@
    "lat": 38.8899,
    "lng": -108.5112,
    "addedOn": "2026-11-15",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-24"
+   ]
   },
   {
    "id": "106315097",
@@ -133897,7 +133906,9 @@
    "lat": 40.73238,
    "lng": -110.84964,
    "addedOn": "2026-12-05",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-24"
+   ]
   },
   {
    "id": "106321512",
@@ -141375,7 +141386,9 @@
    "lat": 34.08177,
    "lng": -116.14129,
    "addedOn": "2026-12-08",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-24"
+   ]
   },
   {
    "id": "204356471",
@@ -154255,7 +154268,9 @@
    "lat": 32.2357,
    "lng": -104.7528,
    "addedOn": "2026-12-15",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-24"
+   ]
   },
   {
    "id": "106054360",
@@ -161940,7 +161955,9 @@
    "lat": 34.01496,
    "lng": -116.15944,
    "addedOn": "2026-12-17",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-24"
+   ]
   },
   {
    "id": "106338532",
@@ -163968,6 +163985,84 @@
    "lat": 35.7943,
    "lng": -106.2162,
    "addedOn": "2026-12-23",
+   "usedOn": []
+  },
+  {
+   "id": "105809292",
+   "photoUrl": "https://www.mountainproject.com/photo/105809292/some-of-the-major-formations-on-the-north-side-of-eldorado-canyon",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/105809292_medium_1557858470.jpg?cache=1711674692",
+   "title": "Some of the major formations on the north side of Eldorado Canyon.",
+   "breadcrumb": "Colorado > Boulder > Eldorado Canyon SP",
+   "coordArea": "Eldorado Canyon SP",
+   "approx": false,
+   "lat": 39.9318,
+   "lng": -105.28121,
+   "addedOn": "2026-12-24",
+   "usedOn": []
+  },
+  {
+   "id": "107908899",
+   "photoUrl": "https://www.mountainproject.com/photo/107908899/view-of-howe-sound-from-top-of-perrys-layback-on-a-chilly-day-with-rain-threaten",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107908899_medium_1494249910.jpg?cache=1758830851",
+   "title": "View of Howe sound from top of Perry's layback - on a chilly day, with rain threatening. I was climbing with a Canadian, who's better adapted to cold! <br>",
+   "breadcrumb": "International > N America > Canada > British Columbia > Squamish > Stawamus Chief > Grand Wall Area > Grand Wall ( 5.11a 6c 22 VII+ 22 E3 5c A0)",
+   "coordArea": "Grand Wall Area",
+   "approx": false,
+   "lat": 49.68218,
+   "lng": -123.14797,
+   "addedOn": "2026-12-24",
+   "usedOn": []
+  },
+  {
+   "id": "111659257",
+   "photoUrl": "https://www.mountainproject.com/photo/111659257/kinda-nice-views-along-the-ridge-photo-by-mary-jane-cross-1982",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/111659257_medium_1494298750.jpg?cache=1784574692",
+   "title": "Kinda nice views along the ridge (Photo by Mary-Jane Cross, 1982)",
+   "breadcrumb": "International > N America > Canada > British Columbia > Columbia-Shushwap > Bugaboos > Pigeon Spire > W Ridge ( 5.4 4a 12 IV 10 VD 3c )",
+   "coordArea": "Pigeon Spire",
+   "approx": false,
+   "lat": 50.7189,
+   "lng": -116.785,
+   "addedOn": "2026-12-24",
+   "usedOn": []
+  },
+  {
+   "id": "114271231",
+   "photoUrl": "https://www.mountainproject.com/photo/114271231/ethan-henderson-leads-whaling-daze-photo-emma-waiss",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/114271231_medium_1524000260.jpg?cache=1726076884",
+   "title": "Ethan Henderson leads Whaling Daze. <br> Photo:  Emma Waiss",
+   "breadcrumb": "Washington > Central Region > Frenchman Coulee Vantage > Echo Basin > Sunshine Wall > (a) Far End > (c) Tomato Wall > Whaling Daze ( 5.10b 6a+ 19 VII- 19 E2 5b )",
+   "coordArea": "(c) Tomato Wall",
+   "approx": false,
+   "lat": 47.02389,
+   "lng": -119.9787,
+   "addedOn": "2026-12-24",
+   "usedOn": []
+  },
+  {
+   "id": "122530021",
+   "photoUrl": "https://www.mountainproject.com/photo/122530021/the-obelisk-on-the-approach-in-the-meadow-through-tombstone-creek",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/122530021_medium_1654569459.jpg?cache=1721739072",
+   "title": "The Obelisk <br> On the approach in the meadow through Tombstone creek",
+   "breadcrumb": "California > Sequoia Kings Canyon Np > Obelisk",
+   "coordArea": "Obelisk",
+   "approx": false,
+   "lat": 36.9079,
+   "lng": -118.854,
+   "addedOn": "2026-12-24",
+   "usedOn": []
+  },
+  {
+   "id": "126532605",
+   "photoUrl": "https://www.mountainproject.com/photo/126532605/come-on-people-do-better",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/126532605_medium_1720796383.jpg?cache=1786062336",
+   "title": "Come on people, do better.",
+   "breadcrumb": "California > Yosemite NP > Tuolumne Meadows > Stately Pleasure Dome > Aoxomoxoa ( 5.5 4b 13 IV+ 11 MS 4a PG13)",
+   "coordArea": "Stately Pleasure Dome",
+   "approx": false,
+   "lat": 37.83546,
+   "lng": -119.4577,
+   "addedOn": "2026-12-24",
    "usedOn": []
   }
  ],
