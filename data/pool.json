@@ -32270,6 +32270,26 @@
    "lat": 47.02389,
    "lng": -119.9787,
    "name": null
+  },
+  "https://www.mountainproject.com/area/105850035/mary-jane-cliff": {
+   "lat": 36.26933,
+   "lng": -115.66735,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/105744708/high-wire-crag": {
+   "lat": 39.7378,
+   "lng": -105.3196,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/107775429/the-watchtower": {
+   "lat": 36.60746,
+   "lng": -118.69917,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/105744225/flagstaff": {
+   "lat": 40.0014,
+   "lng": -105.296,
+   "name": null
   }
  },
  "rejected": {
@@ -32934,7 +32954,9 @@
   "107347713": "filtered: looks like a map, topo, or drawing (caption)",
   "108908814": "filtered: ice or snow (caption)",
   "1200993": "filtered: ice, mixed, or snow route (grade or area)",
-  "115175324": "filtered: looks like a map, topo, or drawing (caption)"
+  "115175324": "filtered: looks like a map, topo, or drawing (caption)",
+  "106400432": "filtered: looks like a map, topo, or drawing (caption)",
+  "121528691": "filtered: looks like a map, topo, or drawing (caption)"
  },
  "photos": [
   {
@@ -37722,7 +37744,9 @@
    "lat": 38.58584,
    "lng": -78.36788,
    "addedOn": "2026-11-01",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-25"
+   ]
   },
   {
    "id": "113653601",
@@ -67560,7 +67584,9 @@
    "lat": 39.99738,
    "lng": -105.41615,
    "addedOn": "2026-11-10",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-25"
+   ]
   },
   {
    "id": "109308126",
@@ -73165,7 +73191,9 @@
    "lat": 53.16799,
    "lng": -117.95214,
    "addedOn": "2026-11-12",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-25"
+   ]
   },
   {
    "id": "112488957",
@@ -83720,7 +83748,7 @@
   {
    "id": "204242858",
    "photoUrl": "https://www.mountainproject.com/photo/204242858/ian-hidden-in-the-mini-rest-hueco",
-   "imageUrl": "https://mountainproject.com/assets/photos/climb/204242858_medium_1794800499.jpg?cache=1794800504",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/204242858_medium_1794800499.jpg?cache=1794972262",
    "title": "Ian hidden in the mini rest hueco.",
    "breadcrumb": "Kentucky > Red River Gorge > Pmrp Pendergrass Murray Recreational Preserve > Coal Bank Hollow > Solar Collector > Chicken Boy ( 5.11b/c 6c+ 23 VIII- 24 E4 6a )",
    "coordArea": "Solar Collector",
@@ -83728,7 +83756,9 @@
    "lat": 37.67785,
    "lng": -83.73527,
    "addedOn": "2026-11-15",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-25"
+   ]
   },
   {
    "id": "118859436",
@@ -146776,7 +146806,9 @@
    "lat": 40.0682,
    "lng": -75.22034,
    "addedOn": "2026-12-10",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-25"
+   ]
   },
   {
    "id": "1203198",
@@ -164063,6 +164095,71 @@
    "lat": 37.83546,
    "lng": -119.4577,
    "addedOn": "2026-12-24",
+   "usedOn": []
+  },
+  {
+   "id": "106764988",
+   "photoUrl": "https://www.mountainproject.com/photo/106764988/the-az-sunsets-never-get-old-even-if-you-still-have-a-pitch-to-go-with-no-headla",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106764988_medium_1494138848.jpg?cache=1745735265",
+   "title": "The AZ sunsets never get old. Even if you still have a pitch to go with no headlamp!",
+   "breadcrumb": "Arizona > Southern Arizona > Cochise Stronghold > W Stronghold > Sheepshead Area Southwest > Sheepshead > Ewephoria ( 5.8 5b 16 VI- 15 HVS 4c )",
+   "coordArea": "Sheepshead",
+   "approx": false,
+   "lat": 31.87031,
+   "lng": -109.99388,
+   "addedOn": "2026-12-25",
+   "usedOn": []
+  },
+  {
+   "id": "106837968",
+   "photoUrl": "https://www.mountainproject.com/photo/106837968/dave-doing-what-he-does-best-about-to-fall-just-kiding",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106837968_medium_1494144531.jpg?cache=1774298861",
+   "title": "Dave doing what he does best. \"about to fall\" just kiding!",
+   "breadcrumb": "Nevada > Southern Nevada > Mt Charleston > Route 157 Kyle Canyon > Mary Jane Trailhead Temporarily Closed > Mary Jane Cliff > Mary Jane ( 5.11b 6c 23 VIII- 23 E3 5c )",
+   "coordArea": "Mary Jane Cliff",
+   "approx": false,
+   "lat": 36.26933,
+   "lng": -115.66735,
+   "addedOn": "2026-12-25",
+   "usedOn": []
+  },
+  {
+   "id": "121531844",
+   "photoUrl": "https://www.mountainproject.com/photo/121531844/youll-feel-it-in-your-right-leg-the-following-day",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/121531844_medium_1635185359.jpg?cache=1793031857",
+   "title": "You'll feel it in your right leg the following day!",
+   "breadcrumb": "Colorado > Golden > Clear Creek Canyon > High Wire Crag > Rd Rash Roof ( 5.12a 7a+ 25 VIII+ 25 E5 6a )",
+   "coordArea": "High Wire Crag",
+   "approx": false,
+   "lat": 39.7378,
+   "lng": -105.3196,
+   "addedOn": "2026-12-25",
+   "usedOn": []
+  },
+  {
+   "id": "121904496",
+   "photoUrl": "https://www.mountainproject.com/photo/121904496/mr-big-himself-and-his-sweet-mullet-at-the-base-of-what-would-become-big-time-ri",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/121904496_medium_1643077085.jpg?cache=1753732893",
+   "title": "Mr. Big himself. And his sweet mullet. At the base of what would become Big Time. Richard Leversee, self-portrait. RIP",
+   "breadcrumb": "California > Sequoia Kings Canyon Np > Tokopah Valley > Watchtower > Big Time ( 5.12a 7a+ 25 VIII+ 25 E5 6a )",
+   "coordArea": "Watchtower",
+   "approx": false,
+   "lat": 36.60746,
+   "lng": -118.69917,
+   "addedOn": "2026-12-25",
+   "usedOn": []
+  },
+  {
+   "id": "122903848",
+   "photoUrl": "https://www.mountainproject.com/photo/122903848/from-short-and-sweet-to-40-foot-traverses-flagstaff-has-you-covered",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/122903848_medium_1660661745.jpg?cache=1762799357",
+   "title": "From short and sweet to 40 foot traverses, Flagstaff has you covered.",
+   "breadcrumb": "Colorado > Boulder > Flagstaff",
+   "coordArea": "Flagstaff",
+   "approx": false,
+   "lat": 40.0014,
+   "lng": -105.296,
+   "addedOn": "2026-12-25",
    "usedOn": []
   }
  ],
