@@ -32290,6 +32290,16 @@
    "lat": 40.0014,
    "lng": -105.296,
    "name": null
+  },
+  "https://www.mountainproject.com/area/114165539/boulder-row": {
+   "lat": 33.03135,
+   "lng": -116.99701,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/200736413/the-mean-green-roof": {
+   "lat": 42.61551,
+   "lng": -91.56141,
+   "name": null
   }
  },
  "rejected": {
@@ -34305,7 +34315,7 @@
   {
    "id": "204134804",
    "photoUrl": "https://www.mountainproject.com/photo/204134804/middle-rock",
-   "imageUrl": "https://mountainproject.com/assets/photos/climb/204134804_medium_1793404652_topo.jpg?cache=1793419195",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/204134804_medium_1793404652_topo.jpg?cache=1797644979",
    "title": "Middle Rock.",
    "breadcrumb": "Montana > Southwest Region > Helena Area > Sheep Mountain > Middle Rock",
    "coordArea": "Middle Rock",
@@ -34313,7 +34323,9 @@
    "lat": 46.49868,
    "lng": -112.02389,
    "addedOn": "2026-10-31",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-26"
+   ]
   },
   {
    "id": "109733740",
@@ -83979,7 +83991,9 @@
    "lat": 36.96376,
    "lng": -92.94017,
    "addedOn": "2026-11-15",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-26"
+   ]
   },
   {
    "id": "106317936",
@@ -106760,7 +106774,9 @@
    "lat": 38.81658,
    "lng": -108.60438,
    "addedOn": "2026-11-24",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-26"
+   ]
   },
   {
    "id": "125745028",
@@ -107726,7 +107742,9 @@
    "lat": 40.91737,
    "lng": -74.7619,
    "addedOn": "2026-11-24",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-26"
+   ]
   },
   {
    "id": "126284158",
@@ -134863,7 +134881,9 @@
    "lat": 39.61491,
    "lng": -76.65157,
    "addedOn": "2026-12-05",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-26"
+   ]
   },
   {
    "id": "114087004",
@@ -164160,6 +164180,97 @@
    "lat": 40.0014,
    "lng": -105.296,
    "addedOn": "2026-12-25",
+   "usedOn": []
+  },
+  {
+   "id": "107355243",
+   "photoUrl": "https://www.mountainproject.com/photo/107355243/the-route",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107355243_medium_1494183620.jpg?cache=1759835006",
+   "title": "The route.",
+   "breadcrumb": "W Virginia > Seneca Rocks > S Peak - W Face > South Peak West Face Main Area > Green Wall ( 5.7 5a 15 V+ 13 MVS 4b )",
+   "coordArea": "South Peak West Face Main Area",
+   "approx": false,
+   "lat": 38.83453,
+   "lng": -79.36677,
+   "addedOn": "2026-12-26",
+   "usedOn": []
+  },
+  {
+   "id": "107769469",
+   "photoUrl": "https://www.mountainproject.com/photo/107769469/the-view-from-the-trail-at-solitude-lake",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107769469_medium_1494210321.jpg?cache=1712797333",
+   "title": "The view from the trail at Solitude Lake.",
+   "breadcrumb": "Colorado > Alpine Rock > RMNP - Rock > Glacier Gorge > Arrowhead > Ripsaw/Northeast Ridge ( 5.10a 6a 18 VI+ 18 E1 5a )",
+   "coordArea": "Arrowhead",
+   "approx": false,
+   "lat": 40.2683,
+   "lng": -105.65,
+   "addedOn": "2026-12-26",
+   "usedOn": []
+  },
+  {
+   "id": "112026570",
+   "photoUrl": "https://www.mountainproject.com/photo/112026570/here-are-some-ways-to-start-105748714-i-have-not-done-the-starts-labeled-direct-",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/112026570_medium_1494316977_topo.jpg?cache=1784848350",
+   "title": "Here are some ways to start <a href='https://www.mountainproject.com/route/105748714/ellingwood-ledges'>Ellingwood Ledges</a>. I have not done the starts labeled \"Direct\" and \"Most-Ledges\". <br>  <br> The \"Full-Ledges\" start - after a little up climbing and a little down climbing - passes just above a large slung horn with old rap rope as of July 2016.  The old rap rope was knotted off for a two-stranded rap, and it was a little sun-bleached with some sheath damage visible in one strand about 15 feet down from the anchor. <br>  <br> In July 2017, the rap station was gone.",
+   "breadcrumb": "Colorado > Alpine Rock > Sangre De Cristo Range > Crestones > Ellingwood Ledges ( 5.7 5a 15 V+ 13 MVS 4b )",
+   "coordArea": "Crestones",
+   "approx": false,
+   "lat": 37.96669,
+   "lng": -105.585,
+   "addedOn": "2026-12-26",
+   "usedOn": []
+  },
+  {
+   "id": "112403212",
+   "photoUrl": "https://www.mountainproject.com/photo/112403212/key-ledge-on-approach",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/112403212_medium_1494302830.jpg?cache=1702072203",
+   "title": "Key ledge on approach",
+   "breadcrumb": "Arizona > Northern Arizona > Sedona Area > Sedona > Mormon Canyon > Fin - S Ramp ( 5.7 5a 15 V+ 13 MVS 4b PG13)",
+   "coordArea": "Mormon Canyon",
+   "approx": false,
+   "lat": 34.90767,
+   "lng": -111.76742,
+   "addedOn": "2026-12-26",
+   "usedOn": []
+  },
+  {
+   "id": "119012920",
+   "photoUrl": "https://www.mountainproject.com/photo/119012920/pulling-through-the-crux-on-the-fa-photo-by-margot",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/119012920_medium_1591738714.jpg?cache=1734120553",
+   "title": "Pulling through the crux on the FA. Photo by Margot",
+   "breadcrumb": "California > San Diego County > N San Diego County > Lake Ramona > Boulder Row > Roses & Thorns ( 5.12b 7b 26 VIII+ 26 E5 6b PG13)",
+   "coordArea": "Boulder Row",
+   "approx": false,
+   "lat": 33.03135,
+   "lng": -116.99701,
+   "addedOn": "2026-12-26",
+   "usedOn": []
+  },
+  {
+   "id": "122769995",
+   "photoUrl": "https://www.mountainproject.com/photo/122769995/the-low-road-photo-by-brian-p",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/122769995_medium_1658345419.jpg?cache=1670205862",
+   "title": "The Low Road, photo by Brian P.",
+   "breadcrumb": "Wisconsin > Northwest > Willow River SP > Low Rd ( 5.12b 7b 26 VIII+ 26 E5 6b )",
+   "coordArea": "Willow River SP",
+   "approx": false,
+   "lat": 45.0196,
+   "lng": -92.67417,
+   "addedOn": "2026-12-26",
+   "usedOn": []
+  },
+  {
+   "id": "201073936",
+   "photoUrl": "https://www.mountainproject.com/photo/201073936/straddled-in-awe-jamie-and-raud-cuddle-and-gaze-at-the-green-nut-i-just-wish-the",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/201073936_medium_1748737721.jpg?cache=1786002461",
+   "title": "Straddled in awe, Jamie and Raud cuddle and gaze at The Green Nut. I just wish they would look at me like this.",
+   "breadcrumb": "Iowa > Backbone SP > Bouldering > Mean Green Roof > MGNM ( V8-9 7B+ )",
+   "coordArea": "Mean Green Roof",
+   "approx": false,
+   "lat": 42.61551,
+   "lng": -91.56141,
+   "addedOn": "2026-12-26",
    "usedOn": []
   }
  ],
