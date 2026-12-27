@@ -32300,6 +32300,26 @@
    "lat": 42.61551,
    "lng": -91.56141,
    "name": null
+  },
+  "https://www.mountainproject.com/area/105805263/8000-foot-crag": {
+   "lat": 34.17292,
+   "lng": -116.71806,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/113861540/chubb-trail-crack-wall": {
+   "lat": 38.53108,
+   "lng": -90.57099,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/106753099/cyanide-gully": {
+   "lat": 37.37104,
+   "lng": -118.68502,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/107573792/tom-tom-tower-area": {
+   "lat": 37.31737,
+   "lng": -109.85952,
+   "name": null
   }
  },
  "rejected": {
@@ -51846,7 +51866,9 @@
    "lat": 36.4158,
    "lng": -106.19749,
    "addedOn": "2026-11-06",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-27"
+   ]
   },
   {
    "id": "122560554",
@@ -66210,7 +66232,9 @@
    "lat": 43.76279,
    "lng": -110.746,
    "addedOn": "2026-11-10",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-27"
+   ]
   },
   {
    "id": "204204679",
@@ -70346,7 +70370,9 @@
    "lat": 29.25642,
    "lng": -103.01123,
    "addedOn": "2026-11-12",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-27"
+   ]
   },
   {
    "id": "125465176",
@@ -126605,7 +126631,9 @@
    "lat": 36.57844,
    "lng": -118.29228,
    "addedOn": "2026-12-01",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-27"
+   ]
   },
   {
    "id": "110657394",
@@ -149846,7 +149874,9 @@
    "lat": 37.25928,
    "lng": -112.97265,
    "addedOn": "2026-12-12",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-27"
+   ]
   },
   {
    "id": "108851317",
@@ -164271,6 +164301,110 @@
    "lat": 42.61551,
    "lng": -91.56141,
    "addedOn": "2026-12-26",
+   "usedOn": []
+  },
+  {
+   "id": "106185636",
+   "photoUrl": "https://www.mountainproject.com/photo/106185636/cool-looking-cloud-altocumulus-lenticularis-8000-foot-crag",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106185636_medium_1494086319.jpg?cache=1736791102",
+   "title": "Cool-looking cloud (Altocumulus Lenticularis), 8000 Foot Crag",
+   "breadcrumb": "California > San Bernardino Mountains > Highway 38 Crags > 8000 Foot Crag",
+   "coordArea": "8000 Foot Crag",
+   "approx": false,
+   "lat": 34.17292,
+   "lng": -116.71806,
+   "addedOn": "2026-12-27",
+   "usedOn": []
+  },
+  {
+   "id": "107040884",
+   "photoUrl": "https://www.mountainproject.com/photo/107040884/the-arch-photo-by-blitzo",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107040884_medium_1494161298.jpg?cache=1790714508",
+   "title": "The Arch. <br> Photo by Blitzo.",
+   "breadcrumb": "California > Eastern Sierra > Lone Pine Area > Alabama Hills",
+   "coordArea": "Alabama Hills",
+   "approx": false,
+   "lat": 36.59552,
+   "lng": -118.1086,
+   "addedOn": "2026-12-27",
+   "usedOn": []
+  },
+  {
+   "id": "110317507",
+   "photoUrl": "https://www.mountainproject.com/photo/110317507/beautiful-summit-the-climbereh-not-so-much",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/110317507_medium_1494370808.jpg?cache=1724130111",
+   "title": "Beautiful summit.  The climber...eh, not so much.",
+   "breadcrumb": "California > Yosemite NP > Tuolumne Meadows > Fairview Dome > W Face > Lucky Streaks ( 5.10+ 6b+ 21 VII+ 20 E3 5b )",
+   "coordArea": "W Face",
+   "approx": false,
+   "lat": 37.87012,
+   "lng": -119.40627,
+   "addedOn": "2026-12-27",
+   "usedOn": []
+  },
+  {
+   "id": "114025217",
+   "photoUrl": "https://www.mountainproject.com/photo/114025217/chubb-trail-crack-wall",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/114025217_medium_1516406502_topo.jpg?cache=1752944486",
+   "title": "Chubb Trail Crack Wall",
+   "breadcrumb": "Missouri > Em Chubb Trail Crag > Chubb Trail Crack Wall",
+   "coordArea": "Chubb Trail Crack Wall",
+   "approx": false,
+   "lat": 38.53108,
+   "lng": -90.57099,
+   "addedOn": "2026-12-27",
+   "usedOn": []
+  },
+  {
+   "id": "120007761",
+   "photoUrl": "https://www.mountainproject.com/photo/120007761/charlie-barrett-getting-the-goods",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/120007761_medium_1606764877.jpg?cache=1744134270",
+   "title": "Charlie Barrett getting the goods.",
+   "breadcrumb": "California > Eastern Sierra > Bishop Area > Pine Creek Canyon > Cyanide Gully > King of the Jungle ( 5.14a 8b+ 32 X+ 32 E8 7a )",
+   "coordArea": "Cyanide Gully",
+   "approx": false,
+   "lat": 37.37104,
+   "lng": -118.68502,
+   "addedOn": "2026-12-27",
+   "usedOn": []
+  },
+  {
+   "id": "120009657",
+   "photoUrl": "https://www.mountainproject.com/photo/120009657/climber-on-the-left-is-on-evil-empire-climber-on-the-right-is-on-conquistador",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/120009657_medium_1606786379.jpg?cache=1774312821",
+   "title": "Climber on the left is on Evil Empire, climber on the right is on Conquistador",
+   "breadcrumb": "Nevada > Southern Nevada > Red Rocks > First Pullout Calico I > Civilization Crag > Conquistador ( 5.10d 6b+ 21 VII+ 21 E3 5b )",
+   "coordArea": "Civilization Crag",
+   "approx": false,
+   "lat": 36.14543,
+   "lng": -115.42639,
+   "addedOn": "2026-12-27",
+   "usedOn": []
+  },
+  {
+   "id": "122848499",
+   "photoUrl": "https://www.mountainproject.com/photo/122848499/staring-down-the-business-on-pitch-4-the-blue-zirconia",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/122848499_medium_1659763210.jpg?cache=1715205138",
+   "title": "Staring down the business on pitch 4, the Blue Zirconia.",
+   "breadcrumb": "California > High Sierra > 08 Bishop Pass Evolution > Trapezoid Peak > Shield of Dreams ( 5.13b 8a 29 IX+ 30 E7 6c )",
+   "coordArea": "Trapezoid Peak",
+   "approx": false,
+   "lat": 37.124,
+   "lng": -118.576,
+   "addedOn": "2026-12-27",
+   "usedOn": []
+  },
+  {
+   "id": "124338421",
+   "photoUrl": "https://www.mountainproject.com/photo/124338421/ben-kiessel-on-tom-tom",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/124338421_medium_1685833773.jpg?cache=1796143367",
+   "title": "Ben Kiessel on Tom Tom.",
+   "breadcrumb": "Utah > Southeast Utah > San Juan County > Valley of the Gods > Tom-Tom Tower Area",
+   "coordArea": "Tom-Tom Tower Area",
+   "approx": false,
+   "lat": 37.31737,
+   "lng": -109.85952,
+   "addedOn": "2026-12-27",
    "usedOn": []
   }
  ],
