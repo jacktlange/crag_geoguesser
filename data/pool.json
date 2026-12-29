@@ -32325,6 +32325,31 @@
    "lat": 34.01999,
    "lng": -116.16161,
    "name": null
+  },
+  "https://www.mountainproject.com/area/106354866/mosquito-coast": {
+   "lat": 38.77569,
+   "lng": -120.7484,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/107169728/north-face": {
+   "lat": 33.77166,
+   "lng": -116.69612,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/105821848/the-teapot": {
+   "lat": 34.87421,
+   "lng": -111.73225,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/107095285/cragmont": {
+   "lat": 37.2107,
+   "lng": -112.955,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/106735022/white-trash-wall": {
+   "lat": 34.09803,
+   "lng": -118.73435,
+   "name": null
   }
  },
  "rejected": {
@@ -49755,7 +49780,9 @@
    "lat": 42.65228,
    "lng": -70.64499,
    "addedOn": "2026-11-06",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-29"
+   ]
   },
   {
    "id": "203109826",
@@ -95312,7 +95339,9 @@
    "lat": 34.30895,
    "lng": -116.87802,
    "addedOn": "2026-11-20",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-29"
+   ]
   },
   {
    "id": "127264941",
@@ -124647,7 +124676,9 @@
    "lat": 40.29157,
    "lng": -105.48609,
    "addedOn": "2026-11-30",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-29"
+   ]
   },
   {
    "id": "204329160",
@@ -127632,7 +127663,9 @@
    "lat": 37.62401,
    "lng": -89.40907,
    "addedOn": "2026-12-01",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-29"
+   ]
   },
   {
    "id": "117057008",
@@ -153258,7 +153291,9 @@
    "lat": 44.00157,
    "lng": -121.37577,
    "addedOn": "2026-12-14",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-29"
+   ]
   },
   {
    "id": "107390549",
@@ -164511,6 +164546,84 @@
    "lat": 37.3843,
    "lng": -118.67756,
    "addedOn": "2026-12-28",
+   "usedOn": []
+  },
+  {
+   "id": "108292698",
+   "photoUrl": "https://www.mountainproject.com/photo/108292698/antline-boulder-click-for-high-res-version-1-approach-problem-50-2-boulder-probl",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/108292698_medium_1494274352.jpg?cache=1623106140",
+   "title": "Antline Boulder. Click for high-res version. <br>  <br> (1) Approach Problem (5.0), <br> (2) Boulder Problem (5.12), <br> (3) Antline Alternate (5.11+), <br> (4) Antline (5.11), <br> (5a-e) Skinnin' the Cat (5.9-5.10+) <br>  <br> Boulder (crashpad recommended) or TR from good bolts. <br>",
+   "breadcrumb": "California > Lake Tahoe > Highway 50 Corridor > Placerville > Mosquito Coast",
+   "coordArea": "Mosquito Coast",
+   "approx": false,
+   "lat": 38.77569,
+   "lng": -120.7484,
+   "addedOn": "2026-12-29",
+   "usedOn": []
+  },
+  {
+   "id": "110998052",
+   "photoUrl": "https://www.mountainproject.com/photo/110998052/my-6-year-old-son-cruising-on-the-2nd-pitch-of-graham-crackers",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/110998052_medium_1494360744.jpg?cache=1760451693",
+   "title": "My 6 year old son cruising on the 2nd pitch of Graham Crackers.",
+   "breadcrumb": "California > Tahquitz Suicide Rocks > Suicide Rock > (v) N Face > Graham Crackers ( 5.6 4c 14 V 12 S 4b )",
+   "coordArea": "(v) N Face",
+   "approx": false,
+   "lat": 33.77166,
+   "lng": -116.69612,
+   "addedOn": "2026-12-29",
+   "usedOn": []
+  },
+  {
+   "id": "112268957",
+   "photoUrl": "https://www.mountainproject.com/photo/112268957/view-from-the-last-belay",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/112268957_medium_1494329304.jpg?cache=1788056967",
+   "title": "View from the last belay",
+   "breadcrumb": "Arizona > Northern Arizona > Sedona Area > Sedona > Mitten Ridge > Teapot > Wild Wild West ( 5.11- 6c 22 VIII- 22 E3 5c )",
+   "coordArea": "Teapot",
+   "approx": false,
+   "lat": 34.87421,
+   "lng": -111.73225,
+   "addedOn": "2026-12-29",
+   "usedOn": []
+  },
+  {
+   "id": "112967667",
+   "photoUrl": "https://www.mountainproject.com/photo/112967667/view-from-cragmont-trail-photo-bernard-lam",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/112967667_medium_1495867272.jpg?cache=1732487515",
+   "title": "View from Cragmont Trail. Photo Bernard Lam",
+   "breadcrumb": "Utah > Southwest Utah > Zion NP > Mt Carmel Tunnel > Cragmont",
+   "coordArea": "Cragmont",
+   "approx": false,
+   "lat": 37.2107,
+   "lng": -112.955,
+   "addedOn": "2026-12-29",
+   "usedOn": []
+  },
+  {
+   "id": "116583281",
+   "photoUrl": "https://www.mountainproject.com/photo/116583281/arnel-on-lead",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/116583281_medium_1551890360.jpg?cache=1740160869",
+   "title": "Arnel on lead",
+   "breadcrumb": "California > Los Angeles Basin > Santa Monica Mountains > Malibu Creek SP > Century Lake Area > White Trash Wall > Trailer Park ( 5.11c 6c+ 24 VIII- 24 E4 6a )",
+   "coordArea": "White Trash Wall",
+   "approx": false,
+   "lat": 34.09803,
+   "lng": -118.73435,
+   "addedOn": "2026-12-29",
+   "usedOn": []
+  },
+  {
+   "id": "200828538",
+   "photoUrl": "https://www.mountainproject.com/photo/200828538/drone-photo-by-john-of-me-climbing-wildfire",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/200828538_medium_1745288610.jpg?cache=1793583314",
+   "title": "Drone photo by John of me climbing Wildfire.",
+   "breadcrumb": "Idaho > E Idaho > Massacre Rocks > Eagle Wall > Eagle Wall Left Center > Wildfire ( 5.12a 7a+ 25 VIII+ 25 E5 6a )",
+   "coordArea": "Eagle Wall Left Center",
+   "approx": false,
+   "lat": 42.68172,
+   "lng": -113.00445,
+   "addedOn": "2026-12-29",
    "usedOn": []
   }
  ],

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T07:28:09+00:00",
+ "generated": "2026-12-29T14:54:55+00:00",
  "photos": [
   {
    "id": "105787726",
@@ -1364,6 +1364,17 @@
    "approx": false,
    "lat": 48.55186,
    "lng": -120.59014
+  },
+  {
+   "id": "106256898",
+   "photoUrl": "https://www.mountainproject.com/photo/106256898/the-left-and-right-buttresses-in-the-late-afternoon-sun-of-september",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106256898_medium_1494092030.jpg?cache=1701315466",
+   "title": "The left and right buttresses in the late afternoon sun of September.",
+   "breadcrumb": "Colorado > Estes Park Valley > Co Hwy 7 Tributaries > Pierson Mountain > Pierson Point",
+   "coordArea": "Pierson Point",
+   "approx": false,
+   "lat": 40.29157,
+   "lng": -105.48609
   },
   {
    "id": "106257049",
@@ -4908,17 +4919,6 @@
    "lng": -118.57058
   },
   {
-   "id": "108461092",
-   "photoUrl": "https://www.mountainproject.com/photo/108461092/tim-and-rich-at-low-tide-crack-not-po-cliff",
-   "imageUrl": "https://mountainproject.com/assets/photos/climb/108461092_medium_1494284156.jpg?cache=1701318294",
-   "title": "Tim and Rich at Low Tide Crack, not P.O. Cliff!",
-   "breadcrumb": "California > Northwest California > Sue-meg SP > Pacific Ocean Cliff",
-   "coordArea": "Pacific Ocean Cliff",
-   "approx": false,
-   "lat": 41.1384,
-   "lng": -124.1562
-  },
-  {
    "id": "108481920",
    "photoUrl": "https://www.mountainproject.com/photo/108481920/tim-armstrong-snags-the-sloping-jug-on-the-shutdown",
    "imageUrl": "https://mountainproject.com/assets/photos/climb/108481920_medium_1494285815.jpg?cache=1701318305",
@@ -5414,17 +5414,6 @@
    "lng": -109.233
   },
   {
-   "id": "109367609",
-   "photoUrl": "https://www.mountainproject.com/photo/109367609/redwood-coast-bouldering-climber-josh-kornish-photo-credit-cristine-boles",
-   "imageUrl": "https://mountainproject.com/assets/photos/climb/109367609_medium_1494348265.jpg?cache=1784932401",
-   "title": "Redwood Coast bouldering... <br>  <br> Climber: Josh Kornish <br> photo credit: Cristine Boles",
-   "breadcrumb": "California > Northwest California",
-   "coordArea": "Northwest California",
-   "approx": false,
-   "lat": 40.82207,
-   "lng": -124.11247
-  },
-  {
    "id": "109368014",
    "photoUrl": "https://www.mountainproject.com/photo/109368014/the-descent-ramp-i-used-instead-of-the-flake-or-rappelling-the-flake-can-be-seen",
    "imageUrl": "https://mountainproject.com/assets/photos/climb/109368014_medium_1494348273_topo.jpg?cache=1793792683",
@@ -5832,6 +5821,17 @@
    "lng": -120.72659
   },
   {
+   "id": "110111218",
+   "photoUrl": "https://www.mountainproject.com/photo/110111218/photo-of-cock-magic-from-the-river-trail-facing-south",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/110111218_medium_1494369580.jpg?cache=1701318805",
+   "title": "Photo of \"Cock Magic\" from the river trail facing south",
+   "breadcrumb": "Oregon > Central Oregon > Central Oregon Bouldering > Bend Area > Cascade Lakes Highway > Meadow Camp Aka Meadow Picnic Area > Cock Magic ( V1 5 )",
+   "coordArea": "Meadow Camp Aka Meadow Picnic Area",
+   "approx": false,
+   "lat": 44.00157,
+   "lng": -121.37577
+  },
+  {
    "id": "110163716",
    "photoUrl": "https://www.mountainproject.com/photo/110163716/james-leavy-getting-the-send-rock-canyon-classic",
    "imageUrl": "https://mountainproject.com/assets/photos/climb/110163716_medium_1494370633.jpg?cache=1753723787",
@@ -6061,17 +6061,6 @@
    "approx": false,
    "lat": 32.37181,
    "lng": -106.59013
-  },
-  {
-   "id": "110630687",
-   "photoUrl": "https://www.mountainproject.com/photo/110630687/the-captain",
-   "imageUrl": "https://mountainproject.com/assets/photos/climb/110630687_medium_1494341800.jpg?cache=1658278366",
-   "title": "The Captain",
-   "breadcrumb": "California > Yosemite NP > Yosemite Valley > Valley N Side > B. El Capitan",
-   "coordArea": "B. El Capitan",
-   "approx": false,
-   "lat": 37.73051,
-   "lng": -119.6356
   },
   {
    "id": "110657167",
@@ -6501,6 +6490,17 @@
    "approx": false,
    "lat": 31.92476,
    "lng": -106.04707
+  },
+  {
+   "id": "111465637",
+   "photoUrl": "https://www.mountainproject.com/photo/111465637/parking-lot-arete-v3",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/111465637_medium_1494363466.jpg?cache=1591220366",
+   "title": "Parking Lot Arete, V3.",
+   "breadcrumb": "Massachusetts > N Shore > Cape Ann > Dogtown > Parking Lot Boulder",
+   "coordArea": "Parking Lot Boulder",
+   "approx": false,
+   "lat": 42.65228,
+   "lng": -70.64499
   },
   {
    "id": "111477756",
@@ -7018,17 +7018,6 @@
    "approx": false,
    "lat": 44.38995,
    "lng": -72.84965
-  },
-  {
-   "id": "112106567",
-   "photoUrl": "https://www.mountainproject.com/photo/112106567/chris-powering-through-the-roof",
-   "imageUrl": "https://mountainproject.com/assets/photos/climb/112106567_medium_1494321580.jpg?cache=1787665191",
-   "title": "Chris powering through the roof.",
-   "breadcrumb": "Utah > Wasatch Range > Southern Wasatch > American Fork Canyon > Membrane > Membrane Roof ( 5.13a 7c+ 29 IX+ 29 E6 6c )",
-   "coordArea": "Membrane",
-   "approx": false,
-   "lat": 40.44666,
-   "lng": -111.68668
   },
   {
    "id": "112111218",
@@ -9033,6 +9022,17 @@
    "lng": -111.2293
   },
   {
+   "id": "117286298",
+   "photoUrl": "https://www.mountainproject.com/photo/117286298/zac-tucker-on-his-first-outdoor-climbing-route",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/117286298_medium_1561933135.jpg?cache=1702073370",
+   "title": "Zac Tucker on his first outdoor climbing route.",
+   "breadcrumb": "California > San Bernardino Mountains > Big Bear Lake Area > Big Bear North > Big Bear City Area > Holcomb Valley Pinnacles > Central Pinnacles > Motherlode Rock > Motherlode Rock North Face > Whiptail ( 5.9 5c 17 VI 17 HVS 5a )",
+   "coordArea": "Motherlode Rock North Face",
+   "approx": false,
+   "lat": 34.30895,
+   "lng": -116.87802
+  },
+  {
    "id": "117292276",
    "photoUrl": "https://www.mountainproject.com/photo/117292276/racking-up-brought-too-many-cams",
    "imageUrl": "https://mountainproject.com/assets/photos/climb/117292276_medium_1562014087.jpg?cache=1765897778",
@@ -9856,17 +9856,6 @@
    "approx": false,
    "lat": 31.47633,
    "lng": -92.99513
-  },
-  {
-   "id": "119135697",
-   "photoUrl": "https://www.mountainproject.com/photo/119135697/a-short-but-nice-route-i-feel-like-this-is-v3",
-   "imageUrl": "https://mountainproject.com/assets/photos/climb/119135697_medium_1593549100.jpg?cache=1702073788",
-   "title": "A short but nice route. I feel like this is V3.",
-   "breadcrumb": "California > San Francisco Bay Area > Marinnorthwest Bay Area > Mickey's Beach > Stinson Beach",
-   "coordArea": "Stinson Beach",
-   "approx": false,
-   "lat": 37.89652,
-   "lng": -122.63934
   },
   {
    "id": "119205753",
@@ -12672,6 +12661,17 @@
    "approx": false,
    "lat": 37.62777,
    "lng": -89.40869
+  },
+  {
+   "id": "125590735",
+   "photoUrl": "https://www.mountainproject.com/photo/125590735/afternoon-light",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/125590735_medium_1705336804_topo.jpg?cache=1786065928",
+   "title": "Afternoon Light",
+   "breadcrumb": "Illinois > Holy Boulders And Surrounding > Hagler Rd > Farside Boulders > First Son Boulder > Afternoon Light ( V0-1 4+ )",
+   "coordArea": "First Son Boulder",
+   "approx": false,
+   "lat": 37.62401,
+   "lng": -89.40907
   },
   {
    "id": "125611289",
