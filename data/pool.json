@@ -32350,6 +32350,11 @@
    "lat": 34.09803,
    "lng": -118.73435,
    "name": null
+  },
+  "https://www.mountainproject.com/area/106007108/yorkshire": {
+   "lat": 53.948,
+   "lng": -1.8512,
+   "name": null
   }
  },
  "rejected": {
@@ -33016,7 +33021,9 @@
   "1200993": "filtered: ice, mixed, or snow route (grade or area)",
   "115175324": "filtered: looks like a map, topo, or drawing (caption)",
   "106400432": "filtered: looks like a map, topo, or drawing (caption)",
-  "121528691": "filtered: looks like a map, topo, or drawing (caption)"
+  "121528691": "filtered: looks like a map, topo, or drawing (caption)",
+  "105830856": "filtered: ice, mixed, or snow route (grade or area)",
+  "106990266": "filtered: ice or snow (caption)"
  },
  "photos": [
   {
@@ -33873,7 +33880,9 @@
    "lat": 37.8795,
    "lng": -119.41345,
    "addedOn": "2026-10-31",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-30"
+   ]
   },
   {
    "id": "204136692",
@@ -105456,7 +105465,9 @@
    "lat": 36.58784,
    "lng": -118.1109,
    "addedOn": "2026-11-23",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-30"
+   ]
   },
   {
    "id": "204285360",
@@ -108276,7 +108287,9 @@
    "lat": 38.64891,
    "lng": -120.70634,
    "addedOn": "2026-11-24",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-30"
+   ]
   },
   {
    "id": "123009899",
@@ -113127,7 +113140,9 @@
    "lat": 6.77682,
    "lng": -73.08375,
    "addedOn": "2026-11-26",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-30"
+   ]
   },
   {
    "id": "125626113",
@@ -147123,7 +147138,9 @@
    "lat": 39.14092,
    "lng": -105.19385,
    "addedOn": "2026-12-11",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-30"
+   ]
   },
   {
    "id": "120958285",
@@ -164624,6 +164641,84 @@
    "lat": 42.68172,
    "lng": -113.00445,
    "addedOn": "2026-12-29",
+   "usedOn": []
+  },
+  {
+   "id": "105906753",
+   "photoUrl": "https://www.mountainproject.com/photo/105906753/the-classic-view-from-bugaboo-lodge-houndstooth-is-the-prominent-tooth-shaped-pe",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/105906753_medium_1557940333.jpg?cache=1772259293",
+   "title": "The classic view from Bugaboo Lodge.  Houndstooth is the prominent tooth shaped peak in the center.",
+   "breadcrumb": "International > N America > Canada > British Columbia > Columbia-Shushwap > Bugaboos",
+   "coordArea": "Bugaboos",
+   "approx": false,
+   "lat": 50.7491,
+   "lng": -116.78048,
+   "addedOn": "2026-12-30",
+   "usedOn": []
+  },
+  {
+   "id": "106029963",
+   "photoUrl": "https://www.mountainproject.com/photo/106029963/ibex",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106029963_medium_1558462557.jpg?cache=1765219898",
+   "title": "Ibex!",
+   "breadcrumb": "Utah > W Desert > Confusion Range > Ibex",
+   "coordArea": "Ibex",
+   "approx": false,
+   "lat": 38.9926,
+   "lng": -113.3883,
+   "addedOn": "2026-12-30",
+   "usedOn": []
+  },
+  {
+   "id": "106041569",
+   "photoUrl": "https://www.mountainproject.com/photo/106041569/scott-set-up-this-intermediate-belay-on-the-last-pitch-of-fine-jade-because-rope",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106041569_medium_1558466292.jpg?cache=1792145953",
+   "title": "Scott set up this intermediate belay on the last pitch of Fine Jade because rope drag was going to be a pain in the butt.  It was well worth it just for the position.",
+   "breadcrumb": "Utah > Southeast Utah > Grand County > Castle Valley > Rectory > Fine Jade ( 5.11a 6c 22 VII+ 22 E3 5c )",
+   "coordArea": "Rectory",
+   "approx": false,
+   "lat": 38.6571,
+   "lng": -109.3678,
+   "addedOn": "2026-12-30",
+   "usedOn": []
+  },
+  {
+   "id": "106819262",
+   "photoUrl": "https://www.mountainproject.com/photo/106819262/early-attempts-on-the-first-ascent-of-safer-deck-attermire-scar",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106819262_medium_1494143147.jpg?cache=1777338571",
+   "title": "Early attempts on the first ascent of \"Safer Deck\", Attermire Scar.",
+   "breadcrumb": "International > Europe > United Kingdom > England > Yorkshire",
+   "coordArea": "Yorkshire",
+   "approx": false,
+   "lat": 53.948,
+   "lng": -1.8512,
+   "addedOn": "2026-12-30",
+   "usedOn": []
+  },
+  {
+   "id": "108414313",
+   "photoUrl": "https://www.mountainproject.com/photo/108414313/moving-off-that-last-ringlock-to-the-thank-god-jug",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/108414313_medium_1494281882.jpg?cache=1773712014",
+   "title": "Moving off that last ringlock to the thank-God jug.",
+   "breadcrumb": "Utah > Southeast Utah > San Juan County > Indian Creek > Cat Wall > 9 Lives ( 5.11c 6c+ 24 VIII- 24 E4 6a )",
+   "coordArea": "Cat Wall",
+   "approx": false,
+   "lat": 38.09105,
+   "lng": -109.56274,
+   "addedOn": "2026-12-30",
+   "usedOn": []
+  },
+  {
+   "id": "125507025",
+   "photoUrl": "https://www.mountainproject.com/photo/125507025/henry-nearing-the-top-of-yaak-crack",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/125507025_medium_1703304017.jpg?cache=1786065030",
+   "title": "Henry nearing the top of Yaak Crack",
+   "breadcrumb": "Nevada > Southern Nevada > Red Rocks > Second Pullout Calico Ii > Gallery > Yaak Crack ( 5.11c 6c+ 24 VIII- 24 E4 6a )",
+   "coordArea": "Gallery",
+   "approx": false,
+   "lat": 36.15678,
+   "lng": -115.43822,
+   "addedOn": "2026-12-30",
    "usedOn": []
   }
  ],
