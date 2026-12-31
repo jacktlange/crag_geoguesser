@@ -32355,6 +32355,16 @@
    "lat": 53.948,
    "lng": -1.8512,
    "name": null
+  },
+  "https://www.mountainproject.com/area/105746221/maroon-bells": {
+   "lat": 39.0708,
+   "lng": -106.989,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/200412086/top-of-the-pops-area": {
+   "lat": 32.82614,
+   "lng": -117.05035,
+   "name": null
   }
  },
  "rejected": {
@@ -33023,7 +33033,9 @@
   "106400432": "filtered: looks like a map, topo, or drawing (caption)",
   "121528691": "filtered: looks like a map, topo, or drawing (caption)",
   "105830856": "filtered: ice, mixed, or snow route (grade or area)",
-  "106990266": "filtered: ice or snow (caption)"
+  "106990266": "filtered: ice or snow (caption)",
+  "107198432": "filtered: looks like a map, topo, or drawing (caption)",
+  "108351549": "filtered: ice, mixed, or snow route (grade or area)"
  },
  "photos": [
   {
@@ -34722,7 +34734,7 @@
   {
    "id": "112043487",
    "photoUrl": "https://www.mountainproject.com/photo/112043487/somewhat-of-a-death-loop-on-top-of-zodiac-photo-by-cheyne-lempe",
-   "imageUrl": "https://mountainproject.com/assets/photos/climb/112043487_medium_1494318076.jpg?cache=1793399095",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/112043487_medium_1494318076.jpg?cache=1796484371",
    "title": "Somewhat of a death loop on top of Zodiac. Photo by Cheyne Lempe",
    "breadcrumb": "California > Yosemite NP > Yosemite Valley > Valley N Side > B. El Capitan > 3. Southeast Face > Zodiac ( 5.7 5a 15 V+ 13 MVS 4b C3)",
    "coordArea": "3. Southeast Face",
@@ -34730,7 +34742,9 @@
    "lat": 37.72954,
    "lng": -119.63438,
    "addedOn": "2026-10-31",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-31"
+   ]
   },
   {
    "id": "1206829",
@@ -75284,7 +75298,9 @@
    "lat": 31.92692,
    "lng": -109.97782,
    "addedOn": "2026-11-13",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-31"
+   ]
   },
   {
    "id": "124196308",
@@ -98423,7 +98439,9 @@
    "lat": 65.4655,
    "lng": -146.4391,
    "addedOn": "2026-11-21",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-31"
+   ]
   },
   {
    "id": "106909056",
@@ -101519,7 +101537,9 @@
    "lat": 38.9951,
    "lng": -94.29832,
    "addedOn": "2026-11-22",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-31"
+   ]
   },
   {
    "id": "122133983",
@@ -118224,7 +118244,9 @@
    "lat": 34.59917,
    "lng": -88.17881,
    "addedOn": "2026-11-28",
-   "usedOn": []
+   "usedOn": [
+    "2026-12-31"
+   ]
   },
   {
    "id": "119357873",
@@ -164719,6 +164741,71 @@
    "lat": 36.15678,
    "lng": -115.43822,
    "addedOn": "2026-12-30",
+   "usedOn": []
+  },
+  {
+   "id": "106265425",
+   "photoUrl": "https://www.mountainproject.com/photo/106265425/lance-on-pitch-2-of-the-gills-with-the-summit-pinnacle-of-the-thumb-in-the-backg",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/106265425_medium_1494092624.jpg?cache=1759243176",
+   "title": "Lance on pitch 2 of The Gills, with the summit pinnacle of The Thumb in the background.",
+   "breadcrumb": "Utah > Wasatch Range > Central Wasatch > Little Cottonwood Canyon > Fin > Upper Fin > Gills ( 5.12d 7c 28 IX 28 E6 6b )",
+   "coordArea": "Upper Fin",
+   "approx": false,
+   "lat": 40.57399,
+   "lng": -111.76119,
+   "addedOn": "2026-12-31",
+   "usedOn": []
+  },
+  {
+   "id": "107421680",
+   "photoUrl": "https://www.mountainproject.com/photo/107421680/nearing-the-end-of-the-second-pitch-the-crux-goodness-is-well-below-the-climber-",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/107421680_medium_1494188099.jpg?cache=1749065451",
+   "title": "Nearing the end of the second pitch. The crux goodness is well below the climber and out of sight because the wall is very steep.",
+   "breadcrumb": "Nevada > Southern Nevada > Red Rocks > Icebox Canyon > Refrigerator Wall > Breakaway ( 5.10d 6b+ 21 VII+ 21 E3 5b )",
+   "coordArea": "Refrigerator Wall",
+   "approx": false,
+   "lat": 36.1437,
+   "lng": -115.49583,
+   "addedOn": "2026-12-31",
+   "usedOn": []
+  },
+  {
+   "id": "108092526",
+   "photoUrl": "https://www.mountainproject.com/photo/108092526/matt-on-the-regular-route-which-took-us-15-min-to-solo",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/108092526_medium_1494262379.jpg?cache=1797994928",
+   "title": "Matt on the Regular Route (which took us ~15 min to solo)",
+   "breadcrumb": "Utah > Southeast Utah > San Juan County > 191 South > Looking Glass Rock > Regular Route (\"E Rib\") ( 5.4 4a 12 IV 10 VD 3c PG13)",
+   "coordArea": "Looking Glass Rock",
+   "approx": false,
+   "lat": 38.2754,
+   "lng": -109.4052,
+   "addedOn": "2026-12-31",
+   "usedOn": []
+  },
+  {
+   "id": "112496090",
+   "photoUrl": "https://www.mountainproject.com/photo/112496090/the-crux-section-of-the-traverse-we-climbed-up-the-low-5th-class-chimney-in-the-",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/112496090_medium_1494308496.jpg?cache=1785018320",
+   "title": "The crux section of the traverse. We climbed up the low 5th Class chimney in the heavily shadowed corner on the left.",
+   "breadcrumb": "Colorado > Alpine Rock > Maroon Bells > Bells Traverse (submi… ( 5.2 3 8 II 8 D 2c )",
+   "coordArea": "Maroon Bells",
+   "approx": false,
+   "lat": 39.0708,
+   "lng": -106.989,
+   "addedOn": "2026-12-31",
+   "usedOn": []
+  },
+  {
+   "id": "116554334",
+   "photoUrl": "https://www.mountainproject.com/photo/116554334/nice-sunset-after-a-big-rain",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/116554334_medium_1550898737.jpg?cache=1771560276",
+   "title": "Nice sunset after a big rain",
+   "breadcrumb": "California > San Diego County > S San Diego County > Mission Gorge > Limbo Area > Top Of The Pops Area > History Book ( 5.6 4c 14 V 12 S 4b )",
+   "coordArea": "Top Of The Pops Area",
+   "approx": false,
+   "lat": 32.82614,
+   "lng": -117.05035,
+   "addedOn": "2026-12-31",
    "usedOn": []
   }
  ],
