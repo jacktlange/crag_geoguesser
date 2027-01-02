@@ -32375,6 +32375,21 @@
    "lat": 47.53994,
    "lng": -120.70929,
    "name": null
+  },
+  "https://www.mountainproject.com/area/105844449/voodoo-dome": {
+   "lat": 36.10433,
+   "lng": -118.47618,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/109232031/juno-tower": {
+   "lat": 48.56281,
+   "lng": -120.59725,
+   "name": null
+  },
+  "https://www.mountainproject.com/area/120300511/rodeo-wall": {
+   "lat": 36.22777,
+   "lng": -115.35611,
+   "name": null
   }
  },
  "rejected": {
@@ -84639,7 +84654,9 @@
    "lat": 36.08121,
    "lng": -115.44782,
    "addedOn": "2026-11-16",
-   "usedOn": []
+   "usedOn": [
+    "2027-01-02"
+   ]
   },
   {
    "id": "110460630",
@@ -92438,7 +92455,9 @@
    "lat": 44.07787,
    "lng": -103.42418,
    "addedOn": "2026-11-19",
-   "usedOn": []
+   "usedOn": [
+    "2027-01-02"
+   ]
   },
   {
    "id": "126954857",
@@ -102823,7 +102842,9 @@
    "lat": 34.42042,
    "lng": -117.85416,
    "addedOn": "2026-11-22",
-   "usedOn": []
+   "usedOn": [
+    "2027-01-02"
+   ]
   },
   {
    "id": "118187191",
@@ -106587,7 +106608,9 @@
    "lat": 37.73051,
    "lng": -119.63828,
    "addedOn": "2026-11-24",
-   "usedOn": []
+   "usedOn": [
+    "2027-01-02"
+   ]
   },
   {
    "id": "200711559",
@@ -131417,7 +131440,9 @@
    "lat": 35.16254,
    "lng": -85.67108,
    "addedOn": "2026-12-04",
-   "usedOn": []
+   "usedOn": [
+    "2027-01-02"
+   ]
   },
   {
    "id": "204341817",
@@ -164905,6 +164930,84 @@
    "lat": 47.53994,
    "lng": -120.70929,
    "addedOn": "2027-01-01",
+   "usedOn": []
+  },
+  {
+   "id": "108144217",
+   "photoUrl": "https://www.mountainproject.com/photo/108144217/looking-across-from-estrellita-the-spires-jungle-wall-scrutinizer-wall-virgin-wa",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/108144217_medium_1494265578.jpg?cache=1764653867",
+   "title": "Looking across from Estrellita. The Spires, Jungle Wall, Scrutinizer Wall, Virgin wall, and a swimming pool...",
+   "breadcrumb": "International > N America > Mexico > Nuevo Leon > El Potrero Chico",
+   "coordArea": "El Potrero Chico",
+   "approx": false,
+   "lat": 25.949,
+   "lng": -100.477,
+   "addedOn": "2027-01-02",
+   "usedOn": []
+  },
+  {
+   "id": "108414287",
+   "photoUrl": "https://www.mountainproject.com/photo/108414287/the-emperor-voodoo-dome-the-needles-photo-aaron-cassebeer",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/108414287_medium_1494281877.jpg?cache=1721401357",
+   "title": "The Emperor, Voodoo Dome, The Needles (Photo: Aaron Cassebeer)",
+   "breadcrumb": "California > Southern Sierra Nevada Western Slope > Southern Sierra The Needles Kern River Domelands Etc > Needles > Voodoo Dome > Emperor (aka Pea Soup) ( 5.11+ 7a 24 VIII 24 E4 6a )",
+   "coordArea": "Voodoo Dome",
+   "approx": false,
+   "lat": 36.10433,
+   "lng": -118.47618,
+   "addedOn": "2027-01-02",
+   "usedOn": []
+  },
+  {
+   "id": "112550992",
+   "photoUrl": "https://www.mountainproject.com/photo/112550992/guy-mcatee-on-39gription39",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/112550992_medium_1494312311.jpg?cache=1792623615",
+   "title": "Guy McAtee on &#39;Gription&#39;",
+   "breadcrumb": "Utah > Southwest Utah > Saint George > Moe's Valley > Monkey Boy Area > Gription ( V9 7C )",
+   "coordArea": "Monkey Boy Area",
+   "approx": false,
+   "lat": 37.06753,
+   "lng": -113.63276,
+   "addedOn": "2027-01-02",
+   "usedOn": []
+  },
+  {
+   "id": "112823839",
+   "photoUrl": "https://www.mountainproject.com/photo/112823839/pitch-6-the-crux",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/112823839_medium_1494317065.jpg?cache=1795586511",
+   "title": "Pitch 6, the crux",
+   "breadcrumb": "Nevada > Southern Nevada > Red Rocks > Black Velvet Canyon > Black Velvet Wall > Prince of Darkness ( 5.10c 6b 20 VII 20 E2 5b )",
+   "coordArea": "Black Velvet Wall",
+   "approx": false,
+   "lat": 36.03518,
+   "lng": -115.46652,
+   "addedOn": "2027-01-02",
+   "usedOn": []
+  },
+  {
+   "id": "116969810",
+   "photoUrl": "https://www.mountainproject.com/photo/116969810/some-kind-of-gathering-at-the-top-of-clean-break",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/116969810_medium_1557773269.jpg?cache=1767584420",
+   "title": "Some kind of gathering at the top of Clean Break?",
+   "breadcrumb": "Washington > Northwest Region > Hwy 20 And North Cascades National Park > N Cascades > Washington Pass > Silver Star And Wine Spires > Juno Tower > Clean Break ( 5.10b/c 6b 20 VII 20 E2 5b )",
+   "coordArea": "Juno Tower",
+   "approx": false,
+   "lat": 48.56281,
+   "lng": -120.59725,
+   "addedOn": "2027-01-02",
+   "usedOn": []
+  },
+  {
+   "id": "120300521",
+   "photoUrl": "https://www.mountainproject.com/photo/120300521/5-rodeo-wall-fossils-galore",
+   "imageUrl": "https://mountainproject.com/assets/photos/climb/120300521_medium_1613525480.jpg?cache=1795051386",
+   "title": "5. Rodeo Wall - fossils galore",
+   "breadcrumb": "Nevada > Southern Nevada > La Madre Area > Rodeo Wall",
+   "coordArea": "Rodeo Wall",
+   "approx": false,
+   "lat": 36.22777,
+   "lng": -115.35611,
+   "addedOn": "2027-01-02",
    "usedOn": []
   }
  ],
